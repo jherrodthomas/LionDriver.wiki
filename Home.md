@@ -25,6 +25,11 @@ built, with the evidence for each claim and the known counter-evidence against i
 | Contribute, or follow a Claude session's work | [How decisions are made](How-decisions-are-made) |
 | Decode `WP-C-03`, `BL-002`, `DQ-052`, `SWF-090` | [Glossary](Glossary) |
 | Review the safety argument | [Reading the Living Safety Case](Reading-the-Living-Safety-Case) |
+| See which standards apply and how they are tailored | [Standards at a glance](Standards-at-a-glance) |
+| Know which car the analysis is about | [Reference vehicle](Reference-vehicle) |
+| Set up, branch, and open a pull request | [Contributor guide](Contributor-guide) |
+| Report a vulnerability, an incident or a hazard | [Reporting a safety concern](Reporting-a-safety-concern) |
+| See what was merged, session by session | [Session log](Session-log) |
 | Get a short answer | [FAQ](FAQ) |
 
 ## Assurance status
