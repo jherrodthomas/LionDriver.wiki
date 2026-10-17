@@ -14,6 +14,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-17
 
+- [#220](https://github.com/jherrodthomas/LionDriver/pull/220) WP-M-01 v0.7: §3.1 records why the Corolla E210 is the reference configuration; wiki cites it
+- [#219](https://github.com/jherrodthomas/LionDriver/pull/219) README: link the wiki from the navigation line and the Contributing table
+- [#216](https://github.com/jherrodthomas/LionDriver/pull/216) DFMEA rev 0.8: EPS-fault siren persistence 0.7 s (DQ-048)
+- [#218](https://github.com/jherrodthomas/LionDriver/pull/218) TSR-634 and WP-A-05 LS-09 / OI-6 point to the WP-C-08 §5.4 speed table
 - [#217](https://github.com/jherrodthomas/LionDriver/pull/217) Wiki: the remaining five pages, and a Session log generated from merge commits
 - [#215](https://github.com/jherrodthomas/LionDriver/pull/215) EPS-fault siren persistence 0.7 s (DQ-048) in the SW FMEA, WP-W-04, MSR plan and rating tables
 - [#214](https://github.com/jherrodthomas/LionDriver/pull/214) SOTIF: speed table and supervision bound for TSR-634, and its validation
@@ -133,9 +137,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#99](https://github.com/jherrodthomas/LionDriver/pull/99) FMEDA rev 0.4: sourced failure rate for the harness box switches; WP-H-03/04/05 and metric figures
 - [#98](https://github.com/jherrodthomas/LionDriver/pull/98) Hardware: apply the lead's answered decisions (DQ-011, -049, -051, -063, -064, -065, -114)
 - [#88](https://github.com/jherrodthomas/LionDriver/pull/88) Harness box follow-ups: DG419LE ratings (RR-2026-010 F-05) and bench procedures for VS-HW-22…24
-- [#89](https://github.com/jherrodthomas/LionDriver/pull/89) FTA-FMEA map: add SG-01; correct the SG-01 tree (WP-A-04 v1.0)
-- [#93](https://github.com/jherrodthomas/LionDriver/pull/93) WP-A-05 v0.4: STPA re-baselined to 1033d98; harness box re-based on RR-2026-010
-- [#92](https://github.com/jherrodthomas/LionDriver/pull/92) System FMEA rev 0.9: baseline BL-005, MSR re-rated with the host supervision
-- [#90](https://github.com/jherrodthomas/LionDriver/pull/90) DFA: harness-box supply and release default as dependent-failure initiators (RR-2026-010)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
