@@ -14,6 +14,8 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-17
 
+- [#226](https://github.com/jherrodthomas/LionDriver/pull/226) Wiki infographic: say what the b2b workflow does in plain words
+- [#225](https://github.com/jherrodthomas/LionDriver/pull/225) WP-A-04 v1.10: EPS-fault siren persistence 0.7 s in the fault trees (DQ-048)
 - [#223](https://github.com/jherrodthomas/LionDriver/pull/223) Wiki: two infographics rendered from the records at every sync
 - [#222](https://github.com/jherrodthomas/LionDriver/pull/222) Wiki: figures on eight pages, embedded from the repository; two flows as Mermaid
 - [#221](https://github.com/jherrodthomas/LionDriver/pull/221) TSR-634: wheel-touch reminders also bounded by distance driven (SWSR-634)
@@ -135,7 +137,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#106](https://github.com/jherrodthomas/LionDriver/pull/106) Simulation track S0: fault catalog, plant interface spec, stock PCS cases
 - [#104](https://github.com/jherrodthomas/LionDriver/pull/104) Simulation track, layer 1: fault-injection plant model with the panda safety code in the loop
 - [#100](https://github.com/jherrodthomas/LionDriver/pull/100) SOTIF: simulation fidelity-case plan (WP-V-02 §5.3), CARLA assessed; DQ-139 to the lead, DQ-261 queued
-- [#97](https://github.com/jherrodthomas/LionDriver/pull/97) System FMEA rev 0.10: record the lead's answers DQ-022, DQ-053, DQ-060, DQ-205
-- [#91](https://github.com/jherrodthomas/LionDriver/pull/91) SOTIF: apply the lead's answered decisions; queue DQ-260 (ODD speed bound)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
