@@ -14,6 +14,8 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-17
 
+- [#222](https://github.com/jherrodthomas/LionDriver/pull/222) Wiki: figures on eight pages, embedded from the repository; two flows as Mermaid
+- [#221](https://github.com/jherrodthomas/LionDriver/pull/221) TSR-634: wheel-touch reminders also bounded by distance driven (SWSR-634)
 - [#220](https://github.com/jherrodthomas/LionDriver/pull/220) WP-M-01 v0.7: §3.1 records why the Corolla E210 is the reference configuration; wiki cites it
 - [#219](https://github.com/jherrodthomas/LionDriver/pull/219) README: link the wiki from the navigation line and the Contributing table
 - [#216](https://github.com/jherrodthomas/LionDriver/pull/216) DFMEA rev 0.8: EPS-fault siren persistence 0.7 s (DQ-048)
@@ -135,7 +137,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#97](https://github.com/jherrodthomas/LionDriver/pull/97) System FMEA rev 0.10: record the lead's answers DQ-022, DQ-053, DQ-060, DQ-205
 - [#91](https://github.com/jherrodthomas/LionDriver/pull/91) SOTIF: apply the lead's answered decisions; queue DQ-260 (ODD speed bound)
 - [#99](https://github.com/jherrodthomas/LionDriver/pull/99) FMEDA rev 0.4: sourced failure rate for the harness box switches; WP-H-03/04/05 and metric figures
-- [#98](https://github.com/jherrodthomas/LionDriver/pull/98) Hardware: apply the lead's answered decisions (DQ-011, -049, -051, -063, -064, -065, -114)
-- [#88](https://github.com/jherrodthomas/LionDriver/pull/88) Harness box follow-ups: DG419LE ratings (RR-2026-010 F-05) and bench procedures for VS-HW-22…24
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
