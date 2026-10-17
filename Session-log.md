@@ -14,6 +14,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-17
 
+- [#223](https://github.com/jherrodthomas/LionDriver/pull/223) Wiki: two infographics rendered from the records at every sync
 - [#222](https://github.com/jherrodthomas/LionDriver/pull/222) Wiki: figures on eight pages, embedded from the repository; two flows as Mermaid
 - [#221](https://github.com/jherrodthomas/LionDriver/pull/221) TSR-634: wheel-touch reminders also bounded by distance driven (SWSR-634)
 - [#220](https://github.com/jherrodthomas/LionDriver/pull/220) WP-M-01 v0.7: §3.1 records why the Corolla E210 is the reference configuration; wiki cites it
@@ -136,6 +137,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#100](https://github.com/jherrodthomas/LionDriver/pull/100) SOTIF: simulation fidelity-case plan (WP-V-02 §5.3), CARLA assessed; DQ-139 to the lead, DQ-261 queued
 - [#97](https://github.com/jherrodthomas/LionDriver/pull/97) System FMEA rev 0.10: record the lead's answers DQ-022, DQ-053, DQ-060, DQ-205
 - [#91](https://github.com/jherrodthomas/LionDriver/pull/91) SOTIF: apply the lead's answered decisions; queue DQ-260 (ODD speed bound)
-- [#99](https://github.com/jherrodthomas/LionDriver/pull/99) FMEDA rev 0.4: sourced failure rate for the harness box switches; WP-H-03/04/05 and metric figures
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
