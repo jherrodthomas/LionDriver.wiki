@@ -128,6 +128,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#192](https://github.com/jherrodthomas/LionDriver/pull/192) WP-C-01 Figure 3-2: envelope badge and legend B‡ → ASIL C (DQ-341)
 - [#185](https://github.com/jherrodthomas/LionDriver/pull/185) System FMEA rev 0.26: SFM-018.C3, the panda-side override cause (SWF-087)
 - [#191](https://github.com/jherrodthomas/LionDriver/pull/191) WP-A-04 v1.7: BE-2.08 and MCS-02.1 after the TSR-607 (b)/(c) fix (SWF-088)
-- [#189](https://github.com/jherrodthomas/LionDriver/pull/189) DFA rev 0.13: panda 0a7da85 pinned (panda#17), DM-25 fully coded, DFI-07 stays open
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
