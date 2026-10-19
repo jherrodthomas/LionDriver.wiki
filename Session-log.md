@@ -112,6 +112,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#220](https://github.com/jherrodthomas/LionDriver/pull/220) WP-M-01 v0.7: §3.1 records why the Corolla E210 is the reference configuration; wiki cites it
 - [#219](https://github.com/jherrodthomas/LionDriver/pull/219) README: link the wiki from the navigation line and the Contributing table
 - [#216](https://github.com/jherrodthomas/LionDriver/pull/216) DFMEA rev 0.8: EPS-fault siren persistence 0.7 s (DQ-048)
-- [#218](https://github.com/jherrodthomas/LionDriver/pull/218) TSR-634 and WP-A-05 LS-09 / OI-6 point to the WP-C-08 §5.4 speed table
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
