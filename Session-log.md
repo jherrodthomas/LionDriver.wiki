@@ -143,6 +143,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#175](https://github.com/jherrodthomas/LionDriver/pull/175) DFA rev 0.12: opendbc 515b9a2 pinned (opendbc#15), DFI-07 insufficient → open
 - [#168](https://github.com/jherrodthomas/LionDriver/pull/168) Bench checklist and result sheet for the harness box (VS-HW-02, VS-HW-22…24)
 - [#167](https://github.com/jherrodthomas/LionDriver/pull/167) FTA: SG-08 safe state (DQ-365 A), SFM-011/037/038 links, BE-2.08 wording (WP-A-04 v1.6)
-- [#162](https://github.com/jherrodthomas/LionDriver/pull/162) HARA and item-definition pre-checks refreshed; items for the lead to rate (DQ-028) (after #159)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
