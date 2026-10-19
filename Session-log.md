@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#294](https://github.com/jherrodthomas/LionDriver/pull/294) Merged under DQ-401 A, at the lead's request to merge once CI is green. Documents and assurance/ tooling only. Every check of this PR's own content passes: trace and links, living safety case, sysml, docs, pages, static analysis, the simulation jobs (known scenarios with KS-27 accounted for, plant model, L2 column) and Octave. The only red jobs are the five scons jobs (unit tests, build release, build macOS, process replay, UI report). They fail in setup on the Hugging Face LFS 404 for the 26 missing upstream objects, as on liondriver-dev.
 - [#287](https://github.com/jherrodthomas/LionDriver/pull/287) Merged at the lead's request (2026-10-19). Every check that ran is green: static analysis (ty), build docs, trace and link checks, living safety case, sysml, the simulation jobs, SM-TOY-AUTH and pages. The five scons jobs (build release, build macOS, unit tests, process replay, UI report) failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran, as on liondriver-dev. So the new selfdrived tests and process replay have not run in CI; they ran locally (22 of 24 pass; the 2 that need the compiled Params library fail the same way without the change).
 - [#286](https://github.com/jherrodthomas/LionDriver/pull/286) SOTIF modification cards: Figures 3-1 and 3-2 of WP-C-07, one card per FM
 - [#274](https://github.com/jherrodthomas/LionDriver/pull/274) FSC FTTI scene cards: Figures 8-1 to 8-3, one card per safety goal
@@ -140,6 +141,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#170](https://github.com/jherrodthomas/LionDriver/pull/170) WP-A-05 v0.7: apply DQ-365 to the STPA (stop in lane, stay held, lock out until the driver responds)
 - [#155](https://github.com/jherrodthomas/LionDriver/pull/155) Sim: reachability pilot with Julia and JuliaReach (CI only)
 - [#121](https://github.com/jherrodthomas/LionDriver/pull/121) WP-A-05 v0.6: every STPA figure generated (control loops, block diagrams, Figure 3-1), checked in CI
-- [#174](https://github.com/jherrodthomas/LionDriver/pull/174) EPS-fault prompt after an override escalates after 1.5 s (TSR-607 (b), DQ-342 A)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
