@@ -14,6 +14,8 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-18
 
+- [#267](https://github.com/jherrodthomas/LionDriver/pull/267) RT-3: AIAG-VDA handbook MSR AP table for S 9–10 (DQ-207 A); re-rate MSR rows
+- [#263](https://github.com/jherrodthomas/LionDriver/pull/263) HARA README: a ribbon to move between the guide-word sheets
 - [#261](https://github.com/jherrodthomas/LionDriver/pull/261) WP-H-07 v0.4: close OI-6 (residual risks recorded as R-30 and DF-42)
 - [#264](https://github.com/jherrodthomas/LionDriver/pull/264) Decisions: record batch 11, apply four answers, open batch 12
 - [#243](https://github.com/jherrodthomas/LionDriver/pull/243) Wiki: check the pages on every pull request and sync on every merge
@@ -138,7 +140,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#144](https://github.com/jherrodthomas/LionDriver/pull/144) SW FMEA: SWF-062.C1 occurrence 6 → 8, as the other by-design gaps
 - [#145](https://github.com/jherrodthomas/LionDriver/pull/145) WP-S-04 v0.11: steering-override simulation against the SG-05 budget
 - [#143](https://github.com/jherrodthomas/LionDriver/pull/143) System FMEA rev 0.17: link 17 host-software causes to the SW FMEA P2/P3 rows
-- [#137](https://github.com/jherrodthomas/LionDriver/pull/137) Simulation S3: L2 steering column (OpenModelica FMU) and the SG-05 driver-override study
-- [#140](https://github.com/jherrodthomas/LionDriver/pull/140) System FMEA rev 0.16: inherited rows follow the SW FMEA at BL-005; ODD up to 110 km/h
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
