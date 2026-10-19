@@ -122,6 +122,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 ### 2026-10-16
 
 - [#195](https://github.com/jherrodthomas/LionDriver/pull/195) WP-A-04 v1.8: DQ-363 A, accelerator override moves from SG-05 to SG-04
-- [#194](https://github.com/jherrodthomas/LionDriver/pull/194) Automated pre-check of WP-C-03, the HARA of record
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
