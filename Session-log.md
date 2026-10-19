@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#311](https://github.com/jherrodthomas/LionDriver/pull/311) Pin opendbc e233362: final ACCEL_CMD rate limit, no positive command during stock AEB (OI-15, SWSR-713h)
 - [#279](https://github.com/jherrodthomas/LionDriver/pull/279) Blender gallery: re-render all 90 dashboards and 16 clips with the CC0 assets and the Corolla mesh
 - [#308](https://github.com/jherrodthomas/LionDriver/pull/308) WP-A-04 v1.13: stock-AEB stand-down implemented (DQ-300 A, #292)
 - [#299](https://github.com/jherrodthomas/LionDriver/pull/299) Merged under DQ-401 A: documentation-only change (WP-V-02 v0.13, KS-27 in scenario family SF-3). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
@@ -129,6 +130,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#191](https://github.com/jherrodthomas/LionDriver/pull/191) WP-A-04 v1.7: BE-2.08 and MCS-02.1 after the TSR-607 (b)/(c) fix (SWF-088)
 - [#189](https://github.com/jherrodthomas/LionDriver/pull/189) DFA rev 0.13: panda 0a7da85 pinned (panda#17), DM-25 fully coded, DFI-07 stays open
 - [#187](https://github.com/jherrodthomas/LionDriver/pull/187) SW FMEA rev 1.3: lead answers DQ-342, DQ-366, DQ-365 applied; SWF-088 EPS-fault warning; SWF-ACT-055 in progress
-- [#186](https://github.com/jherrodthomas/LionDriver/pull/186) Pin opendbc 62b89a3: a wrong-length RX frame is an RX fault (ATC-25, B2B-01 closed)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
