@@ -119,8 +119,4 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#197](https://github.com/jherrodthomas/LionDriver/pull/197) Decision register: copy the lead's 14 Oct inbox answers to batches 6 and 7
 - [#196](https://github.com/jherrodthomas/LionDriver/pull/196) SW FMEA rev 1.4 at BL-006: SWF-054/055 and SWF-088 re-rated; new SWF-089 (SM-F1) and SWF-090 (DM-25)
 
-### 2026-10-16
-
-- [#195](https://github.com/jherrodthomas/LionDriver/pull/195) WP-A-04 v1.8: DQ-363 A, accelerator override moves from SG-05 to SG-04
-
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
