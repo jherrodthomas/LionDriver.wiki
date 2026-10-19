@@ -113,6 +113,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#214](https://github.com/jherrodthomas/LionDriver/pull/214) SOTIF: speed table and supervision bound for TSR-634, and its validation
 - [#213](https://github.com/jherrodthomas/LionDriver/pull/213) WP-C-03 v0.4.4: fallback ASILs confirmed by the lead (DQ-031); OI-9 closed
 - [#210](https://github.com/jherrodthomas/LionDriver/pull/210) Register: open DQ-300 in batch 9; F-22/F-32/F-33/F-34 asked in batch 8 (stacked on #209)
-- [#212](https://github.com/jherrodthomas/LionDriver/pull/212) DQ-048: EPS-fault siren persistence 0.7 s; siren within the 1 s warning budget
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
