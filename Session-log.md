@@ -14,6 +14,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-18
 
+- [#264](https://github.com/jherrodthomas/LionDriver/pull/264) Decisions: record batch 11, apply four answers, open batch 12
 - [#243](https://github.com/jherrodthomas/LionDriver/pull/243) Wiki: check the pages on every pull request and sync on every merge
 - [#260](https://github.com/jherrodthomas/LionDriver/pull/260) STPA scene cards: Figures 4-2 to 4-4, one sheet per controller
 - [#257](https://github.com/jherrodthomas/LionDriver/pull/257) Decisions: record batch 10, apply the management answers, open batch 11
@@ -139,6 +140,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#137](https://github.com/jherrodthomas/LionDriver/pull/137) Simulation S3: L2 steering column (OpenModelica FMU) and the SG-05 driver-override study
 - [#140](https://github.com/jherrodthomas/LionDriver/pull/140) System FMEA rev 0.16: inherited rows follow the SW FMEA at BL-005; ODD up to 110 km/h
 - [#141](https://github.com/jherrodthomas/LionDriver/pull/141) SOTIF: simulation credit per scenario family (DQ-139 A); CARLA deferred to G3 (DQ-261 A)
-- [#142](https://github.com/jherrodthomas/LionDriver/pull/142) SG-07: apply DQ-209 option A (keep comma's harness box) to the fault tree (WP-A-04 v1.4)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
