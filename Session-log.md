@@ -127,6 +127,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#193](https://github.com/jherrodthomas/LionDriver/pull/193) Register: open DQ-363 in batch 8 (stuck accelerator signal: SG-04 or SG-05)
 - [#192](https://github.com/jherrodthomas/LionDriver/pull/192) WP-C-01 Figure 3-2: envelope badge and legend B‡ → ASIL C (DQ-341)
 - [#185](https://github.com/jherrodthomas/LionDriver/pull/185) System FMEA rev 0.26: SFM-018.C3, the panda-side override cause (SWF-087)
-- [#191](https://github.com/jherrodthomas/LionDriver/pull/191) WP-A-04 v1.7: BE-2.08 and MCS-02.1 after the TSR-607 (b)/(c) fix (SWF-088)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
