@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#320](https://github.com/jherrodthomas/LionDriver/pull/320) SOTIF: off-highway situations OS-19…OS-21 in WP-C-05, DQ-213 A in WP-C-06
 - [#300](https://github.com/jherrodthomas/LionDriver/pull/300) Merged at the lead's request ("merge #300 when green"). Every check was green on 8bba7c52b, including the five scons jobs now that the LFS store is back. befc0caa5 only adds liondriver-dev's #297 and #316, which touch the FMEA, TARA and field-monitoring docs; none of them overlaps this PR's assurance/sim files. The repo-wide checks (links, tables, trace, process model) and the sim checks pass locally on befc0caa5. Pins are unchanged: opendbc e233362, panda bf8102a.
 - [#311](https://github.com/jherrodthomas/LionDriver/pull/311) Pin opendbc e233362: final ACCEL_CMD rate limit, no positive command during stock AEB (OI-15, SWSR-713h)
 - [#279](https://github.com/jherrodthomas/LionDriver/pull/279) Blender gallery: re-render all 90 dashboards and 16 clips with the CC0 assets and the Corolla mesh
@@ -116,7 +117,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#202](https://github.com/jherrodthomas/LionDriver/pull/202) Apply DQ-052 A (false-FCW re-rating route) and DQ-061 A (TSR-516(a) reworded)
 - [#200](https://github.com/jherrodthomas/LionDriver/pull/200) DFA rev 0.14 / WP-A-03 v0.17: DFI-07 cites SWF-090
 - [#199](https://github.com/jherrodthomas/LionDriver/pull/199) System FMEA rev 0.28: SFM-034 latch mechanism cites SWF-090
-- [#198](https://github.com/jherrodthomas/LionDriver/pull/198) Record the lead's pre-check ratings (DQ-028): all eleven as proposed
-- [#197](https://github.com/jherrodthomas/LionDriver/pull/197) Decision register: copy the lead's 14 Oct inbox answers to batches 6 and 7
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
