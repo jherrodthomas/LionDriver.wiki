@@ -125,7 +125,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#194](https://github.com/jherrodthomas/LionDriver/pull/194) Automated pre-check of WP-C-03, the HARA of record
 - [#190](https://github.com/jherrodthomas/LionDriver/pull/190) Baseline BL-006 proposed; System FMEA rev 0.27 moves to BL-006 (SFM-038.C1 re-rated)
 - [#193](https://github.com/jherrodthomas/LionDriver/pull/193) Register: open DQ-363 in batch 8 (stuck accelerator signal: SG-04 or SG-05)
-- [#192](https://github.com/jherrodthomas/LionDriver/pull/192) WP-C-01 Figure 3-2: envelope badge and legend B‡ → ASIL C (DQ-341)
-- [#185](https://github.com/jherrodthomas/LionDriver/pull/185) System FMEA rev 0.26: SFM-018.C3, the panda-side override cause (SWF-087)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
