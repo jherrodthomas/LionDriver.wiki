@@ -135,6 +135,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#173](https://github.com/jherrodthomas/LionDriver/pull/173) SW FMEA figures 3-14..3-16: baseline delta, reaction time by layer, SOTIF boundary
 - [#181](https://github.com/jherrodthomas/LionDriver/pull/181) WP-S-02 v0.28: TSR-607 (c) decided (DQ-366 A) and implemented
 - [#180](https://github.com/jherrodthomas/LionDriver/pull/180) WP-A-03 v0.15: OI-11 points at the SW FMEA actions for DFI-25 and DFI-29…33
-- [#164](https://github.com/jherrodthomas/LionDriver/pull/164) SW FMEA rev 1.2: no driver-override check on the LKA path in the envelope (SWF-087, BE-5.05)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
