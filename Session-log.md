@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#285](https://github.com/jherrodthomas/LionDriver/pull/285) Merged under DQ-401 A: documentation-only change (trace Figure 9 embedded in assurance/README and wiki/For-the-assessor). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#284](https://github.com/jherrodthomas/LionDriver/pull/284) Merged under DQ-401 A: documentation and assurance-tooling change (README figure embeds; fta_diagrams, gsn_diagrams and gallery generators). Every own check is green, including fta_diagrams --check (trace and link checks) and gsn_diagrams --check (living safety case), static analysis, build docs, sysml, simulation, SM-TOY-AUTH, pages and snapshot. The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#283](https://github.com/jherrodthomas/LionDriver/pull/283) Merged under DQ-401 A: documentation and assurance-tooling change (lifecycle figure, its generator and test, CI run line). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#281](https://github.com/jherrodthomas/LionDriver/pull/281) Merged under DQ-401 A: documentation and assurance-tooling change (figures, their generator and test, CI run line). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
@@ -143,6 +144,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#167](https://github.com/jherrodthomas/LionDriver/pull/167) FTA: SG-08 safe state (DQ-365 A), SFM-011/037/038 links, BE-2.08 wording (WP-A-04 v1.6)
 - [#162](https://github.com/jherrodthomas/LionDriver/pull/162) HARA and item-definition pre-checks refreshed; items for the lead to rate (DQ-028) (after #159)
 - [#159](https://github.com/jherrodthomas/LionDriver/pull/159) ODD capped at 110 km/h (DQ-260), gas override kept (DQ-022), item-definition reviewer named (DQ-027) (after #154)
-- [#165](https://github.com/jherrodthomas/LionDriver/pull/165) System FMEA rev 0.24: apply DQ-365 A (stop in lane, hold, lock out) to SFM-ACT-005
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
