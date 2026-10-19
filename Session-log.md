@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-18
 
+- [#266](https://github.com/jherrodthomas/LionDriver/pull/266) SOTIF: apply DQ-096 B and DQ-108 A; propose the R3 stop threshold (DQ-262 queued)
 - [#268](https://github.com/jherrodthomas/LionDriver/pull/268) TARA threat scene cards: Figures 9-2 and 9-3, one card per threat scenario
 - [#262](https://github.com/jherrodthomas/LionDriver/pull/262) WP-A-04 v1.12: SG-03 G3.3 for HE-03.7 (DQ-364 A); BE-1.25 in SG-03 G3.3.1 and SG-04 G4.6.1
 - [#269](https://github.com/jherrodthomas/LionDriver/pull/269) Apply DQ-085 B: no spare units; VS-FI-07 on the reference device, TC-05 without destructive steps
@@ -140,6 +141,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#161](https://github.com/jherrodthomas/LionDriver/pull/161) FMEA schema: optional fields for the baseline delta, reaction time by layer and the SOTIF boundary
 - [#156](https://github.com/jherrodthomas/LionDriver/pull/156) Decision register: one question for the unresponsive-driver reaction (DQ-365)
 - [#154](https://github.com/jherrodthomas/LionDriver/pull/154) HARA: the lead's answers to DQ-210 and DQ-212 recorded; DQ-211 deferred
-- [#150](https://github.com/jherrodthomas/LionDriver/pull/150) System FMEA rev 0.19: steering-override and N-3 simulation evidence (no rating credit)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
