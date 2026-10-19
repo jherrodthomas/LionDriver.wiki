@@ -134,6 +134,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#184](https://github.com/jherrodthomas/LionDriver/pull/184) fmea_lint: warn when an inherited System FMEA rating leaves the linked mode's range
 - [#182](https://github.com/jherrodthomas/LionDriver/pull/182) panda pin to 0a7da85: relay malfunction latched for the ignition cycle (DFA DM-25)
 - [#173](https://github.com/jherrodthomas/LionDriver/pull/173) SW FMEA figures 3-14..3-16: baseline delta, reaction time by layer, SOTIF boundary
-- [#181](https://github.com/jherrodthomas/LionDriver/pull/181) WP-S-02 v0.28: TSR-607 (c) decided (DQ-366 A) and implemented
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
