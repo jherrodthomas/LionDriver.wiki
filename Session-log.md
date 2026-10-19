@@ -1,7 +1,8 @@
 # Session log
 
-Every pull request merged into `liondriver-dev`, newest first. The list is generated at each sync from the merge
-commits in the repository, so it is never typed by hand and never falls behind. Each line is the pull request's
+The most recent 120 pull requests merged into `liondriver-dev`, newest first. The list is generated at each sync from
+the merge commits in the repository, so it is never typed by hand and never falls behind; older merges are in the
+[commit history](https://github.com/jherrodthomas/LionDriver/commits/liondriver-dev). Each line is the pull request's
 title; the [glossary](Glossary) decodes the codes in them.
 
 What the log does not show: a change pushed to the branch without a pull request, and the state of a work
@@ -14,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-18
 
+- [#271](https://github.com/jherrodthomas/LionDriver/pull/271) Wiki: the Session log shows the most recent 120 merges, and says so
 - [#267](https://github.com/jherrodthomas/LionDriver/pull/267) RT-3: AIAG-VDA handbook MSR AP table for S 9–10 (DQ-207 A); re-rate MSR rows
 - [#263](https://github.com/jherrodthomas/LionDriver/pull/263) HARA README: a ribbon to move between the guide-word sheets
 - [#261](https://github.com/jherrodthomas/LionDriver/pull/261) WP-H-07 v0.4: close OI-6 (residual risks recorded as R-30 and DF-42)
@@ -139,6 +141,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#146](https://github.com/jherrodthomas/LionDriver/pull/146) SW FMEA rev 1.1: driver-monitoring demo mode (SWF-085) and the forced stop (SWF-086), for FTA finding F-37
 - [#144](https://github.com/jherrodthomas/LionDriver/pull/144) SW FMEA: SWF-062.C1 occurrence 6 → 8, as the other by-design gaps
 - [#145](https://github.com/jherrodthomas/LionDriver/pull/145) WP-S-04 v0.11: steering-override simulation against the SG-05 budget
-- [#143](https://github.com/jherrodthomas/LionDriver/pull/143) System FMEA rev 0.17: link 17 host-software causes to the SW FMEA P2/P3 rows
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
