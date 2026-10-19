@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#298](https://github.com/jherrodthomas/LionDriver/pull/298) Merged under DQ-401 A. Simulation files only (assurance/sim). Every check of this PR's content passes: simulation known scenarios (KS-27 replay, 18 checks), plant model, L2 column, trace and links, living safety case, sysml, docs, pages, static analysis, Octave. The five scons jobs fail in setup on the Hugging Face LFS 404, as on liondriver-dev.
 - [#294](https://github.com/jherrodthomas/LionDriver/pull/294) Merged under DQ-401 A, at the lead's request to merge once CI is green. Documents and assurance/ tooling only. Every check of this PR's own content passes: trace and links, living safety case, sysml, docs, pages, static analysis, the simulation jobs (known scenarios with KS-27 accounted for, plant model, L2 column) and Octave. The only red jobs are the five scons jobs (unit tests, build release, build macOS, process replay, UI report). They fail in setup on the Hugging Face LFS 404 for the 26 missing upstream objects, as on liondriver-dev.
 - [#287](https://github.com/jherrodthomas/LionDriver/pull/287) Merged at the lead's request (2026-10-19). Every check that ran is green: static analysis (ty), build docs, trace and link checks, living safety case, sysml, the simulation jobs, SM-TOY-AUTH and pages. The five scons jobs (build release, build macOS, unit tests, process replay, UI report) failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran, as on liondriver-dev. So the new selfdrived tests and process replay have not run in CI; they ran locally (22 of 24 pass; the 2 that need the compiled Params library fail the same way without the change).
 - [#286](https://github.com/jherrodthomas/LionDriver/pull/286) SOTIF modification cards: Figures 3-1 and 3-2 of WP-C-07, one card per FM
@@ -140,6 +141,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#166](https://github.com/jherrodthomas/LionDriver/pull/166) SW FMEA: DFA cross-references (DFI-25, DFI-29..33), OI-11 measures as actions, DQ-220 → DQ-365
 - [#170](https://github.com/jherrodthomas/LionDriver/pull/170) WP-A-05 v0.7: apply DQ-365 to the STPA (stop in lane, stay held, lock out until the driver responds)
 - [#155](https://github.com/jherrodthomas/LionDriver/pull/155) Sim: reachability pilot with Julia and JuliaReach (CI only)
-- [#121](https://github.com/jherrodthomas/LionDriver/pull/121) WP-A-05 v0.6: every STPA figure generated (control loops, block diagrams, Figure 3-1), checked in CI
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
