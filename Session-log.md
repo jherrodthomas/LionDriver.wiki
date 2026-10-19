@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#325](https://github.com/jherrodthomas/LionDriver/pull/325) CI: fail a change that moves the opendbc or panda pin without a change record (WP-P-07 TL-47)
 - [#324](https://github.com/jherrodthomas/LionDriver/pull/324) CI: run the opendbc Toyota car tests by name in the unit-tests job (pin-e233362 OI-5)
 - [#323](https://github.com/jherrodthomas/LionDriver/pull/323) Every check was green on c442fdf25, including the new top-view step in "simulation known scenarios" and the five scons jobs. 70adda305 adds only liondriver-dev's TARA and HATARA commits, none of which touch this PR's files. fig_sim_ks.py --check, its test, the sim checks and the repo-wide checks pass locally on 70adda305. The README-visuals session approved the look and did the final render check against the pinned Kenney sprites (CC0). Pins are unchanged.
 - [#321](https://github.com/jherrodthomas/LionDriver/pull/321) WP-C-09 v0.8: DS-13 (H-07) and DS-14 (H-09) reached by TS-04; HATARA IX-11 closed
@@ -115,6 +116,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#204](https://github.com/jherrodthomas/LionDriver/pull/204) SWSR-408: only accepted command frames keep authority; EPS-fault siren kept (B2B-04, B2B-05)
 - [#203](https://github.com/jherrodthomas/LionDriver/pull/203) DFA: apply lead decision DQ-055 A (safety limits derived apart from controller tuning)
 - [#208](https://github.com/jherrodthomas/LionDriver/pull/208) WP-A-04 v1.9: BE-1.25 and BE-4.21 cite SM-F1 (SWF-089) and DM-25 (SWF-090)
-- [#206](https://github.com/jherrodthomas/LionDriver/pull/206) Apply DQ-104 B and DQ-087 B: closed courses until legality is confirmed; SGO assessed by the project
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
