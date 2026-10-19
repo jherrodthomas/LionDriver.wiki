@@ -15,6 +15,8 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#283](https://github.com/jherrodthomas/LionDriver/pull/283) Merged under DQ-401 A: documentation and assurance-tooling change (lifecycle figure, its generator and test, CI run line). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
+- [#281](https://github.com/jherrodthomas/LionDriver/pull/281) Merged under DQ-401 A: documentation and assurance-tooling change (figures, their generator and test, CI run line). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#282](https://github.com/jherrodthomas/LionDriver/pull/282) Merged under DQ-401 A: documentation-only change. Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages, snapshot). The only red jobs are the five scons jobs (unit tests, build release, build macOS, Create UI Report, process replay), which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#276](https://github.com/jherrodthomas/LionDriver/pull/276) Merged under DQ-401 A. All assurance, trace, case, sim, lint and docs checks pass. Only the five scons jobs are red, on the upstream LFS 404.
 - [#280](https://github.com/jherrodthomas/LionDriver/pull/280) Merged under DQ-401 A (lead, 2026-10-19). Static analysis and build docs pass. The five scons jobs are red only because 26 objects are missing from the upstream LFS store.
@@ -142,7 +144,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#159](https://github.com/jherrodthomas/LionDriver/pull/159) ODD capped at 110 km/h (DQ-260), gas override kept (DQ-022), item-definition reviewer named (DQ-027) (after #154)
 - [#165](https://github.com/jherrodthomas/LionDriver/pull/165) System FMEA rev 0.24: apply DQ-365 A (stop in lane, hold, lock out) to SFM-ACT-005
 - [#147](https://github.com/jherrodthomas/LionDriver/pull/147) Sim: override.py --scales, ready for the M-08 torque scales (SIM-OI-8)
-- [#151](https://github.com/jherrodthomas/LionDriver/pull/151) Apply DQ-341 (envelope ASIL C) and DQ-365 (stop in lane, stay stopped and held)
-- [#163](https://github.com/jherrodthomas/LionDriver/pull/163) System FMEA rev 0.23: SFM-038, lateral-control warning late, not escalated or missing (FTA BE-2.08, BE-2.24)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
