@@ -116,6 +116,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#201](https://github.com/jherrodthomas/LionDriver/pull/201) Apply DQ-086 option A: release signing key on a hardware token with an escrowed backup
 - [#202](https://github.com/jherrodthomas/LionDriver/pull/202) Apply DQ-052 A (false-FCW re-rating route) and DQ-061 A (TSR-516(a) reworded)
 - [#200](https://github.com/jherrodthomas/LionDriver/pull/200) DFA rev 0.14 / WP-A-03 v0.17: DFI-07 cites SWF-090
-- [#199](https://github.com/jherrodthomas/LionDriver/pull/199) System FMEA rev 0.28: SFM-034 latch mechanism cites SWF-090
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
