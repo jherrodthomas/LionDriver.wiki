@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#329](https://github.com/jherrodthomas/LionDriver/pull/329) Trace Figure 5 fits its last column; state charts get descriptive alt text
 - [#328](https://github.com/jherrodthomas/LionDriver/pull/328) Every check was green on 724b6f61b. f32d4f85d only adds liondriver-dev's later commits (#326 and the folder index), none of which touch this PR's files. vehicle_figures.py --check, fig_sim_readme/fig_sim_plots --check, and the link and table checks pass locally on f32d4f85d. Pins are unchanged.
 - [#327](https://github.com/jherrodthomas/LionDriver/pull/327) Folder index: wrap a long subtitle so it stays inside the 640 px figure
 - [#326](https://github.com/jherrodthomas/LionDriver/pull/326) Simulation: the failure search and the reachability bound as loops
@@ -114,6 +115,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#210](https://github.com/jherrodthomas/LionDriver/pull/210) Register: open DQ-300 in batch 9; F-22/F-32/F-33/F-34 asked in batch 8 (stacked on #209)
 - [#212](https://github.com/jherrodthomas/LionDriver/pull/212) DQ-048: EPS-fault siren persistence 0.7 s; siren within the 1 s warning budget
 - [#211](https://github.com/jherrodthomas/LionDriver/pull/211) Add the wiki as wiki/ in the repository, mirrored to the GitHub wiki on merge
-- [#209](https://github.com/jherrodthomas/LionDriver/pull/209) Decision register: open batch 8 (ten questions)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
