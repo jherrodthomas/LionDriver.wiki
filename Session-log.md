@@ -129,6 +129,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#185](https://github.com/jherrodthomas/LionDriver/pull/185) System FMEA rev 0.26: SFM-018.C3, the panda-side override cause (SWF-087)
 - [#191](https://github.com/jherrodthomas/LionDriver/pull/191) WP-A-04 v1.7: BE-2.08 and MCS-02.1 after the TSR-607 (b)/(c) fix (SWF-088)
 - [#189](https://github.com/jherrodthomas/LionDriver/pull/189) DFA rev 0.13: panda 0a7da85 pinned (panda#17), DM-25 fully coded, DFI-07 stays open
-- [#187](https://github.com/jherrodthomas/LionDriver/pull/187) SW FMEA rev 1.3: lead answers DQ-342, DQ-366, DQ-365 applied; SWF-088 EPS-fault warning; SWF-ACT-055 in progress
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
