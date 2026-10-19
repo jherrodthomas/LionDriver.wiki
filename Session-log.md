@@ -139,6 +139,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#178](https://github.com/jherrodthomas/LionDriver/pull/178) B2B: the harness drives the heartbeat; the model has the engagement window (OI-1)
 - [#171](https://github.com/jherrodthomas/LionDriver/pull/171) Apply DQ-342 (A): EPS fault after an override escalates after 1.5 s
 - [#166](https://github.com/jherrodthomas/LionDriver/pull/166) SW FMEA: DFA cross-references (DFI-25, DFI-29..33), OI-11 measures as actions, DQ-220 → DQ-365
-- [#170](https://github.com/jherrodthomas/LionDriver/pull/170) WP-A-05 v0.7: apply DQ-365 to the STPA (stop in lane, stay held, lock out until the driver responds)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
