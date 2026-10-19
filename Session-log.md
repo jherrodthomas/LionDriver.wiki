@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#340](https://github.com/jherrodthomas/LionDriver/pull/340) SOTIF: R3 stop threshold approved (DQ-262 A) in WP-V-04 and WP-V-02
 - [#338](https://github.com/jherrodthomas/LionDriver/pull/338) Decision register: batch 13 answered (all five, recommended options)
 - [#336](https://github.com/jherrodthomas/LionDriver/pull/336) Workbook viewer for every assurance workbook; decision register batch 12 answered, batch 13 opened
 - [#335](https://github.com/jherrodthomas/LionDriver/pull/335) CI: backfill the 24 LFS objects the upstream store lost
@@ -111,6 +112,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#221](https://github.com/jherrodthomas/LionDriver/pull/221) TSR-634: wheel-touch reminders also bounded by distance driven (SWSR-634)
 - [#220](https://github.com/jherrodthomas/LionDriver/pull/220) WP-M-01 v0.7: §3.1 records why the Corolla E210 is the reference configuration; wiki cites it
 - [#219](https://github.com/jherrodthomas/LionDriver/pull/219) README: link the wiki from the navigation line and the Contributing table
-- [#216](https://github.com/jherrodthomas/LionDriver/pull/216) DFMEA rev 0.8: EPS-fault siren persistence 0.7 s (DQ-048)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
