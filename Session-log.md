@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#276](https://github.com/jherrodthomas/LionDriver/pull/276) Merged under DQ-401 A. All assurance, trace, case, sim, lint and docs checks pass. Only the five scons jobs are red, on the upstream LFS 404.
 - [#280](https://github.com/jherrodthomas/LionDriver/pull/280) Merged under DQ-401 A (lead, 2026-10-19). Static analysis and build docs pass. The five scons jobs are red only because 26 objects are missing from the upstream LFS store.
 - [#272](https://github.com/jherrodthomas/LionDriver/pull/272) Wiki: a page for the assessor
 
@@ -143,6 +144,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#151](https://github.com/jherrodthomas/LionDriver/pull/151) Apply DQ-341 (envelope ASIL C) and DQ-365 (stop in lane, stay stopped and held)
 - [#163](https://github.com/jherrodthomas/LionDriver/pull/163) System FMEA rev 0.23: SFM-038, lateral-control warning late, not escalated or missing (FTA BE-2.08, BE-2.24)
 - [#157](https://github.com/jherrodthomas/LionDriver/pull/157) System FMEA rev 0.21: hazard end effects the SG-03 and SG-05 fault trees rely on
-- [#153](https://github.com/jherrodthomas/LionDriver/pull/153) System FMEA rev 0.20: HZ-013 end effects on SFM-026 and SFM-027 (FTA F-37)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
