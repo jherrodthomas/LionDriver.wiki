@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="t d">
 <title id="t">The decision register at a glance</title>
-<desc id="d">238 questions recorded: 88 queued, 10 open, 37 answered, 91 applied, 12 withdrawn.</desc>
+<desc id="d">238 questions recorded: 88 queued, 10 open, 35 answered, 93 applied, 12 withdrawn.</desc>
 <rect x="0" y="0" width="1280" height="640" rx="0" fill="#FCFCFB"/>
 <rect x="0" y="0" width="1280" height="100" rx="0" fill="#0F1B33"/>
 <text x="40" y="38" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#C9A227" text-anchor="start" letter-spacing="1" style="text-transform:uppercase">LionDriver · decision register</text>
@@ -15,10 +15,10 @@
 <text x="40" y="360" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1A1F2B" text-anchor="start">10</text>
 <text x="40" y="380" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">open now</text>
 <line x1="200" y1="320" x2="346" y2="320" stroke="#1E2D4D" stroke-width="3"/>
-<text x="200" y="360" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1A1F2B" text-anchor="start">91</text>
+<text x="200" y="360" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1A1F2B" text-anchor="start">93</text>
 <text x="200" y="380" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">answered and applied</text>
 <line x1="40" y1="400" x2="186" y2="400" stroke="#7F92B3" stroke-width="3"/>
-<text x="40" y="440" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1A1F2B" text-anchor="start">37</text>
+<text x="40" y="440" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1A1F2B" text-anchor="start">35</text>
 <text x="40" y="460" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">answered, not yet applied</text>
 <line x1="200" y1="400" x2="346" y2="400" stroke="#B9C3D6" stroke-width="3"/>
 <text x="200" y="440" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1A1F2B" text-anchor="start">88</text>
@@ -32,8 +32,8 @@
 <text x="380" y="150" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1A1F2B" text-anchor="start">Where every question stands</text>
 <rect x="380" y="162" width="315.025" height="38" rx="4" fill="#B9C3D6"/>
 <rect x="697.025" y="162" width="35.7983" height="38" rx="4" fill="#C9A227"/>
-<rect x="734.824" y="162" width="132.454" height="38" rx="4" fill="#7F92B3"/>
-<rect x="869.277" y="162" width="325.765" height="38" rx="4" fill="#1E2D4D"/>
+<rect x="734.824" y="162" width="125.294" height="38" rx="4" fill="#7F92B3"/>
+<rect x="862.118" y="162" width="332.924" height="38" rx="4" fill="#1E2D4D"/>
 <rect x="1197.04" y="162" width="42.958" height="38" rx="4" fill="#E3E0D8"/>
 <rect x="380" y="214" width="10" height="10" rx="2" fill="#B9C3D6"/>
 <text x="396" y="223" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1A1F2B" text-anchor="start">88 queued</text>
@@ -42,10 +42,10 @@
 <text x="568" y="223" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1A1F2B" text-anchor="start">10 open</text>
 <text x="568" y="240" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">asked</text>
 <rect x="724" y="214" width="10" height="10" rx="2" fill="#7F92B3"/>
-<text x="740" y="223" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1A1F2B" text-anchor="start">37 answered</text>
+<text x="740" y="223" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1A1F2B" text-anchor="start">35 answered</text>
 <text x="740" y="240" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">change pending</text>
 <rect x="896" y="214" width="10" height="10" rx="2" fill="#1E2D4D"/>
-<text x="912" y="223" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1A1F2B" text-anchor="start">91 applied</text>
+<text x="912" y="223" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1A1F2B" text-anchor="start">93 applied</text>
 <text x="912" y="240" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">change made and recorded</text>
 <rect x="1068" y="214" width="10" height="10" rx="2" fill="#E3E0D8"/>
 <text x="1084" y="223" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1A1F2B" text-anchor="start">12 withdrawn</text>

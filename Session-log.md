@@ -141,6 +141,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#155](https://github.com/jherrodthomas/LionDriver/pull/155) Sim: reachability pilot with Julia and JuliaReach (CI only)
 - [#121](https://github.com/jherrodthomas/LionDriver/pull/121) WP-A-05 v0.6: every STPA figure generated (control loops, block diagrams, Figure 3-1), checked in CI
 - [#174](https://github.com/jherrodthomas/LionDriver/pull/174) EPS-fault prompt after an override escalates after 1.5 s (TSR-607 (b), DQ-342 A)
-- [#172](https://github.com/jherrodthomas/LionDriver/pull/172) SG-08 safe state from DQ-365 A; AOU-16, the PCM standstill hold (after #159, #162)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
