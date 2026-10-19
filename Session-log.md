@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-18
 
+- [#275](https://github.com/jherrodthomas/LionDriver/pull/275) SW FMEA: HZ-006 effects on SWF-055 and SWF-089 (FTA BE-1.25, SG-04)
 - [#273](https://github.com/jherrodthomas/LionDriver/pull/273) WP-C-04 v0.13: §8 RX-loss and SoC-command-loss rows match the reference build
 - [#266](https://github.com/jherrodthomas/LionDriver/pull/266) SOTIF: apply DQ-096 B and DQ-108 A; propose the R3 stop threshold (DQ-262 queued)
 - [#268](https://github.com/jherrodthomas/LionDriver/pull/268) TARA threat scene cards: Figures 9-2 and 9-3, one card per threat scenario
@@ -140,6 +141,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#153](https://github.com/jherrodthomas/LionDriver/pull/153) System FMEA rev 0.20: HZ-013 end effects on SFM-026 and SFM-027 (FTA F-37)
 - [#152](https://github.com/jherrodthomas/LionDriver/pull/152) DFA: host-software shared root causes from the SW FMEA (WP-A-03 §4.8, DFI-29…33)
 - [#161](https://github.com/jherrodthomas/LionDriver/pull/161) FMEA schema: optional fields for the baseline delta, reaction time by layer and the SOTIF boundary
-- [#156](https://github.com/jherrodthomas/LionDriver/pull/156) Decision register: one question for the unresponsive-driver reaction (DQ-365)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
