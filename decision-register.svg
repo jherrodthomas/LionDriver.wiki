@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="t d">
 <title id="t">The decision register at a glance</title>
-<desc id="d">238 questions recorded: 88 queued, 10 open, 27 answered, 101 applied, 12 withdrawn.</desc>
+<desc id="d">239 questions recorded: 89 queued, 10 open, 27 answered, 101 applied, 12 withdrawn.</desc>
 <rect x="0" y="0" width="1280" height="640" rx="0" fill="#FCFCFB"/>
 <rect x="0" y="0" width="1280" height="100" rx="0" fill="#0F1B33"/>
 <text x="40" y="38" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#C9A227" text-anchor="start" letter-spacing="1" style="text-transform:uppercase">LionDriver · decision register</text>
 <text x="40" y="76" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#F4F3EF" text-anchor="start">Questions for the project lead, at a glance</text>
 <text x="1240" y="52" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#B8C2D6" text-anchor="end">Generated from register.yaml</text>
 <text x="1240" y="72" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#B8C2D6" text-anchor="end">rendered at each wiki sync</text>
-<text x="40" y="215" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="88" font-weight="700" fill="#1A1F2B" text-anchor="start" letter-spacing="-2">238</text>
+<text x="40" y="215" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="88" font-weight="700" fill="#1A1F2B" text-anchor="start" letter-spacing="-2">239</text>
 <text x="40" y="245" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1A1F2B" text-anchor="start">questions recorded</text>
 <text x="40" y="268" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4A5160" text-anchor="start">one entry per question the lead alone can</text>
 <text x="40" y="287.6" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#4A5160" text-anchor="start">decide; tasks stay in their work products</text>
@@ -21,7 +21,7 @@
 <text x="40" y="440" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1A1F2B" text-anchor="start">27</text>
 <text x="40" y="460" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">answered, not yet applied</text>
 <line x1="200" y1="400" x2="346" y2="400" stroke="#B9C3D6" stroke-width="3"/>
-<text x="200" y="440" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1A1F2B" text-anchor="start">88</text>
+<text x="200" y="440" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1A1F2B" text-anchor="start">89</text>
 <text x="200" y="460" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">queued, written ahead</text>
 <rect x="40" y="490" width="300" height="96" rx="8" fill="#F4F3EF"/>
 <text x="54" y="512" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4A5160" text-anchor="start" letter-spacing="0.6">HOW ANSWERS ARRIVED</text>
@@ -30,13 +30,13 @@
 <rect x="54" y="552" width="25.3846" height="14" rx="3" fill="#7F92B3"/>
 <text x="87.3846" y="564" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1A1F2B" text-anchor="start">24 in chat</text>
 <text x="380" y="150" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1A1F2B" text-anchor="start">Where every question stands</text>
-<rect x="380" y="162" width="315.025" height="38" rx="4" fill="#B9C3D6"/>
-<rect x="697.025" y="162" width="35.7983" height="38" rx="4" fill="#C9A227"/>
-<rect x="734.824" y="162" width="96.6555" height="38" rx="4" fill="#7F92B3"/>
-<rect x="833.479" y="162" width="361.563" height="38" rx="4" fill="#1E2D4D"/>
-<rect x="1197.04" y="162" width="42.958" height="38" rx="4" fill="#E3E0D8"/>
+<rect x="380" y="162" width="317.272" height="38" rx="4" fill="#B9C3D6"/>
+<rect x="699.272" y="162" width="35.6485" height="38" rx="4" fill="#C9A227"/>
+<rect x="736.921" y="162" width="96.251" height="38" rx="4" fill="#7F92B3"/>
+<rect x="835.172" y="162" width="360.05" height="38" rx="4" fill="#1E2D4D"/>
+<rect x="1197.22" y="162" width="42.7782" height="38" rx="4" fill="#E3E0D8"/>
 <rect x="380" y="214" width="10" height="10" rx="2" fill="#B9C3D6"/>
-<text x="396" y="223" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1A1F2B" text-anchor="start">88 queued</text>
+<text x="396" y="223" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1A1F2B" text-anchor="start">89 queued</text>
 <text x="396" y="240" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">written ahead, not yet asked</text>
 <rect x="552" y="214" width="10" height="10" rx="2" fill="#C9A227"/>
 <text x="568" y="223" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1A1F2B" text-anchor="start">10 open</text>
@@ -89,12 +89,12 @@
 <text x="1112.32" y="342" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#1A1F2B" text-anchor="middle">10 open</text>
 <rect x="1147.29" y="302" width="92.7059" height="66" rx="6" fill="#F4F3EF" stroke="#B9C3D6" stroke-width="1" stroke-dasharray="4 3"/>
 <text x="1193.65" y="324" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#4A5160" text-anchor="middle">queue</text>
-<text x="1193.65" y="346" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5160" text-anchor="middle">88 waiting</text>
+<text x="1193.65" y="346" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5160" text-anchor="middle">89 waiting</text>
 <text x="380" y="410" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1A1F2B" text-anchor="start">How hard to undo</text>
 <rect x="380" y="426" width="123.333" height="14" rx="3" fill="#7F92B3"/>
 <text x="511.333" y="438" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1A1F2B" text-anchor="start">142 easy</text>
-<rect x="380" y="452" width="73.8263" height="14" rx="3" fill="#7F92B3"/>
-<text x="461.826" y="464" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1A1F2B" text-anchor="start">85 revisit at a gate</text>
+<rect x="380" y="452" width="74.6948" height="14" rx="3" fill="#7F92B3"/>
+<text x="462.695" y="464" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1A1F2B" text-anchor="start">86 revisit at a gate</text>
 <rect x="380" y="478" width="9.55399" height="14" rx="3" fill="#7F92B3"/>
 <text x="397.554" y="490" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1A1F2B" text-anchor="start">11 hard, never assumed</text>
 <text x="673.333" y="410" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1A1F2B" text-anchor="start">Which gate it belongs to</text>
@@ -110,11 +110,11 @@
 <text x="701.93" y="522" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1A1F2B" text-anchor="start">G4 · 9</text>
 <rect x="673.333" y="536" width="27.4627" height="10" rx="3" fill="#7F92B3"/>
 <text x="708.796" y="544" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1A1F2B" text-anchor="start">G5 · 12</text>
-<rect x="673.333" y="558" width="50.3483" height="10" rx="3" fill="#E3E0D8"/>
-<text x="731.682" y="566" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#4A5160" text-anchor="start">no gate yet · 22</text>
+<rect x="673.333" y="558" width="52.6368" height="10" rx="3" fill="#E3E0D8"/>
+<text x="733.97" y="566" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#4A5160" text-anchor="start">no gate yet · 23</text>
 <text x="966.667" y="410" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1A1F2B" text-anchor="start">Who decides</text>
-<rect x="966.667" y="426" width="36.859" height="14" rx="3" fill="#C9A227"/>
-<text x="1011.53" y="438" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1A1F2B" text-anchor="start">46 the lead alone</text>
+<rect x="966.667" y="426" width="37.6603" height="14" rx="3" fill="#C9A227"/>
+<text x="1012.33" y="438" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1A1F2B" text-anchor="start">47 the lead alone</text>
 <rect x="966.667" y="452" width="70.5128" height="14" rx="3" fill="#7F92B3"/>
 <text x="1045.18" y="464" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1A1F2B" text-anchor="start">88 a reversible technical choice</text>
 <rect x="966.667" y="478" width="83.3333" height="14" rx="3" fill="#E3E0D8"/>
