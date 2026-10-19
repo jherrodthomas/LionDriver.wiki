@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#286](https://github.com/jherrodthomas/LionDriver/pull/286) SOTIF modification cards: Figures 3-1 and 3-2 of WP-C-07, one card per FM
 - [#274](https://github.com/jherrodthomas/LionDriver/pull/274) FSC FTTI scene cards: Figures 8-1 to 8-3, one card per safety goal
 - [#285](https://github.com/jherrodthomas/LionDriver/pull/285) Merged under DQ-401 A: documentation-only change (trace Figure 9 embedded in assurance/README and wiki/For-the-assessor). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#284](https://github.com/jherrodthomas/LionDriver/pull/284) Merged under DQ-401 A: documentation and assurance-tooling change (README figure embeds; fta_diagrams, gsn_diagrams and gallery generators). Every own check is green, including fta_diagrams --check (trace and link checks) and gsn_diagrams --check (living safety case), static analysis, build docs, sysml, simulation, SM-TOY-AUTH, pages and snapshot. The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
@@ -141,6 +142,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#174](https://github.com/jherrodthomas/LionDriver/pull/174) EPS-fault prompt after an override escalates after 1.5 s (TSR-607 (b), DQ-342 A)
 - [#172](https://github.com/jherrodthomas/LionDriver/pull/172) SG-08 safe state from DQ-365 A; AOU-16, the PCM standstill hold (after #159, #162)
 - [#175](https://github.com/jherrodthomas/LionDriver/pull/175) DFA rev 0.12: opendbc 515b9a2 pinned (opendbc#15), DFI-07 insufficient → open
-- [#168](https://github.com/jherrodthomas/LionDriver/pull/168) Bench checklist and result sheet for the harness box (VS-HW-02, VS-HW-22…24)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
