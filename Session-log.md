@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#326](https://github.com/jherrodthomas/LionDriver/pull/326) Simulation: the failure search and the reachability bound as loops
 - [#325](https://github.com/jherrodthomas/LionDriver/pull/325) CI: fail a change that moves the opendbc or panda pin without a change record (WP-P-07 TL-47)
 - [#324](https://github.com/jherrodthomas/LionDriver/pull/324) CI: run the opendbc Toyota car tests by name in the unit-tests job (pin-e233362 OI-5)
 - [#323](https://github.com/jherrodthomas/LionDriver/pull/323) Every check was green on c442fdf25, including the new top-view step in "simulation known scenarios" and the five scons jobs. 70adda305 adds only liondriver-dev's TARA and HATARA commits, none of which touch this PR's files. fig_sim_ks.py --check, its test, the sim checks and the repo-wide checks pass locally on 70adda305. The README-visuals session approved the look and did the final render check against the pinned Kenney sprites (CC0). Pins are unchanged.
@@ -114,6 +115,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#209](https://github.com/jherrodthomas/LionDriver/pull/209) Decision register: open batch 8 (ten questions)
 - [#205](https://github.com/jherrodthomas/LionDriver/pull/205) Apply DQ-077 A: faster wheel-touch reminders at highway speed (TSR-634; WP-A-05 v0.8)
 - [#204](https://github.com/jherrodthomas/LionDriver/pull/204) SWSR-408: only accepted command frames keep authority; EPS-fault siren kept (B2B-04, B2B-05)
-- [#203](https://github.com/jherrodthomas/LionDriver/pull/203) DFA: apply lead decision DQ-055 A (safety limits derived apart from controller tuning)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
