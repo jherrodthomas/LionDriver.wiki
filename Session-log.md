@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-18
 
+- [#265](https://github.com/jherrodthomas/LionDriver/pull/265) WP-C-08 v0.7: controllability pass criteria drafted for the lead's approval (DQ-034 A)
 - [#270](https://github.com/jherrodthomas/LionDriver/pull/270) WP-C-10 v0.3: CSG-05 also addresses TS-14 (OI-8 for the CAL)
 - [#271](https://github.com/jherrodthomas/LionDriver/pull/271) Wiki: the Session log shows the most recent 120 merges, and says so
 - [#267](https://github.com/jherrodthomas/LionDriver/pull/267) RT-3: AIAG-VDA handbook MSR AP table for S 9–10 (DQ-207 A); re-rate MSR rows
@@ -140,6 +141,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#114](https://github.com/jherrodthomas/LionDriver/pull/114) WP-A-05 v0.5: lead's answers applied to the STPA; every known gap dispositioned
 - [#148](https://github.com/jherrodthomas/LionDriver/pull/148) SG-08: correct BE-8.06 / MCS-08.4, DM demo mode does not switch monitoring off (WP-A-04 v1.5)
 - [#146](https://github.com/jherrodthomas/LionDriver/pull/146) SW FMEA rev 1.1: driver-monitoring demo mode (SWF-085) and the forced stop (SWF-086), for FTA finding F-37
-- [#144](https://github.com/jherrodthomas/LionDriver/pull/144) SW FMEA: SWF-062.C1 occurrence 6 → 8, as the other by-design gaps
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
