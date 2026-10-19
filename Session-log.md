@@ -114,6 +114,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#213](https://github.com/jherrodthomas/LionDriver/pull/213) WP-C-03 v0.4.4: fallback ASILs confirmed by the lead (DQ-031); OI-9 closed
 - [#210](https://github.com/jherrodthomas/LionDriver/pull/210) Register: open DQ-300 in batch 9; F-22/F-32/F-33/F-34 asked in batch 8 (stacked on #209)
 - [#212](https://github.com/jherrodthomas/LionDriver/pull/212) DQ-048: EPS-fault siren persistence 0.7 s; siren within the 1 s warning budget
-- [#211](https://github.com/jherrodthomas/LionDriver/pull/211) Add the wiki as wiki/ in the repository, mirrored to the GitHub wiki on merge
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
