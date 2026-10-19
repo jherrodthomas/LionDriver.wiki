@@ -115,6 +115,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#205](https://github.com/jherrodthomas/LionDriver/pull/205) Apply DQ-077 A: faster wheel-touch reminders at highway speed (TSR-634; WP-A-05 v0.8)
 - [#204](https://github.com/jherrodthomas/LionDriver/pull/204) SWSR-408: only accepted command frames keep authority; EPS-fault siren kept (B2B-04, B2B-05)
 - [#203](https://github.com/jherrodthomas/LionDriver/pull/203) DFA: apply lead decision DQ-055 A (safety limits derived apart from controller tuning)
-- [#208](https://github.com/jherrodthomas/LionDriver/pull/208) WP-A-04 v1.9: BE-1.25 and BE-4.21 cite SM-F1 (SWF-089) and DM-25 (SWF-090)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
