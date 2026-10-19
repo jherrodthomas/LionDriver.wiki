@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#321](https://github.com/jherrodthomas/LionDriver/pull/321) WP-C-09 v0.8: DS-13 (H-07) and DS-14 (H-09) reached by TS-04; HATARA IX-11 closed
 - [#322](https://github.com/jherrodthomas/LionDriver/pull/322) Every check was green on 4169c8b47, including the five scons jobs; the "comment" job was cancelled and only posts the process-replay report. 5007650cd adds only liondriver-dev's later commits (HARA, FMEA cards, assurance.yaml), none of which touch this PR's assurance/sim files. The sim, link, table, trace and process-model checks pass locally on 5007650cd. Pins are unchanged.
 - [#320](https://github.com/jherrodthomas/LionDriver/pull/320) SOTIF: off-highway situations OS-19…OS-21 in WP-C-05, DQ-213 A in WP-C-06
 - [#300](https://github.com/jherrodthomas/LionDriver/pull/300) Merged at the lead's request ("merge #300 when green"). Every check was green on 8bba7c52b, including the five scons jobs now that the LFS store is back. befc0caa5 only adds liondriver-dev's #297 and #316, which touch the FMEA, TARA and field-monitoring docs; none of them overlaps this PR's assurance/sim files. The repo-wide checks (links, tables, trace, process model) and the sim checks pass locally on befc0caa5. Pins are unchanged: opendbc e233362, panda bf8102a.
@@ -115,6 +116,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#206](https://github.com/jherrodthomas/LionDriver/pull/206) Apply DQ-104 B and DQ-087 B: closed courses until legality is confirmed; SGO assessed by the project
 - [#207](https://github.com/jherrodthomas/LionDriver/pull/207) SOTIF: apply DQ-025 B and DQ-026 B
 - [#201](https://github.com/jherrodthomas/LionDriver/pull/201) Apply DQ-086 option A: release signing key on a hardware token with an escrowed backup
-- [#202](https://github.com/jherrodthomas/LionDriver/pull/202) Apply DQ-052 A (false-FCW re-rating route) and DQ-061 A (TSR-516(a) reworded)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
