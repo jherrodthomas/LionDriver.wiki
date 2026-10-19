@@ -138,6 +138,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#164](https://github.com/jherrodthomas/LionDriver/pull/164) SW FMEA rev 1.2: no driver-override check on the LKA path in the envelope (SWF-087, BE-5.05)
 - [#169](https://github.com/jherrodthomas/LionDriver/pull/169) Envelope ASIL B‡ → C in the SysML model, WP-S-03 and WP-W-03 (closes WP-S-03 OI-6)
 - [#179](https://github.com/jherrodthomas/LionDriver/pull/179) EPS fault while steering: lighter prompt after 1.5 s (TSR-607 (c), DQ-366 A); host tests collected by CI
-- [#178](https://github.com/jherrodthomas/LionDriver/pull/178) B2B: the harness drives the heartbeat; the model has the engagement window (OI-1)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
