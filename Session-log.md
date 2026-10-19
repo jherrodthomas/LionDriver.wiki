@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#327](https://github.com/jherrodthomas/LionDriver/pull/327) Folder index: wrap a long subtitle so it stays inside the 640 px figure
 - [#326](https://github.com/jherrodthomas/LionDriver/pull/326) Simulation: the failure search and the reachability bound as loops
 - [#325](https://github.com/jherrodthomas/LionDriver/pull/325) CI: fail a change that moves the opendbc or panda pin without a change record (WP-P-07 TL-47)
 - [#324](https://github.com/jherrodthomas/LionDriver/pull/324) CI: run the opendbc Toyota car tests by name in the unit-tests job (pin-e233362 OI-5)
@@ -114,6 +115,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#211](https://github.com/jherrodthomas/LionDriver/pull/211) Add the wiki as wiki/ in the repository, mirrored to the GitHub wiki on merge
 - [#209](https://github.com/jherrodthomas/LionDriver/pull/209) Decision register: open batch 8 (ten questions)
 - [#205](https://github.com/jherrodthomas/LionDriver/pull/205) Apply DQ-077 A: faster wheel-touch reminders at highway speed (TSR-634; WP-A-05 v0.8)
-- [#204](https://github.com/jherrodthomas/LionDriver/pull/204) SWSR-408: only accepted command frames keep authority; EPS-fault siren kept (B2B-04, B2B-05)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
