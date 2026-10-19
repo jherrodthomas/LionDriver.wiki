@@ -7,6 +7,7 @@
 - [Glossary](Glossary)
 - [Reading the Living Safety Case](Reading-the-Living-Safety-Case)
 - [Standards at a glance](Standards-at-a-glance)
+- [For the assessor](For-the-assessor)
 - [Reference vehicle](Reference-vehicle)
 - [Contributor guide](Contributor-guide)
 - [Reporting a safety concern](Reporting-a-safety-concern)

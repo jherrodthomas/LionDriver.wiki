@@ -6,7 +6,8 @@ Short answers with a link to the record that holds the long one.
 
 No. It is research and development software. It makes no claim of ISO 26262 compliance or ASIL capability and
 is not approved for unsupervised operation. The safety case is being built in public precisely so that this
-stays checkable. See [Reading the Living Safety Case](Reading-the-Living-Safety-Case).
+stays checkable. See [Reading the Living Safety Case](Reading-the-Living-Safety-Case). No independent
+assessment has taken place; [For the assessor](For-the-assessor) says what one would involve.
 
 ## Is it safer than openpilot?
 

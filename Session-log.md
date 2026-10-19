@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-19
+
+- [#272](https://github.com/jherrodthomas/LionDriver/pull/272) Wiki: a page for the assessor
+
 ### 2026-10-18
 
 - [#275](https://github.com/jherrodthomas/LionDriver/pull/275) SW FMEA: HZ-006 effects on SWF-055 and SWF-089 (FTA BE-1.25, SG-04)
@@ -140,6 +144,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#157](https://github.com/jherrodthomas/LionDriver/pull/157) System FMEA rev 0.21: hazard end effects the SG-03 and SG-05 fault trees rely on
 - [#153](https://github.com/jherrodthomas/LionDriver/pull/153) System FMEA rev 0.20: HZ-013 end effects on SFM-026 and SFM-027 (FTA F-37)
 - [#152](https://github.com/jherrodthomas/LionDriver/pull/152) DFA: host-software shared root causes from the SW FMEA (WP-A-03 §4.8, DFI-29…33)
-- [#161](https://github.com/jherrodthomas/LionDriver/pull/161) FMEA schema: optional fields for the baseline delta, reaction time by layer and the SOTIF boundary
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
