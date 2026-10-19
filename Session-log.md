@@ -130,6 +130,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#189](https://github.com/jherrodthomas/LionDriver/pull/189) DFA rev 0.13: panda 0a7da85 pinned (panda#17), DM-25 fully coded, DFI-07 stays open
 - [#187](https://github.com/jherrodthomas/LionDriver/pull/187) SW FMEA rev 1.3: lead answers DQ-342, DQ-366, DQ-365 applied; SWF-088 EPS-fault warning; SWF-ACT-055 in progress
 - [#186](https://github.com/jherrodthomas/LionDriver/pull/186) Pin opendbc 62b89a3: a wrong-length RX frame is an RX fault (ATC-25, B2B-01 closed)
-- [#188](https://github.com/jherrodthomas/LionDriver/pull/188) FTA map and F-38: UE-8.11 names AOU-16 (follow-up to #172)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
