@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#308](https://github.com/jherrodthomas/LionDriver/pull/308) WP-A-04 v1.13: stock-AEB stand-down implemented (DQ-300 A, #292)
 - [#299](https://github.com/jherrodthomas/LionDriver/pull/299) Merged under DQ-401 A: documentation-only change (WP-V-02 v0.13, KS-27 in scenario family SF-3). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#292](https://github.com/jherrodthomas/LionDriver/pull/292) Merged at the lead's request (2026-10-19). Every check that ran is green on ed7c1b4: static analysis (ty), build docs, trace and link checks, living safety case, sysml, the simulation jobs and pages. The five scons jobs (build release, build macOS, unit tests, process replay, UI report) failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran, as on liondriver-dev. test_stock_aeb.py ran locally only (4 of 4 pass).
 - [#298](https://github.com/jherrodthomas/LionDriver/pull/298) Merged under DQ-401 A. Simulation files only (assurance/sim). Every check of this PR's content passes: simulation known scenarios (KS-27 replay, 18 checks), plant model, L2 column, trace and links, living safety case, sysml, docs, pages, static analysis, Octave. The five scons jobs fail in setup on the Hugging Face LFS 404, as on liondriver-dev.
@@ -134,6 +135,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#182](https://github.com/jherrodthomas/LionDriver/pull/182) panda pin to 0a7da85: relay malfunction latched for the ignition cycle (DFA DM-25)
 - [#173](https://github.com/jherrodthomas/LionDriver/pull/173) SW FMEA figures 3-14..3-16: baseline delta, reaction time by layer, SOTIF boundary
 - [#181](https://github.com/jherrodthomas/LionDriver/pull/181) WP-S-02 v0.28: TSR-607 (c) decided (DQ-366 A) and implemented
-- [#180](https://github.com/jherrodthomas/LionDriver/pull/180) WP-A-03 v0.15: OI-11 points at the SW FMEA actions for DFI-25 and DFI-29…33
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
