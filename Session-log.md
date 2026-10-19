@@ -12,8 +12,47 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-18
+
+- [#243](https://github.com/jherrodthomas/LionDriver/pull/243) Wiki: check the pages on every pull request and sync on every merge
+- [#260](https://github.com/jherrodthomas/LionDriver/pull/260) STPA scene cards: Figures 4-2 to 4-4, one sheet per controller
+- [#257](https://github.com/jherrodthomas/LionDriver/pull/257) Decisions: record batch 10, apply the management answers, open batch 11
+- [#259](https://github.com/jherrodthomas/LionDriver/pull/259) WP-A-04 v1.11: apply the lead's FTA answers of 2026-10-18 (DQ-360, DQ-361, DQ-362, DQ-300 A)
+- [#258](https://github.com/jherrodthomas/LionDriver/pull/258) FMEA-MSR: apply DQ-206 A (closing a cause needs measured timing inside the FTTI)
+- [#256](https://github.com/jherrodthomas/LionDriver/pull/256) Hardware: apply DQ-066 A, DQ-068 A, DQ-069 B, DQ-078 A, DQ-211 C
+- [#255](https://github.com/jherrodthomas/LionDriver/pull/255) SOTIF: apply DQ-057 A, release confidence one-sided 95 %
+- [#254](https://github.com/jherrodthomas/LionDriver/pull/254) Apply DQ-206 A (measured timing closes an FMEA cause) and DQ-082 B (refused request ignored)
+- [#253](https://github.com/jherrodthomas/LionDriver/pull/253) Decision register: DQ-037, DQ-364, DQ-369 applied
+- [#252](https://github.com/jherrodthomas/LionDriver/pull/252) HARA v0.5: HE-03.7 (DQ-364 A), ratings per vehicle family (DQ-369 A), engagement speed floor (DQ-280 A)
+- [#251](https://github.com/jherrodthomas/LionDriver/pull/251) SOTIF: DQ-361 A in WP-C-05/06; SH-08 analysed (FI-23, TC-34); TC-33 row SH-06 only
+- [#248](https://github.com/jherrodthomas/LionDriver/pull/248) Apply the lead's schedule, ASPICE, G1-scope and mission-profile answers
+- [#250](https://github.com/jherrodthomas/LionDriver/pull/250) Apply lead answers of 2026-10-18: DQ-300, DQ-360, DQ-221, DQ-280 (all A)
+- [#249](https://github.com/jherrodthomas/LionDriver/pull/249) FMEDA rev 0.5: reuse SG-001/SG-009 rows for SG-02, SG-03, SG-05, SG-06 (DQ-362 A)
+- [#247](https://github.com/jherrodthomas/LionDriver/pull/247) WP-A-05 v0.11: DQ-280 A, off a highway the item refuses to engage
+- [#246](https://github.com/jherrodthomas/LionDriver/pull/246) System FMEA rev 0.29: SFM-ACT-020 open per DQ-300 A (stand down during stock AEB)
+- [#245](https://github.com/jherrodthomas/LionDriver/pull/245) Decision register: record batch 9 answers, open batch 10
+- [#244](https://github.com/jherrodthomas/LionDriver/pull/244) Guide-word scenes for every HARA function, and SOTIF scenes per hazard
+- [#242](https://github.com/jherrodthomas/LionDriver/pull/242) Guide-word scenes: looping animation, labelled function axis
+- [#241](https://github.com/jherrodthomas/LionDriver/pull/241) HARA guide-word scenes: one card per guide word for F-01, generated
+- [#240](https://github.com/jherrodthomas/LionDriver/pull/240) Hazard scenes: scanned CC0 plants, verge grass and urban street furniture
+- [#124](https://github.com/jherrodthomas/LionDriver/pull/124) Simulation S4: MetaDrive bridge as the reference Corolla, panda safety in the loop, CI re-enabled
+- [#239](https://github.com/jherrodthomas/LionDriver/pull/239) Sim README §1.1: how to read a scene dashboard
+- [#237](https://github.com/jherrodthomas/LionDriver/pull/237) Apply the management answers DQ-016, DQ-035, DQ-074, DQ-111, DQ-113
+- [#238](https://github.com/jherrodthomas/LionDriver/pull/238) Sim README: tag the out-of-ODD scenes in the 3D compilation
+- [#236](https://github.com/jherrodthomas/LionDriver/pull/236) Sim README: looping 3D compilation of the three Blender clips
+- [#235](https://github.com/jherrodthomas/LionDriver/pull/235) Scene library: dikhololo_night for the night sky (follow-up to #232)
+- [#234](https://github.com/jherrodthomas/LionDriver/pull/234) README: link the simulation track and its ASIL C loops
+- [#232](https://github.com/jherrodthomas/LionDriver/pull/232) Blender HE scenes: scene library (environments, conditions, traffic, CC0 assets) and condition variants
+- [#233](https://github.com/jherrodthomas/LionDriver/pull/233) Sim README §3.7: loop diagram and animation for each ASIL C hazardous event the plant runs
+- [#231](https://github.com/jherrodthomas/LionDriver/pull/231) Sim README: hero strip, a figure per section, renders and dashboards embedded
+- [#230](https://github.com/jherrodthomas/LionDriver/pull/230) Simulation: 3D Blender scenes and dashboards for every hazardous event and SOTIF hazard
+
 ### 2026-10-17
 
+- [#229](https://github.com/jherrodthomas/LionDriver/pull/229) Decision register: platform follow-on questions DQ-369 and DQ-370
+- [#227](https://github.com/jherrodthomas/LionDriver/pull/227) sim: Corolla E210 for MetaDrive: Blender export script, vehicle class, bridge hook (unrun)
+- [#224](https://github.com/jherrodthomas/LionDriver/pull/224) sim: Corolla E210 3D-model note for layer 3, and DQ-368
+- [#228](https://github.com/jherrodthomas/LionDriver/pull/228) Sim: retire the Julia reachability pilot, keep the bound in numpy
 - [#226](https://github.com/jherrodthomas/LionDriver/pull/226) Wiki infographic: say what the b2b workflow does in plain words
 - [#225](https://github.com/jherrodthomas/LionDriver/pull/225) WP-A-04 v1.10: EPS-fault siren persistence 0.7 s in the fault trees (DQ-048)
 - [#223](https://github.com/jherrodthomas/LionDriver/pull/223) Wiki: two infographics rendered from the records at every sync
@@ -101,41 +140,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#140](https://github.com/jherrodthomas/LionDriver/pull/140) System FMEA rev 0.16: inherited rows follow the SW FMEA at BL-005; ODD up to 110 km/h
 - [#141](https://github.com/jherrodthomas/LionDriver/pull/141) SOTIF: simulation credit per scenario family (DQ-139 A); CARLA deferred to G3 (DQ-261 A)
 - [#142](https://github.com/jherrodthomas/LionDriver/pull/142) SG-07: apply DQ-209 option A (keep comma's harness box) to the fault tree (WP-A-04 v1.4)
-- [#139](https://github.com/jherrodthomas/LionDriver/pull/139) DFA: cite the merged SW FMEA rows SWF-054…057 instead of their pull requests
-- [#138](https://github.com/jherrodthomas/LionDriver/pull/138) WP-S-04 v0.10: simulation cross-check at the 110 km/h ODD bound
-- [#132](https://github.com/jherrodthomas/LionDriver/pull/132) SW FMEA figures 3-12 and 3-13: O×D per element, and what each D rating rests on
-- [#112](https://github.com/jherrodthomas/LionDriver/pull/112) SW FMEA rev 1.0: P3 elements (modeld, localization, camerad, sensord, messaging, manager, updated)
-- [#136](https://github.com/jherrodthomas/LionDriver/pull/136) Simulation at the 110 km/h ODD bound (DQ-260); 120 km/h kept as margin cases
-- [#133](https://github.com/jherrodthomas/LionDriver/pull/133) System FMEA rev 0.15: monitoring actions linked to their TSRs; warning paths compared with WP-S-04 §3.8
-- [#134](https://github.com/jherrodthomas/LionDriver/pull/134) DFA: apply DQ-209 option A (keep comma's harness box, bench-test it)
-- [#111](https://github.com/jherrodthomas/LionDriver/pull/111) SW FMEA rev 0.9: P2 elements (card and Toyota port, driver monitoring, plannerd, radard)
-- [#135](https://github.com/jherrodthomas/LionDriver/pull/135) FSC/TSC: apply HARA v0.4 ASILs (SG-02/03/06 C, SG-08 A)
-- [#127](https://github.com/jherrodthomas/LionDriver/pull/127) Simulation S5: failure search over the plant model (Scenic/VerifAI blocked by an unlicensed dependency)
-- [#95](https://github.com/jherrodthomas/LionDriver/pull/95) SW FMEA rev 0.8: P1 elements re-baselined at BL-005, reference build credited
-- [#126](https://github.com/jherrodthomas/LionDriver/pull/126) Simulation results carry the WP-V-02 §5.3.5 labels; §5.3.1 simulator status updated
-- [#128](https://github.com/jherrodthomas/LionDriver/pull/128) WP-P-07: classify OpenModelica (TL-44) and the simulation stack (TL-45)
-- [#110](https://github.com/jherrodthomas/LionDriver/pull/110) Apply DQ-209 and DQ-320 (option A): keep comma's harness box, bench-test it, SG-07 SPFM shortfall as a recorded deviation
-- [#120](https://github.com/jherrodthomas/LionDriver/pull/120) WP-S-04 v0.8: simulation cross-check of the FTTI estimates and code-derived times
-- [#105](https://github.com/jherrodthomas/LionDriver/pull/105) TSRs from the System FMEA monitoring actions; WP-S-04 warning-path budgets
-- [#94](https://github.com/jherrodthomas/LionDriver/pull/94) FSC/TSC: apply the lead decisions of 2026-10-14 (concept and requirement side)
-- [#116](https://github.com/jherrodthomas/LionDriver/pull/116) FMEA-MSR: simulation results are evidence, not a timing basis or a measurement
-- [#129](https://github.com/jherrodthomas/LionDriver/pull/129) SG-08 fault tree and FTA-FMEA mapping (WP-A-04 v1.3)
-- [#131](https://github.com/jherrodthomas/LionDriver/pull/131) SOTIF: ODD-H speed bound 110 km/h (DQ-260, answered by the lead)
-- [#122](https://github.com/jherrodthomas/LionDriver/pull/122) FTA-FMEA map: add SG-02, SG-03, SG-05, SG-06; correct their trees (WP-A-04 v1.2)
-- [#117](https://github.com/jherrodthomas/LionDriver/pull/117) System FMEA rev 0.11: cite the plant-model results as MSR evidence
-- [#113](https://github.com/jherrodthomas/LionDriver/pull/113) DFA rev 0.9: shared root causes from the SW FMEA (a mode cycle clears the panda's fault reactions)
-- [#103](https://github.com/jherrodthomas/LionDriver/pull/103) FMEA-MSR M3: MSR sheet in the System FMEA and DFMEA review workbooks
-- [#101](https://github.com/jherrodthomas/LionDriver/pull/101) FMEA-MSR M3: Figure 4-2, the MSR overview of the System FMEA and DFMEA
-- [#119](https://github.com/jherrodthomas/LionDriver/pull/119) HARA counts quoted elsewhere: eight safety goals and the new goal ASILs (after #96)
-- [#118](https://github.com/jherrodthomas/LionDriver/pull/118) WP-V-03 §5.4: first simulation result recorded (synthetic, no credit); OI-7
-- [#115](https://github.com/jherrodthomas/LionDriver/pull/115) Simulation track S2: WP-V-03 known scenarios as OpenSCENARIO/OpenDRIVE, replayed in esmini
-- [#96](https://github.com/jherrodthomas/LionDriver/pull/96) HARA v0.4: the lead's answers applied (highway-only ODD, H-09 with SG-08, SG-02/03/06 to ASIL C)
-- [#102](https://github.com/jherrodthomas/LionDriver/pull/102) DFMEA rev 0.7: move to baseline BL-005
-- [#109](https://github.com/jherrodthomas/LionDriver/pull/109) Simulation track: one plant behind the interface, packaged as an FMI 2.0 FMU
-- [#108](https://github.com/jherrodthomas/LionDriver/pull/108) DFA rev 0.7/0.8: insufficient initiators re-checked; DFA part of answered lead decisions
-- [#107](https://github.com/jherrodthomas/LionDriver/pull/107) SG-07 tree re-based on the harness box switches; FTA-FMEA map adds SG-07 (WP-A-04 v1.1)
-- [#106](https://github.com/jherrodthomas/LionDriver/pull/106) Simulation track S0: fault catalog, plant interface spec, stock PCS cases
-- [#104](https://github.com/jherrodthomas/LionDriver/pull/104) Simulation track, layer 1: fault-injection plant model with the panda safety code in the loop
-- [#100](https://github.com/jherrodthomas/LionDriver/pull/100) SOTIF: simulation fidelity-case plan (WP-V-02 §5.3), CARLA assessed; DQ-139 to the lead, DQ-261 queued
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
