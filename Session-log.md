@@ -14,6 +14,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-18
 
+- [#261](https://github.com/jherrodthomas/LionDriver/pull/261) WP-H-07 v0.4: close OI-6 (residual risks recorded as R-30 and DF-42)
 - [#264](https://github.com/jherrodthomas/LionDriver/pull/264) Decisions: record batch 11, apply four answers, open batch 12
 - [#243](https://github.com/jherrodthomas/LionDriver/pull/243) Wiki: check the pages on every pull request and sync on every merge
 - [#260](https://github.com/jherrodthomas/LionDriver/pull/260) STPA scene cards: Figures 4-2 to 4-4, one sheet per controller
@@ -139,6 +140,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#143](https://github.com/jherrodthomas/LionDriver/pull/143) System FMEA rev 0.17: link 17 host-software causes to the SW FMEA P2/P3 rows
 - [#137](https://github.com/jherrodthomas/LionDriver/pull/137) Simulation S3: L2 steering column (OpenModelica FMU) and the SG-05 driver-override study
 - [#140](https://github.com/jherrodthomas/LionDriver/pull/140) System FMEA rev 0.16: inherited rows follow the SW FMEA at BL-005; ODD up to 110 km/h
-- [#141](https://github.com/jherrodthomas/LionDriver/pull/141) SOTIF: simulation credit per scenario family (DQ-139 A); CARLA deferred to G3 (DQ-261 A)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
