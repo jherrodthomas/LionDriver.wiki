@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-18
 
+- [#262](https://github.com/jherrodthomas/LionDriver/pull/262) WP-A-04 v1.12: SG-03 G3.3 for HE-03.7 (DQ-364 A); BE-1.25 in SG-03 G3.3.1 and SG-04 G4.6.1
 - [#269](https://github.com/jherrodthomas/LionDriver/pull/269) Apply DQ-085 B: no spare units; VS-FI-07 on the reference device, TC-05 without destructive steps
 - [#265](https://github.com/jherrodthomas/LionDriver/pull/265) WP-C-08 v0.7: controllability pass criteria drafted for the lead's approval (DQ-034 A)
 - [#270](https://github.com/jherrodthomas/LionDriver/pull/270) WP-C-10 v0.3: CSG-05 also addresses TS-14 (OI-8 for the CAL)
@@ -140,6 +141,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#154](https://github.com/jherrodthomas/LionDriver/pull/154) HARA: the lead's answers to DQ-210 and DQ-212 recorded; DQ-211 deferred
 - [#150](https://github.com/jherrodthomas/LionDriver/pull/150) System FMEA rev 0.19: steering-override and N-3 simulation evidence (no rating credit)
 - [#114](https://github.com/jherrodthomas/LionDriver/pull/114) WP-A-05 v0.5: lead's answers applied to the STPA; every known gap dispositioned
-- [#148](https://github.com/jherrodthomas/LionDriver/pull/148) SG-08: correct BE-8.06 / MCS-08.4, DM demo mode does not switch monitoring off (WP-A-04 v1.5)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
