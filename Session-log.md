@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#380](https://github.com/jherrodthomas/LionDriver/pull/380) fmdtools SG-02 step P4: time to the first cue against the 1 s budget
 - [#377](https://github.com/jherrodthomas/LionDriver/pull/377) fmdtools SG-02 step P3: minimal joint-fault sets against the tree
 - [#378](https://github.com/jherrodthomas/LionDriver/pull/378) sim: engaged mismatch (MCS-02.9), the panda's 1 Hz check in the plant
 - [#376](https://github.com/jherrodthomas/LionDriver/pull/376) CI was green on 89f5eabe6. The head then merged liondriver-dev (#375, fmdtools SG-02 P2). That merge shares only the workflow file with this PR, and only in a different job. On the merge head, straight_drift --check, check_links and folder_index pass locally.
@@ -106,6 +107,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#264](https://github.com/jherrodthomas/LionDriver/pull/264) Decisions: record batch 11, apply four answers, open batch 12
 - [#243](https://github.com/jherrodthomas/LionDriver/pull/243) Wiki: check the pages on every pull request and sync on every merge
 - [#260](https://github.com/jherrodthomas/LionDriver/pull/260) STPA scene cards: Figures 4-2 to 4-4, one sheet per controller
-- [#257](https://github.com/jherrodthomas/LionDriver/pull/257) Decisions: record batch 10, apply the management answers, open batch 11
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
