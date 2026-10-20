@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#345](https://github.com/jherrodthomas/LionDriver/pull/345) DQ-404: siren when the panda revokes because openpilot stopped (pins opendbc 4d1a056, panda 8a69ccf)
 - [#344](https://github.com/jherrodthomas/LionDriver/pull/344) Harness and bench wiring drawings (WireViz) for 04-hardware
 - [#347](https://github.com/jherrodthomas/LionDriver/pull/347) SW FMEA rev 1.7: apply DQ-403 A (#342) to SWF-067.C2, SWF-ACT-079 completed
 - [#346](https://github.com/jherrodthomas/LionDriver/pull/346) Register: DQ-402 and DQ-403 applied (#342 merged)
@@ -111,6 +112,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#227](https://github.com/jherrodthomas/LionDriver/pull/227) sim: Corolla E210 for MetaDrive: Blender export script, vehicle class, bridge hook (unrun)
 - [#224](https://github.com/jherrodthomas/LionDriver/pull/224) sim: Corolla E210 3D-model note for layer 3, and DQ-368
 - [#228](https://github.com/jherrodthomas/LionDriver/pull/228) Sim: retire the Julia reachability pilot, keep the bound in numpy
-- [#226](https://github.com/jherrodthomas/LionDriver/pull/226) Wiki infographic: say what the b2b workflow does in plain words
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
