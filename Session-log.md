@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#349](https://github.com/jherrodthomas/LionDriver/pull/349) Register: DQ-404 applied record names the code change (#345 merged)
 - [#348](https://github.com/jherrodthomas/LionDriver/pull/348) HWSR-701 and FM-HAR-02: a flipped reading also swaps logical CAN buses 0 and 2
 - [#345](https://github.com/jherrodthomas/LionDriver/pull/345) DQ-404: siren when the panda revokes because openpilot stopped (pins opendbc 4d1a056, panda 8a69ccf)
 - [#344](https://github.com/jherrodthomas/LionDriver/pull/344) Harness and bench wiring drawings (WireViz) for 04-hardware
@@ -111,6 +112,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 - [#229](https://github.com/jherrodthomas/LionDriver/pull/229) Decision register: platform follow-on questions DQ-369 and DQ-370
 - [#227](https://github.com/jherrodthomas/LionDriver/pull/227) sim: Corolla E210 for MetaDrive: Blender export script, vehicle class, bridge hook (unrun)
-- [#224](https://github.com/jherrodthomas/LionDriver/pull/224) sim: Corolla E210 3D-model note for layer 3, and DQ-368
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
