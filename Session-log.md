@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#353](https://github.com/jherrodthomas/LionDriver/pull/353) Blender scenes: road look (kerbs, walkway, streaky wet reflections, curved lamp posts, moodier overcast)
 - [#367](https://github.com/jherrodthomas/LionDriver/pull/367) DQ-191 A: SWSR-511, CSR-031 and CSR-121 name ECDSA P-256 with SHA-256
 - [#369](https://github.com/jherrodthomas/LionDriver/pull/369) Review records link the workbook viewer; DQ-360 applied
 - [#365](https://github.com/jherrodthomas/LionDriver/pull/365) trace_map: stop reading IDs inside longer names (WP-H-06, VS-FI-08)
@@ -107,6 +108,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#248](https://github.com/jherrodthomas/LionDriver/pull/248) Apply the lead's schedule, ASPICE, G1-scope and mission-profile answers
 - [#250](https://github.com/jherrodthomas/LionDriver/pull/250) Apply lead answers of 2026-10-18: DQ-300, DQ-360, DQ-221, DQ-280 (all A)
 - [#249](https://github.com/jherrodthomas/LionDriver/pull/249) FMEDA rev 0.5: reuse SG-001/SG-009 rows for SG-02, SG-03, SG-05, SG-06 (DQ-362 A)
-- [#247](https://github.com/jherrodthomas/LionDriver/pull/247) WP-A-05 v0.11: DQ-280 A, off a highway the item refuses to engage
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
