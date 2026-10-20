@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#373](https://github.com/jherrodthomas/LionDriver/pull/373) fmdtools pilot: TE-02 plan, P0 setup and P1 SG-02 model in CI
 - [#374](https://github.com/jherrodthomas/LionDriver/pull/374) selfdrived: announce the no-response stop before it starts (TSR-624)
 - [#370](https://github.com/jherrodthomas/LionDriver/pull/370) Decision register: DQ-191 applied (#364, #367)
 - [#372](https://github.com/jherrodthomas/LionDriver/pull/372) selfdrived: latch the minimum-risk manoeuvre until the driver takes over (TSR-633)
@@ -107,6 +108,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#256](https://github.com/jherrodthomas/LionDriver/pull/256) Hardware: apply DQ-066 A, DQ-068 A, DQ-069 B, DQ-078 A, DQ-211 C
 - [#255](https://github.com/jherrodthomas/LionDriver/pull/255) SOTIF: apply DQ-057 A, release confidence one-sided 95 %
 - [#254](https://github.com/jherrodthomas/LionDriver/pull/254) Apply DQ-206 A (measured timing closes an FMEA cause) and DQ-082 B (refused request ignored)
-- [#253](https://github.com/jherrodthomas/LionDriver/pull/253) Decision register: DQ-037, DQ-364, DQ-369 applied
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
