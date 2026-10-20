@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-20
+
+- [#330](https://github.com/jherrodthomas/LionDriver/pull/330) Blender gallery: the remaining new-look clips (follow-up to #279)
+
 ### 2026-10-19
 
 - [#351](https://github.com/jherrodthomas/LionDriver/pull/351) Lateral edge-case search: families as data, edge-case catalogue mapped to the HARA, nine scenes
@@ -108,6 +112,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#232](https://github.com/jherrodthomas/LionDriver/pull/232) Blender HE scenes: scene library (environments, conditions, traffic, CC0 assets) and condition variants
 - [#233](https://github.com/jherrodthomas/LionDriver/pull/233) Sim README §3.7: loop diagram and animation for each ASIL C hazardous event the plant runs
 - [#231](https://github.com/jherrodthomas/LionDriver/pull/231) Sim README: hero strip, a figure per section, renders and dashboards embedded
-- [#230](https://github.com/jherrodthomas/LionDriver/pull/230) Simulation: 3D Blender scenes and dashboards for every hazardous event and SOTIF hazard
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
