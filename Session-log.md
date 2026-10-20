@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#342](https://github.com/jherrodthomas/LionDriver/pull/342) DQ-403: hold a setting changed while engaged until disengagement (reference platform); DQ-402 recorded
 - [#337](https://github.com/jherrodthomas/LionDriver/pull/337) Blender gallery: re-render all 90 dashboards with the look fixes
 - [#341](https://github.com/jherrodthomas/LionDriver/pull/341) Decision register: DQ-404 applied (#339, TSR-516(b))
 - [#340](https://github.com/jherrodthomas/LionDriver/pull/340) SOTIF: R3 stop threshold approved (DQ-262 A) in WP-V-04 and WP-V-02
@@ -111,6 +112,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#225](https://github.com/jherrodthomas/LionDriver/pull/225) WP-A-04 v1.10: EPS-fault siren persistence 0.7 s in the fault trees (DQ-048)
 - [#223](https://github.com/jherrodthomas/LionDriver/pull/223) Wiki: two infographics rendered from the records at every sync
 - [#222](https://github.com/jherrodthomas/LionDriver/pull/222) Wiki: figures on eight pages, embedded from the repository; two flows as Mermaid
-- [#221](https://github.com/jherrodthomas/LionDriver/pull/221) TSR-634: wheel-touch reminders also bounded by distance driven (SWSR-634)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
