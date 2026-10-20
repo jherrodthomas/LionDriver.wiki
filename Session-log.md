@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#365](https://github.com/jherrodthomas/LionDriver/pull/365) trace_map: stop reading IDs inside longer names (WP-H-06, VS-FI-08)
 - [#362](https://github.com/jherrodthomas/LionDriver/pull/362) WP-W-02 v0.38: SWSR-635, 635a, 635b refine TSR-635 (first DM alert ≤ 6 s end to end)
 - [#360](https://github.com/jherrodthomas/LionDriver/pull/360) Octave timing-loop model and animated FTTI figure
 - [#359](https://github.com/jherrodthomas/LionDriver/pull/359) WP-S-04 v0.19: FHTI and EOTI, warning paths in Figure 5-1, M-06 at 0.1 s
@@ -107,6 +108,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#247](https://github.com/jherrodthomas/LionDriver/pull/247) WP-A-05 v0.11: DQ-280 A, off a highway the item refuses to engage
 - [#246](https://github.com/jherrodthomas/LionDriver/pull/246) System FMEA rev 0.29: SFM-ACT-020 open per DQ-300 A (stand down during stock AEB)
 - [#245](https://github.com/jherrodthomas/LionDriver/pull/245) Decision register: record batch 9 answers, open batch 10
-- [#244](https://github.com/jherrodthomas/LionDriver/pull/244) Guide-word scenes for every HARA function, and SOTIF scenes per hazard
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
