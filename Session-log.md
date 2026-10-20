@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#344](https://github.com/jherrodthomas/LionDriver/pull/344) Harness and bench wiring drawings (WireViz) for 04-hardware
 - [#347](https://github.com/jherrodthomas/LionDriver/pull/347) SW FMEA rev 1.7: apply DQ-403 A (#342) to SWF-067.C2, SWF-ACT-079 completed
 - [#346](https://github.com/jherrodthomas/LionDriver/pull/346) Register: DQ-402 and DQ-403 applied (#342 merged)
 - [#342](https://github.com/jherrodthomas/LionDriver/pull/342) DQ-403: hold a setting changed while engaged until disengagement (reference platform); DQ-402 recorded
@@ -111,6 +112,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#224](https://github.com/jherrodthomas/LionDriver/pull/224) sim: Corolla E210 3D-model note for layer 3, and DQ-368
 - [#228](https://github.com/jherrodthomas/LionDriver/pull/228) Sim: retire the Julia reachability pilot, keep the bound in numpy
 - [#226](https://github.com/jherrodthomas/LionDriver/pull/226) Wiki infographic: say what the b2b workflow does in plain words
-- [#225](https://github.com/jherrodthomas/LionDriver/pull/225) WP-A-04 v1.10: EPS-fault siren persistence 0.7 s in the fault trees (DQ-048)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
