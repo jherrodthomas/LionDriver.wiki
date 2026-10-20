@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#350](https://github.com/jherrodthomas/LionDriver/pull/350) Wiring follow-ups: Figure 2-1 probes, VS-HW-13 bus check, FMEDA wire-end IDs
 - [#349](https://github.com/jherrodthomas/LionDriver/pull/349) Register: DQ-404 applied record names the code change (#345 merged)
 - [#348](https://github.com/jherrodthomas/LionDriver/pull/348) HWSR-701 and FM-HAR-02: a flipped reading also swaps logical CAN buses 0 and 2
 - [#345](https://github.com/jherrodthomas/LionDriver/pull/345) DQ-404: siren when the panda revokes because openpilot stopped (pins opendbc 4d1a056, panda 8a69ccf)
@@ -111,6 +112,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 ### 2026-10-17
 
 - [#229](https://github.com/jherrodthomas/LionDriver/pull/229) Decision register: platform follow-on questions DQ-369 and DQ-370
-- [#227](https://github.com/jherrodthomas/LionDriver/pull/227) sim: Corolla E210 for MetaDrive: Blender export script, vehicle class, bridge hook (unrun)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
