@@ -110,6 +110,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#244](https://github.com/jherrodthomas/LionDriver/pull/244) Guide-word scenes for every HARA function, and SOTIF scenes per hazard
 - [#242](https://github.com/jherrodthomas/LionDriver/pull/242) Guide-word scenes: looping animation, labelled function axis
 - [#241](https://github.com/jherrodthomas/LionDriver/pull/241) HARA guide-word scenes: one card per guide word for F-01, generated
-- [#240](https://github.com/jherrodthomas/LionDriver/pull/240) Hazard scenes: scanned CC0 plants, verge grass and urban street furniture
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
