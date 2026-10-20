@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#358](https://github.com/jherrodthomas/LionDriver/pull/358) assurance: bring controlsMismatch, cruiseMismatch and SYS-040 texts up to the code
 - [#356](https://github.com/jherrodthomas/LionDriver/pull/356) docs: speed planning and perception models pages with ten generated figures
 - [#357](https://github.com/jherrodthomas/LionDriver/pull/357) assurance: move the selfdrived.py citations of the living documents with the code
 - [#355](https://github.com/jherrodthomas/LionDriver/pull/355) docs: driving and path planning page with three generated figures
@@ -111,6 +112,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#239](https://github.com/jherrodthomas/LionDriver/pull/239) Sim README §1.1: how to read a scene dashboard
 - [#237](https://github.com/jherrodthomas/LionDriver/pull/237) Apply the management answers DQ-016, DQ-035, DQ-074, DQ-111, DQ-113
 - [#238](https://github.com/jherrodthomas/LionDriver/pull/238) Sim README: tag the out-of-ODD scenes in the 3D compilation
-- [#236](https://github.com/jherrodthomas/LionDriver/pull/236) Sim README: looping 3D compilation of the three Blender clips
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
