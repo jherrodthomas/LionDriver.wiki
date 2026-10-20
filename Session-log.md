@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-19
 
+- [#351](https://github.com/jherrodthomas/LionDriver/pull/351) Lateral edge-case search: families as data, edge-case catalogue mapped to the HARA, nine scenes
 - [#350](https://github.com/jherrodthomas/LionDriver/pull/350) Wiring follow-ups: Figure 2-1 probes, VS-HW-13 bus check, FMEDA wire-end IDs
 - [#349](https://github.com/jherrodthomas/LionDriver/pull/349) Register: DQ-404 applied record names the code change (#345 merged)
 - [#348](https://github.com/jherrodthomas/LionDriver/pull/348) HWSR-701 and FM-HAR-02: a flipped reading also swaps logical CAN buses 0 and 2
@@ -108,9 +109,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#233](https://github.com/jherrodthomas/LionDriver/pull/233) Sim README §3.7: loop diagram and animation for each ASIL C hazardous event the plant runs
 - [#231](https://github.com/jherrodthomas/LionDriver/pull/231) Sim README: hero strip, a figure per section, renders and dashboards embedded
 - [#230](https://github.com/jherrodthomas/LionDriver/pull/230) Simulation: 3D Blender scenes and dashboards for every hazardous event and SOTIF hazard
-
-### 2026-10-17
-
-- [#229](https://github.com/jherrodthomas/LionDriver/pull/229) Decision register: platform follow-on questions DQ-369 and DQ-370
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
