@@ -111,6 +111,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#240](https://github.com/jherrodthomas/LionDriver/pull/240) Hazard scenes: scanned CC0 plants, verge grass and urban street furniture
 - [#124](https://github.com/jherrodthomas/LionDriver/pull/124) Simulation S4: MetaDrive bridge as the reference Corolla, panda safety in the loop, CI re-enabled
 - [#239](https://github.com/jherrodthomas/LionDriver/pull/239) Sim README §1.1: how to read a scene dashboard
-- [#237](https://github.com/jherrodthomas/LionDriver/pull/237) Apply the management answers DQ-016, DQ-035, DQ-074, DQ-111, DQ-113
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
