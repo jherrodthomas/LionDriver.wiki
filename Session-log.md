@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#376](https://github.com/jherrodthomas/LionDriver/pull/376) CI was green on 89f5eabe6. The head then merged liondriver-dev (#375, fmdtools SG-02 P2). That merge shares only the workflow file with this PR, and only in a different job. On the merge head, straight_drift --check, check_links and folder_index pass locally.
 - [#375](https://github.com/jherrodthomas/LionDriver/pull/375) fmdtools SG-02 step P2: single faults in three road phases
 - [#373](https://github.com/jherrodthomas/LionDriver/pull/373) fmdtools pilot: TE-02 plan, P0 setup and P1 SG-02 model in CI
 - [#374](https://github.com/jherrodthomas/LionDriver/pull/374) selfdrived: announce the no-response stop before it starts (TSR-624)
@@ -107,6 +108,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#259](https://github.com/jherrodthomas/LionDriver/pull/259) WP-A-04 v1.11: apply the lead's FTA answers of 2026-10-18 (DQ-360, DQ-361, DQ-362, DQ-300 A)
 - [#258](https://github.com/jherrodthomas/LionDriver/pull/258) FMEA-MSR: apply DQ-206 A (closing a cause needs measured timing inside the FTTI)
 - [#256](https://github.com/jherrodthomas/LionDriver/pull/256) Hardware: apply DQ-066 A, DQ-068 A, DQ-069 B, DQ-078 A, DQ-211 C
-- [#255](https://github.com/jherrodthomas/LionDriver/pull/255) SOTIF: apply DQ-057 A, release confidence one-sided 95 %
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
