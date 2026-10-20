@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#377](https://github.com/jherrodthomas/LionDriver/pull/377) fmdtools SG-02 step P3: minimal joint-fault sets against the tree
 - [#378](https://github.com/jherrodthomas/LionDriver/pull/378) sim: engaged mismatch (MCS-02.9), the panda's 1 Hz check in the plant
 - [#376](https://github.com/jherrodthomas/LionDriver/pull/376) CI was green on 89f5eabe6. The head then merged liondriver-dev (#375, fmdtools SG-02 P2). That merge shares only the workflow file with this PR, and only in a different job. On the merge head, straight_drift --check, check_links and folder_index pass locally.
 - [#375](https://github.com/jherrodthomas/LionDriver/pull/375) fmdtools SG-02 step P2: single faults in three road phases
@@ -107,6 +108,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#260](https://github.com/jherrodthomas/LionDriver/pull/260) STPA scene cards: Figures 4-2 to 4-4, one sheet per controller
 - [#257](https://github.com/jherrodthomas/LionDriver/pull/257) Decisions: record batch 10, apply the management answers, open batch 11
 - [#259](https://github.com/jherrodthomas/LionDriver/pull/259) WP-A-04 v1.11: apply the lead's FTA answers of 2026-10-18 (DQ-360, DQ-361, DQ-362, DQ-300 A)
-- [#258](https://github.com/jherrodthomas/LionDriver/pull/258) FMEA-MSR: apply DQ-206 A (closing a cause needs measured timing inside the FTTI)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
