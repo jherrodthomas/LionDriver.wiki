@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#356](https://github.com/jherrodthomas/LionDriver/pull/356) docs: speed planning and perception models pages with ten generated figures
 - [#357](https://github.com/jherrodthomas/LionDriver/pull/357) assurance: move the selfdrived.py citations of the living documents with the code
 - [#355](https://github.com/jherrodthomas/LionDriver/pull/355) docs: driving and path planning page with three generated figures
 - [#354](https://github.com/jherrodthomas/LionDriver/pull/354) Gallery: re-render HE-02.1, HE-07.1 and HE-07.2 for the siren on revocation
@@ -111,6 +112,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#237](https://github.com/jherrodthomas/LionDriver/pull/237) Apply the management answers DQ-016, DQ-035, DQ-074, DQ-111, DQ-113
 - [#238](https://github.com/jherrodthomas/LionDriver/pull/238) Sim README: tag the out-of-ODD scenes in the 3D compilation
 - [#236](https://github.com/jherrodthomas/LionDriver/pull/236) Sim README: looping 3D compilation of the three Blender clips
-- [#235](https://github.com/jherrodthomas/LionDriver/pull/235) Scene library: dikhololo_night for the night sky (follow-up to #232)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
