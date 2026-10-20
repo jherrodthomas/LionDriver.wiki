@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#352](https://github.com/jherrodthomas/LionDriver/pull/352) Gallery: heavy-traffic, low-visibility variants of the nine edge-case scenes
 - [#330](https://github.com/jherrodthomas/LionDriver/pull/330) Blender gallery: the remaining new-look clips (follow-up to #279)
 
 ### 2026-10-19
@@ -111,6 +112,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#234](https://github.com/jherrodthomas/LionDriver/pull/234) README: link the simulation track and its ASIL C loops
 - [#232](https://github.com/jherrodthomas/LionDriver/pull/232) Blender HE scenes: scene library (environments, conditions, traffic, CC0 assets) and condition variants
 - [#233](https://github.com/jherrodthomas/LionDriver/pull/233) Sim README §3.7: loop diagram and animation for each ASIL C hazardous event the plant runs
-- [#231](https://github.com/jherrodthomas/LionDriver/pull/231) Sim README: hero strip, a figure per section, renders and dashboards embedded
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
