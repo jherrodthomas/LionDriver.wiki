@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#360](https://github.com/jherrodthomas/LionDriver/pull/360) Octave timing-loop model and animated FTTI figure
 - [#359](https://github.com/jherrodthomas/LionDriver/pull/359) WP-S-04 v0.19: FHTI and EOTI, warning paths in Figure 5-1, M-06 at 0.1 s
 - [#358](https://github.com/jherrodthomas/LionDriver/pull/358) assurance: bring controlsMismatch, cruiseMismatch and SYS-040 texts up to the code
 - [#356](https://github.com/jherrodthomas/LionDriver/pull/356) docs: speed planning and perception models pages with ten generated figures
@@ -110,6 +111,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#241](https://github.com/jherrodthomas/LionDriver/pull/241) HARA guide-word scenes: one card per guide word for F-01, generated
 - [#240](https://github.com/jherrodthomas/LionDriver/pull/240) Hazard scenes: scanned CC0 plants, verge grass and urban street furniture
 - [#124](https://github.com/jherrodthomas/LionDriver/pull/124) Simulation S4: MetaDrive bridge as the reference Corolla, panda safety in the loop, CI re-enabled
-- [#239](https://github.com/jherrodthomas/LionDriver/pull/239) Sim README §1.1: how to read a scene dashboard
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
