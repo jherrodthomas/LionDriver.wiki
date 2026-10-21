@@ -15,6 +15,8 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#400](https://github.com/jherrodthomas/LionDriver/pull/400) WP-A-04 v1.17: BE-2.14 lists the TSR-516(c) siren and the (b) triggers still missing
+- [#397](https://github.com/jherrodthomas/LionDriver/pull/397) TE-03: NASA FRET pilot, panda TSRs in FRETish, formalised by FRET and checked in CI
 - [#392](https://github.com/jherrodthomas/LionDriver/pull/392) WP-W-02 v0.43: SWSR wording aligned with the code and TSR v0.53; envelope SWSR ASILs follow their TSRs
 - [#390](https://github.com/jherrodthomas/LionDriver/pull/390) Dashboards of the longitudinal and hand-over edge-case scenes
 
@@ -104,10 +106,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#282](https://github.com/jherrodthomas/LionDriver/pull/282) Merged under DQ-401 A: documentation-only change. Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages, snapshot). The only red jobs are the five scons jobs (unit tests, build release, build macOS, Create UI Report, process replay), which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#276](https://github.com/jherrodthomas/LionDriver/pull/276) Merged under DQ-401 A. All assurance, trace, case, sim, lint and docs checks pass. Only the five scons jobs are red, on the upstream LFS 404.
 - [#280](https://github.com/jherrodthomas/LionDriver/pull/280) Merged under DQ-401 A (lead, 2026-10-19). Static analysis and build docs pass. The five scons jobs are red only because 26 objects are missing from the upstream LFS store.
-- [#272](https://github.com/jherrodthomas/LionDriver/pull/272) Wiki: a page for the assessor
-
-### 2026-10-18
-
-- [#275](https://github.com/jherrodthomas/LionDriver/pull/275) SW FMEA: HZ-006 effects on SWF-055 and SWF-089 (FTA BE-1.25, SG-04)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
