@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-21
+
+- [#390](https://github.com/jherrodthomas/LionDriver/pull/390) Dashboards of the longitudinal and hand-over edge-case scenes
+
 ### 2026-10-20
 
 - [#394](https://github.com/jherrodthomas/LionDriver/pull/394) Wiki: deriving and writing safety requirements
@@ -105,6 +109,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 - [#275](https://github.com/jherrodthomas/LionDriver/pull/275) SW FMEA: HZ-006 effects on SWF-055 and SWF-089 (FTA BE-1.25, SG-04)
 - [#273](https://github.com/jherrodthomas/LionDriver/pull/273) WP-C-04 v0.13: §8 RX-loss and SoC-command-loss rows match the reference build
-- [#266](https://github.com/jherrodthomas/LionDriver/pull/266) SOTIF: apply DQ-096 B and DQ-108 A; propose the R3 stop threshold (DQ-262 queued)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
