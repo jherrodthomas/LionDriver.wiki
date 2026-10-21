@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#402](https://github.com/jherrodthomas/LionDriver/pull/402) VS-FI-10 (b): reference the engaged-mismatch HIL test
 - [#405](https://github.com/jherrodthomas/LionDriver/pull/405) Pin panda 3a8b7c2: HIL test for the engaged mismatch (no firmware change)
 - [#398](https://github.com/jherrodthomas/LionDriver/pull/398) System FMEA rev 0.33: SFM-005.C2 and SFM-006.C1 record the panda siren on a SoC stall
 - [#403](https://github.com/jherrodthomas/LionDriver/pull/403) FSR-02.05 trigger widened to match TSR-516(b)/(c); six-routes page follow-ups
