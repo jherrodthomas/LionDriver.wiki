@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#394](https://github.com/jherrodthomas/LionDriver/pull/394) Wiki: deriving and writing safety requirements
 - [#391](https://github.com/jherrodthomas/LionDriver/pull/391) TSR-103, TSR-307(a), TSR-516, FSR-01.02: wording aligned with the code (FRET pilot FF-01…FF-07)
 - [#393](https://github.com/jherrodthomas/LionDriver/pull/393) Process: plan view, the process model as one linked Jantt chart (WP-P-11 §7)
 - [#389](https://github.com/jherrodthomas/LionDriver/pull/389) FMEDA: phone cards, a spreadsheet view and a live worksheet
@@ -105,6 +106,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#275](https://github.com/jherrodthomas/LionDriver/pull/275) SW FMEA: HZ-006 effects on SWF-055 and SWF-089 (FTA BE-1.25, SG-04)
 - [#273](https://github.com/jherrodthomas/LionDriver/pull/273) WP-C-04 v0.13: §8 RX-loss and SoC-command-loss rows match the reference build
 - [#266](https://github.com/jherrodthomas/LionDriver/pull/266) SOTIF: apply DQ-096 B and DQ-108 A; propose the R3 stop threshold (DQ-262 queued)
-- [#268](https://github.com/jherrodthomas/LionDriver/pull/268) TARA threat scene cards: Figures 9-2 and 9-3, one card per threat scenario
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
