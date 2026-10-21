@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#392](https://github.com/jherrodthomas/LionDriver/pull/392) WP-W-02 v0.43: SWSR wording aligned with the code and TSR v0.53; envelope SWSR ASILs follow their TSRs
 - [#390](https://github.com/jherrodthomas/LionDriver/pull/390) Dashboards of the longitudinal and hand-over edge-case scenes
 
 ### 2026-10-20
@@ -108,6 +109,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 ### 2026-10-18
 
 - [#275](https://github.com/jherrodthomas/LionDriver/pull/275) SW FMEA: HZ-006 effects on SWF-055 and SWF-089 (FTA BE-1.25, SG-04)
-- [#273](https://github.com/jherrodthomas/LionDriver/pull/273) WP-C-04 v0.13: §8 RX-loss and SoC-command-loss rows match the reference build
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
