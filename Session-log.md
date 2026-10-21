@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#388](https://github.com/jherrodthomas/LionDriver/pull/388) WP-A-04 v1.16: SG-02 siren cue after the TE-02 fmdtools sweep; SG-05 FMEDA estimate
 - [#387](https://github.com/jherrodthomas/LionDriver/pull/387) Blender scenes: surroundings (horizon, terrain, 3D verge plants, distant objects, cloud shadows, spray, road wear, camera look)
 - [#386](https://github.com/jherrodthomas/LionDriver/pull/386) Failure search: longitudinal and hand-over families (HE-03, HE-04, HE-06, HE-07.3)
 - [#385](https://github.com/jherrodthomas/LionDriver/pull/385) Decision register: DQ-408 engaged-mismatch fix, applied
@@ -105,6 +106,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#262](https://github.com/jherrodthomas/LionDriver/pull/262) WP-A-04 v1.12: SG-03 G3.3 for HE-03.7 (DQ-364 A); BE-1.25 in SG-03 G3.3.1 and SG-04 G4.6.1
 - [#269](https://github.com/jherrodthomas/LionDriver/pull/269) Apply DQ-085 B: no spare units; VS-FI-07 on the reference device, TC-05 without destructive steps
 - [#265](https://github.com/jherrodthomas/LionDriver/pull/265) WP-C-08 v0.7: controllability pass criteria drafted for the lead's approval (DQ-034 A)
-- [#270](https://github.com/jherrodthomas/LionDriver/pull/270) WP-C-10 v0.3: CSG-05 also addresses TS-14 (OI-8 for the CAL)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
