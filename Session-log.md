@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#405](https://github.com/jherrodthomas/LionDriver/pull/405) Pin panda 3a8b7c2: HIL test for the engaged mismatch (no firmware change)
 - [#398](https://github.com/jherrodthomas/LionDriver/pull/398) System FMEA rev 0.33: SFM-005.C2 and SFM-006.C1 record the panda siren on a SoC stall
 - [#403](https://github.com/jherrodthomas/LionDriver/pull/403) FSR-02.05 trigger widened to match TSR-516(b)/(c); six-routes page follow-ups
 - [#404](https://github.com/jherrodthomas/LionDriver/pull/404) Wiki: embed the generated route, anatomy and TSR-516(c) figures in the requirements page
@@ -105,6 +106,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#294](https://github.com/jherrodthomas/LionDriver/pull/294) Merged under DQ-401 A, at the lead's request to merge once CI is green. Documents and assurance/ tooling only. Every check of this PR's own content passes: trace and links, living safety case, sysml, docs, pages, static analysis, the simulation jobs (known scenarios with KS-27 accounted for, plant model, L2 column) and Octave. The only red jobs are the five scons jobs (unit tests, build release, build macOS, process replay, UI report). They fail in setup on the Hugging Face LFS 404 for the 26 missing upstream objects, as on liondriver-dev.
 - [#287](https://github.com/jherrodthomas/LionDriver/pull/287) Merged at the lead's request (2026-10-19). Every check that ran is green: static analysis (ty), build docs, trace and link checks, living safety case, sysml, the simulation jobs, SM-TOY-AUTH and pages. The five scons jobs (build release, build macOS, unit tests, process replay, UI report) failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran, as on liondriver-dev. So the new selfdrived tests and process replay have not run in CI; they ran locally (22 of 24 pass; the 2 that need the compiled Params library fail the same way without the change).
 - [#286](https://github.com/jherrodthomas/LionDriver/pull/286) SOTIF modification cards: Figures 3-1 and 3-2 of WP-C-07, one card per FM
-- [#274](https://github.com/jherrodthomas/LionDriver/pull/274) FSC FTTI scene cards: Figures 8-1 to 8-3, one card per safety goal
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
