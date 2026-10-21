@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#421](https://github.com/jherrodthomas/LionDriver/pull/421) wiki: After release (ISO 26262 Part 7), general overview and LionDriver's retrofit lifecycle
 - [#419](https://github.com/jherrodthomas/LionDriver/pull/419) Decision register: DQ-409 applied (Fault Lab page)
 - [#420](https://github.com/jherrodthomas/LionDriver/pull/420) wiki: Hardware safety and interference (FIT, SPFM, LFM, PMHF and FFI explained)
 - [#418](https://github.com/jherrodthomas/LionDriver/pull/418) wiki: From hazard to test, one requirement chain (SG-01) in seven animations
@@ -114,6 +115,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#300](https://github.com/jherrodthomas/LionDriver/pull/300) Merged at the lead's request ("merge #300 when green"). Every check was green on 8bba7c52b, including the five scons jobs now that the LFS store is back. befc0caa5 only adds liondriver-dev's #297 and #316, which touch the FMEA, TARA and field-monitoring docs; none of them overlaps this PR's assurance/sim files. The repo-wide checks (links, tables, trace, process model) and the sim checks pass locally on befc0caa5. Pins are unchanged: opendbc e233362, panda bf8102a.
 - [#311](https://github.com/jherrodthomas/LionDriver/pull/311) Pin opendbc e233362: final ACCEL_CMD rate limit, no positive command during stock AEB (OI-15, SWSR-713h)
 - [#279](https://github.com/jherrodthomas/LionDriver/pull/279) Blender gallery: re-render all 90 dashboards and 16 clips with the CC0 assets and the Corolla mesh
-- [#308](https://github.com/jherrodthomas/LionDriver/pull/308) WP-A-04 v1.13: stock-AEB stand-down implemented (DQ-300 A, #292)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
