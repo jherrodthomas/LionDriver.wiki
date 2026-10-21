@@ -63,6 +63,7 @@ defeaters are published on purpose: they show exactly what is left to do.
 
 ## Where next
 
+- [From hazard to test](From-hazard-to-test): one chain from a hazard to the tests whose results become evidence.
 - [Reading the Living Safety Case](Reading-the-Living-Safety-Case): the dashboard, figure by figure.
 - [Deriving and writing safety requirements](Deriving-and-writing-safety-requirements) and
   [Building a fault tree](Building-a-fault-tree): where the claims' requirements and analyses come from.
