@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#395](https://github.com/jherrodthomas/LionDriver/pull/395) FSC: one requirement, six routes, and the anatomy of a requirement
 - [#396](https://github.com/jherrodthomas/LionDriver/pull/396) Stale records from the requirement-routes walk: fmdtools README counts, WP-V-05 v0.7
 - [#400](https://github.com/jherrodthomas/LionDriver/pull/400) WP-A-04 v1.17: BE-2.14 lists the TSR-516(c) siren and the (b) triggers still missing
 - [#397](https://github.com/jherrodthomas/LionDriver/pull/397) TE-03: NASA FRET pilot, panda TSRs in FRETish, formalised by FRET and checked in CI
@@ -105,6 +106,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#283](https://github.com/jherrodthomas/LionDriver/pull/283) Merged under DQ-401 A: documentation and assurance-tooling change (lifecycle figure, its generator and test, CI run line). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#281](https://github.com/jherrodthomas/LionDriver/pull/281) Merged under DQ-401 A: documentation and assurance-tooling change (figures, their generator and test, CI run line). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#282](https://github.com/jherrodthomas/LionDriver/pull/282) Merged under DQ-401 A: documentation-only change. Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages, snapshot). The only red jobs are the five scons jobs (unit tests, build release, build macOS, Create UI Report, process replay), which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
-- [#276](https://github.com/jherrodthomas/LionDriver/pull/276) Merged under DQ-401 A. All assurance, trace, case, sim, lint and docs checks pass. Only the five scons jobs are red, on the upstream LFS 404.
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
