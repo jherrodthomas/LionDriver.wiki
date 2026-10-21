@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#404](https://github.com/jherrodthomas/LionDriver/pull/404) Wiki: embed the generated route, anatomy and TSR-516(c) figures in the requirements page
 - [#401](https://github.com/jherrodthomas/LionDriver/pull/401) WP-A-05 v0.15: siren triggers in LS-05/LS-20; new LS-37, selfdrived stops while the heartbeat goes on
 - [#399](https://github.com/jherrodthomas/LionDriver/pull/399) SW FMEA rev 1.8: engaged-mismatch 0.3 s and siren cases since panda f4803c5 (text only)
 - [#395](https://github.com/jherrodthomas/LionDriver/pull/395) FSC: one requirement, six routes, and the anatomy of a requirement
@@ -105,6 +106,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#274](https://github.com/jherrodthomas/LionDriver/pull/274) FSC FTTI scene cards: Figures 8-1 to 8-3, one card per safety goal
 - [#285](https://github.com/jherrodthomas/LionDriver/pull/285) Merged under DQ-401 A: documentation-only change (trace Figure 9 embedded in assurance/README and wiki/For-the-assessor). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#284](https://github.com/jherrodthomas/LionDriver/pull/284) Merged under DQ-401 A: documentation and assurance-tooling change (README figure embeds; fta_diagrams, gsn_diagrams and gallery generators). Every own check is green, including fta_diagrams --check (trace and link checks) and gsn_diagrams --check (living safety case), static analysis, build docs, sysml, simulation, SM-TOY-AUTH, pages and snapshot. The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
-- [#283](https://github.com/jherrodthomas/LionDriver/pull/283) Merged under DQ-401 A: documentation and assurance-tooling change (lifecycle figure, its generator and test, CI run line). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
