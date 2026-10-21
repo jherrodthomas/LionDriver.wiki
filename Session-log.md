@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#382](https://github.com/jherrodthomas/LionDriver/pull/382) Pin panda f4803c5: heartbeat "not engaged" revokes within 0.3 s, siren if cruise stays on (TSR-307(a), TSR-516(c))
 - [#381](https://github.com/jherrodthomas/LionDriver/pull/381) FMEDA format and UI review: targets per goal, SG-05 estimate, review pages, what-if page
 - [#380](https://github.com/jherrodthomas/LionDriver/pull/380) fmdtools SG-02 step P4: time to the first cue against the 1 s budget
 - [#377](https://github.com/jherrodthomas/LionDriver/pull/377) fmdtools SG-02 step P3: minimal joint-fault sets against the tree
@@ -106,6 +107,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#263](https://github.com/jherrodthomas/LionDriver/pull/263) HARA README: a ribbon to move between the guide-word sheets
 - [#261](https://github.com/jherrodthomas/LionDriver/pull/261) WP-H-07 v0.4: close OI-6 (residual risks recorded as R-30 and DF-42)
 - [#264](https://github.com/jherrodthomas/LionDriver/pull/264) Decisions: record batch 11, apply four answers, open batch 12
-- [#243](https://github.com/jherrodthomas/LionDriver/pull/243) Wiki: check the pages on every pull request and sync on every merge
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
