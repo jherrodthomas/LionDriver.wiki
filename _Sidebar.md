@@ -5,6 +5,7 @@
 - [How the repository is organized](How-the-repository-is-organized)
 - [How decisions are made](How-decisions-are-made)
 - [Glossary](Glossary)
+- [What is a safety case?](What-is-a-safety-case)
 - [Reading the Living Safety Case](Reading-the-Living-Safety-Case)
 - [Standards at a glance](Standards-at-a-glance)
 - [Deriving and writing safety requirements](Deriving-and-writing-safety-requirements)

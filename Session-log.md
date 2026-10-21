@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#416](https://github.com/jherrodthomas/LionDriver/pull/416) wiki: What is a safety case?, four animated explainers drawn from the case records
 - [#415](https://github.com/jherrodthomas/LionDriver/pull/415) DFA: check every fault tree AND gate against the WP-A-03 claims and a shared-resource map
 - [#412](https://github.com/jherrodthomas/LionDriver/pull/412) WP-W-02 v0.44: Δ_down rule in SWSR-104, worded to dist_to_meas_check (FRET FF-08)
 - [#411](https://github.com/jherrodthomas/LionDriver/pull/411) TSR-103, TSR-104: wording aligned with dist_to_meas_check (FRET realizability FF-08)
@@ -110,6 +111,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#311](https://github.com/jherrodthomas/LionDriver/pull/311) Pin opendbc e233362: final ACCEL_CMD rate limit, no positive command during stock AEB (OI-15, SWSR-713h)
 - [#279](https://github.com/jherrodthomas/LionDriver/pull/279) Blender gallery: re-render all 90 dashboards and 16 clips with the CC0 assets and the Corolla mesh
 - [#308](https://github.com/jherrodthomas/LionDriver/pull/308) WP-A-04 v1.13: stock-AEB stand-down implemented (DQ-300 A, #292)
-- [#299](https://github.com/jherrodthomas/LionDriver/pull/299) Merged under DQ-401 A: documentation-only change (WP-V-02 v0.13, KS-27 in scenario family SF-3). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
