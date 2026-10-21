@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-20
 
+- [#393](https://github.com/jherrodthomas/LionDriver/pull/393) Process: plan view, the process model as one linked Jantt chart (WP-P-11 §7)
 - [#389](https://github.com/jherrodthomas/LionDriver/pull/389) FMEDA: phone cards, a spreadsheet view and a live worksheet
 - [#388](https://github.com/jherrodthomas/LionDriver/pull/388) WP-A-04 v1.16: SG-02 siren cue after the TE-02 fmdtools sweep; SG-05 FMEDA estimate
 - [#387](https://github.com/jherrodthomas/LionDriver/pull/387) Blender scenes: surroundings (horizon, terrain, 3D verge plants, distant objects, cloud shadows, spray, road wear, camera look)
@@ -105,6 +106,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#266](https://github.com/jherrodthomas/LionDriver/pull/266) SOTIF: apply DQ-096 B and DQ-108 A; propose the R3 stop threshold (DQ-262 queued)
 - [#268](https://github.com/jherrodthomas/LionDriver/pull/268) TARA threat scene cards: Figures 9-2 and 9-3, one card per threat scenario
 - [#262](https://github.com/jherrodthomas/LionDriver/pull/262) WP-A-04 v1.12: SG-03 G3.3 for HE-03.7 (DQ-364 A); BE-1.25 in SG-03 G3.3.1 and SG-04 G4.6.1
-- [#269](https://github.com/jherrodthomas/LionDriver/pull/269) Apply DQ-085 B: no spare units; VS-FI-07 on the reference device, TC-05 without destructive steps
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
