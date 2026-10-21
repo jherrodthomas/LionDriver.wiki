@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#413](https://github.com/jherrodthomas/LionDriver/pull/413) wiki: Building a fault tree, a page for first-timers (symbols, item → tree, AND/OR, two traps)
 - [#409](https://github.com/jherrodthomas/LionDriver/pull/409) sim: vehicle specs, the reference Corolla from public data and physics
 - [#410](https://github.com/jherrodthomas/LionDriver/pull/410) wiki: animated requirement explainers (anatomy, vague → verifiable), colour-coded by part
 - [#408](https://github.com/jherrodthomas/LionDriver/pull/408) Workbook viewer rebuilt after #87
@@ -108,6 +109,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#308](https://github.com/jherrodthomas/LionDriver/pull/308) WP-A-04 v1.13: stock-AEB stand-down implemented (DQ-300 A, #292)
 - [#299](https://github.com/jherrodthomas/LionDriver/pull/299) Merged under DQ-401 A: documentation-only change (WP-V-02 v0.13, KS-27 in scenario family SF-3). Every own check is green (static analysis, build docs, trace and link, living safety case, sysml, simulation, pages). The only red jobs are the five scons jobs, which failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran.
 - [#292](https://github.com/jherrodthomas/LionDriver/pull/292) Merged at the lead's request (2026-10-19). Every check that ran is green on ed7c1b4: static analysis (ty), build docs, trace and link checks, living safety case, sysml, the simulation jobs and pages. The five scons jobs (build release, build macOS, unit tests, process replay, UI report) failed in op.sh setup on the upstream Hugging Face git-lfs 404 before any test ran, as on liondriver-dev. test_stock_aeb.py ran locally only (4 of 4 pass).
-- [#298](https://github.com/jherrodthomas/LionDriver/pull/298) Merged under DQ-401 A. Simulation files only (assurance/sim). Every check of this PR's content passes: simulation known scenarios (KS-27 replay, 18 checks), plant model, L2 column, trace and links, living safety case, sysml, docs, pages, static analysis, Octave. The five scons jobs fail in setup on the Hugging Face LFS 404, as on liondriver-dev.
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
