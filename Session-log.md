@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#410](https://github.com/jherrodthomas/LionDriver/pull/410) wiki: animated requirement explainers (anatomy, vague → verifiable), colour-coded by part
 - [#408](https://github.com/jherrodthomas/LionDriver/pull/408) Workbook viewer rebuilt after #87
 - [#407](https://github.com/jherrodthomas/LionDriver/pull/407) sim: Project Chrono pilot, the silent assist loss on a multibody vehicle
 - [#406](https://github.com/jherrodthomas/LionDriver/pull/406) VS-FI-10 (b): test_16 is in the pin since 3a8b7c2
