@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#420](https://github.com/jherrodthomas/LionDriver/pull/420) wiki: Hardware safety and interference (FIT, SPFM, LFM, PMHF and FFI explained)
 - [#418](https://github.com/jherrodthomas/LionDriver/pull/418) wiki: From hazard to test, one requirement chain (SG-01) in seven animations
 - [#417](https://github.com/jherrodthomas/LionDriver/pull/417) TE-02 P5: SG-02 Fault Lab page, generated from the records
 - [#416](https://github.com/jherrodthomas/LionDriver/pull/416) wiki: What is a safety case?, four animated explainers drawn from the case records

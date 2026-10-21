@@ -11,6 +11,7 @@
 - [From hazard to test](From-hazard-to-test)
 - [Deriving and writing safety requirements](Deriving-and-writing-safety-requirements)
 - [Building a fault tree](Building-a-fault-tree)
+- [Hardware safety and interference](Hardware-safety-and-interference)
 - [For the assessor](For-the-assessor)
 - [Reference vehicle](Reference-vehicle)
 - [Contributor guide](Contributor-guide)
