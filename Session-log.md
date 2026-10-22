@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-22
 
+- [#432](https://github.com/jherrodthomas/LionDriver/pull/432) TE-03 P3/P4: realizability with Kind 2 and Copilot monitors over the panda code
 - [#430](https://github.com/jherrodthomas/LionDriver/pull/430) wiki: SOTIF and ISO 26262, seven animated explainers
 - [#427](https://github.com/jherrodthomas/LionDriver/pull/427) fmdtools: SG-01 and SG-03 fault models, sweeps and Fault Lab pages; DQ-417 applied
 - [#428](https://github.com/jherrodthomas/LionDriver/pull/428) Low-sun scenes under the real I-85 corridor sun; HE-01.6 dashboard
