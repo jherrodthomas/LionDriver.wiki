@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-22
 
+- [#439](https://github.com/jherrodthomas/LionDriver/pull/439) Trace: bring the AI lane (AIR, DSR) into the trace data
 - [#438](https://github.com/jherrodthomas/LionDriver/pull/438) Trace: bring the SOTIF chain (SH, FI, TC, FM) into the trace data
 - [#437](https://github.com/jherrodthomas/LionDriver/pull/437) Clips of the four longitudinal and hand-over edge-case scenes
 - [#436](https://github.com/jherrodthomas/LionDriver/pull/436) wiki: Integrated standards, one system not five; name DS-04/DS-06 in the hazard log
