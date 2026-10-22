@@ -13,6 +13,7 @@
 - [Building a fault tree](Building-a-fault-tree)
 - [Hardware safety and interference](Hardware-safety-and-interference)
 - [After release (ISO 26262 Part 7)](After-release)
+- [SOTIF and ISO 26262](SOTIF-and-ISO-26262)
 - [For the assessor](For-the-assessor)
 - [Reference vehicle](Reference-vehicle)
 - [Contributor guide](Contributor-guide)
