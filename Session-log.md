@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-21
 
+- [#423](https://github.com/jherrodthomas/LionDriver/pull/423) DQ-417: fmdtools SG-06 model, sweeps and Fault Lab page
 - [#424](https://github.com/jherrodthomas/LionDriver/pull/424) records: bring four stale statements up to date
 - [#422](https://github.com/jherrodthomas/LionDriver/pull/422) Clips of the nine lateral edge-case scenes; render long clips in parts
 - [#421](https://github.com/jherrodthomas/LionDriver/pull/421) wiki: After release (ISO 26262 Part 7), general overview and LionDriver's retrofit lifecycle
