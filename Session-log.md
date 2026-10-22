@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-22
 
+- [#429](https://github.com/jherrodthomas/LionDriver/pull/429) Apply batch 15 (ten answers, all A) and open batch 16
 - [#426](https://github.com/jherrodthomas/LionDriver/pull/426) Apply four answers (DQ-406, DQ-407, DQ-411, DQ-416) and open batch 15
 
 ### 2026-10-21
@@ -121,6 +122,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#322](https://github.com/jherrodthomas/LionDriver/pull/322) Every check was green on 4169c8b47, including the five scons jobs; the "comment" job was cancelled and only posts the process-replay report. 5007650cd adds only liondriver-dev's later commits (HARA, FMEA cards, assurance.yaml), none of which touch this PR's assurance/sim files. The sim, link, table, trace and process-model checks pass locally on 5007650cd. Pins are unchanged.
 - [#320](https://github.com/jherrodthomas/LionDriver/pull/320) SOTIF: off-highway situations OS-19…OS-21 in WP-C-05, DQ-213 A in WP-C-06
 - [#300](https://github.com/jherrodthomas/LionDriver/pull/300) Merged at the lead's request ("merge #300 when green"). Every check was green on 8bba7c52b, including the five scons jobs now that the LFS store is back. befc0caa5 only adds liondriver-dev's #297 and #316, which touch the FMEA, TARA and field-monitoring docs; none of them overlaps this PR's assurance/sim files. The repo-wide checks (links, tables, trace, process model) and the sim checks pass locally on befc0caa5. Pins are unchanged: opendbc e233362, panda bf8102a.
-- [#311](https://github.com/jherrodthomas/LionDriver/pull/311) Pin opendbc e233362: final ACCEL_CMD rate limit, no positive command during stock AEB (OI-15, SWSR-713h)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
