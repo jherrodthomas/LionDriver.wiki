@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-22
 
+- [#440](https://github.com/jherrodthomas/LionDriver/pull/440) Trace: bring the cybersecurity lane (TS, CSG, CSR) into the trace data
 - [#431](https://github.com/jherrodthomas/LionDriver/pull/431) Blender scenes: CC-BY building, car and trailer kits (busy city streets, farmsteads, varied traffic)
 - [#439](https://github.com/jherrodthomas/LionDriver/pull/439) Trace: bring the AI lane (AIR, DSR) into the trace data
 - [#438](https://github.com/jherrodthomas/LionDriver/pull/438) Trace: bring the SOTIF chain (SH, FI, TC, FM) into the trace data
