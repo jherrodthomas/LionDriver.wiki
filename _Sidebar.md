@@ -14,6 +14,7 @@
 - [Hardware safety and interference](Hardware-safety-and-interference)
 - [After release (ISO 26262 Part 7)](After-release)
 - [SOTIF and ISO 26262](SOTIF-and-ISO-26262)
+- [Cybersecurity and ISO/SAE 21434](Cybersecurity-and-ISO-21434)
 - [For the assessor](For-the-assessor)
 - [Reference vehicle](Reference-vehicle)
 - [Contributor guide](Contributor-guide)
