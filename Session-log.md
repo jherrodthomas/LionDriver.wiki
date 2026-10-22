@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-22
 
+- [#435](https://github.com/jherrodthomas/LionDriver/pull/435) wiki: ASPICE, is the process capable? Seven animated explainers
 - [#434](https://github.com/jherrodthomas/LionDriver/pull/434) wiki: AI safety and ISO/PAS 8800, eight animated explainers
 - [#433](https://github.com/jherrodthomas/LionDriver/pull/433) wiki: Cybersecurity and ISO/SAE 21434, eight animated explainers
 - [#432](https://github.com/jherrodthomas/LionDriver/pull/432) TE-03 P3/P4: realizability with Kind 2 and Copilot monitors over the panda code

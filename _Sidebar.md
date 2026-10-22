@@ -16,6 +16,7 @@
 - [SOTIF and ISO 26262](SOTIF-and-ISO-26262)
 - [Cybersecurity and ISO/SAE 21434](Cybersecurity-and-ISO-21434)
 - [AI safety and ISO/PAS 8800](AI-safety-and-ISO-PAS-8800)
+- [ASPICE: is the process capable?](ASPICE-process-capability)
 - [For the assessor](For-the-assessor)
 - [Reference vehicle](Reference-vehicle)
 - [Contributor guide](Contributor-guide)
