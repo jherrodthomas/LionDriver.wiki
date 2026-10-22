@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-22
+
+- [#426](https://github.com/jherrodthomas/LionDriver/pull/426) Apply four answers (DQ-406, DQ-407, DQ-411, DQ-416) and open batch 15
+
 ### 2026-10-21
 
 - [#425](https://github.com/jherrodthomas/LionDriver/pull/425) Open DQ-406 and DQ-407; cite low-sun hours for TC-01
