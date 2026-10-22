@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-22
 
+- [#428](https://github.com/jherrodthomas/LionDriver/pull/428) Low-sun scenes under the real I-85 corridor sun; HE-01.6 dashboard
 - [#429](https://github.com/jherrodthomas/LionDriver/pull/429) Apply batch 15 (ten answers, all A) and open batch 16
 - [#426](https://github.com/jherrodthomas/LionDriver/pull/426) Apply four answers (DQ-406, DQ-407, DQ-411, DQ-416) and open batch 15
 
