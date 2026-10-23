@@ -11,6 +11,7 @@
 - [Standards at a glance](Standards-at-a-glance)
 - [From hazard to test](From-hazard-to-test)
 - [Deriving and writing safety requirements](Deriving-and-writing-safety-requirements)
+- [ASIL decomposition](ASIL-decomposition)
 - [Building a fault tree](Building-a-fault-tree)
 - [Hardware safety and interference](Hardware-safety-and-interference)
 - [After release (ISO 26262 Part 7)](After-release)

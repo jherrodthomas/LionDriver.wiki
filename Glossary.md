@@ -40,6 +40,7 @@ revision and status.
 | `BL-` | Baseline: a frozen, named state of the record. The dashboard names the baseline and the commit it was taken at | [`assurance/case/baselines/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case/baselines) |
 | `CFG-` | Vehicle configuration | [`assurance/case/configurations/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case/configurations), [vehicle register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/docs/liondriver/vehicles/README.md) |
 | `DQ-` | Decision question for the project lead | [Decision register](How-decisions-are-made) |
+| `DEC-`, `IR-` | ASIL decomposition record and independence requirement; `B(C)` is an element developed to ASIL B for an ASIL C goal ([explained](ASIL-decomposition)) | [WP-A-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-01-asil-decomposition.md) |
 | `GAP-` | A gap between the inherited baseline and what the safety goals need | [Gap assessment](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/00-assessment/gap-assessment.md) |
 | `TL-` | A tool, with its classification | [WP-P-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-07-tool-classification-qualification.md) |
 | `FI-` | Field incident case, for example `FI-2026-001` | [Field monitoring register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/docs/safety/field-monitoring/REGISTER.md) |

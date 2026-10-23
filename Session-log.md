@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-23
 
+- [#448](https://github.com/jherrodthomas/LionDriver/pull/448) Wiki: ASIL decomposition, what it is and what it isn't
 - [#447](https://github.com/jherrodthomas/LionDriver/pull/447) Wiki: How LionDriver works, second batch (who is in charge, failures, stock, ODD)
 - [#446](https://github.com/jherrodthomas/LionDriver/pull/446) Wiki: How LionDriver works, three animated explainers of the product
 
