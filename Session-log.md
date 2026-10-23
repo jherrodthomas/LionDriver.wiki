@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-22
 
+- [#443](https://github.com/jherrodthomas/LionDriver/pull/443) Trace: link the inherited safety tests to their requirements (links/verification.yaml)
 - [#441](https://github.com/jherrodthomas/LionDriver/pull/441) Trace: bring the ASPICE lane (SYS) into the trace data
 - [#440](https://github.com/jherrodthomas/LionDriver/pull/440) Trace: bring the cybersecurity lane (TS, CSG, CSR) into the trace data
 - [#431](https://github.com/jherrodthomas/LionDriver/pull/431) Blender scenes: CC-BY building, car and trailer kits (busy city streets, farmsteads, varied traffic)
@@ -132,6 +133,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#325](https://github.com/jherrodthomas/LionDriver/pull/325) CI: fail a change that moves the opendbc or panda pin without a change record (WP-P-07 TL-47)
 - [#324](https://github.com/jherrodthomas/LionDriver/pull/324) CI: run the opendbc Toyota car tests by name in the unit-tests job (pin-e233362 OI-5)
 - [#323](https://github.com/jherrodthomas/LionDriver/pull/323) Every check was green on c442fdf25, including the new top-view step in "simulation known scenarios" and the five scons jobs. 70adda305 adds only liondriver-dev's TARA and HATARA commits, none of which touch this PR's files. fig_sim_ks.py --check, its test, the sim checks and the repo-wide checks pass locally on 70adda305. The README-visuals session approved the look and did the final render check against the pinned Kenney sprites (CC0). Pins are unchanged.
-- [#321](https://github.com/jherrodthomas/LionDriver/pull/321) WP-C-09 v0.8: DS-13 (H-07) and DS-14 (H-09) reached by TS-04; HATARA IX-11 closed
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
