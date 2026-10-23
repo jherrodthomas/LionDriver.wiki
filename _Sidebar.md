@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Roadmap and status](Roadmap-and-status)
+- [How LionDriver works](How-LionDriver-works)
 - [How the repository is organized](How-the-repository-is-organized)
 - [How decisions are made](How-decisions-are-made)
 - [Glossary](Glossary)

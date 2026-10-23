@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-23
+
+- [#446](https://github.com/jherrodthomas/LionDriver/pull/446) Wiki: How LionDriver works, three animated explainers of the product
+
 ### 2026-10-22
 
 - [#444](https://github.com/jherrodthomas/LionDriver/pull/444) Trace: link the LionDriver Toyota tests and panda host suites to their requirements
@@ -132,6 +136,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#327](https://github.com/jherrodthomas/LionDriver/pull/327) Folder index: wrap a long subtitle so it stays inside the 640 px figure
 - [#326](https://github.com/jherrodthomas/LionDriver/pull/326) Simulation: the failure search and the reachability bound as loops
 - [#325](https://github.com/jherrodthomas/LionDriver/pull/325) CI: fail a change that moves the opendbc or panda pin without a change record (WP-P-07 TL-47)
-- [#324](https://github.com/jherrodthomas/LionDriver/pull/324) CI: run the opendbc Toyota car tests by name in the unit-tests job (pin-e233362 OI-5)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
