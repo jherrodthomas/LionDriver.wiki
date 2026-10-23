@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-23
 
+- [#447](https://github.com/jherrodthomas/LionDriver/pull/447) Wiki: How LionDriver works, second batch (who is in charge, failures, stock, ODD)
 - [#446](https://github.com/jherrodthomas/LionDriver/pull/446) Wiki: How LionDriver works, three animated explainers of the product
 
 ### 2026-10-22
@@ -135,6 +136,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#328](https://github.com/jherrodthomas/LionDriver/pull/328) Every check was green on 724b6f61b. f32d4f85d only adds liondriver-dev's later commits (#326 and the folder index), none of which touch this PR's files. vehicle_figures.py --check, fig_sim_readme/fig_sim_plots --check, and the link and table checks pass locally on f32d4f85d. Pins are unchanged.
 - [#327](https://github.com/jherrodthomas/LionDriver/pull/327) Folder index: wrap a long subtitle so it stays inside the 640 px figure
 - [#326](https://github.com/jherrodthomas/LionDriver/pull/326) Simulation: the failure search and the reachability bound as loops
-- [#325](https://github.com/jherrodthomas/LionDriver/pull/325) CI: fail a change that moves the opendbc or panda pin without a change record (WP-P-07 TL-47)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
