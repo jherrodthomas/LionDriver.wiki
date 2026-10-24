@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-24
 
+- [#460](https://github.com/jherrodthomas/LionDriver/pull/460) Abbreviations: one list, defined on every covered page and figure
 - [#459](https://github.com/jherrodthomas/LionDriver/pull/459) TARA page: the analysis itself, with the item boundary in the cybersecurity view
 - [#458](https://github.com/jherrodthomas/LionDriver/pull/458) HARA page: the analysis itself, with the item's functions in the hazard view
 - [#457](https://github.com/jherrodthomas/LionDriver/pull/457) 03-system README: systems-engineering alignment (INCOSE, NASA) with N2 and VCRM from the SysML model
