@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-24
+
+- [#451](https://github.com/jherrodthomas/LionDriver/pull/451) Concept phase: item and environment models (WP-C-12, CON-15)
+
 ### 2026-10-23
 
 - [#450](https://github.com/jherrodthomas/LionDriver/pull/450) Link the hazard-scene gallery page from the READMEs
@@ -135,6 +139,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#335](https://github.com/jherrodthomas/LionDriver/pull/335) CI: backfill the 24 LFS objects the upstream store lost
 - [#334](https://github.com/jherrodthomas/LionDriver/pull/334) WP-A-02 v0.11: generate Figure 3-1 (FFI interference map) and check it in CI
 - [#333](https://github.com/jherrodthomas/LionDriver/pull/333) WP-A-04 v1.14: close the opendbc ramp-down residual of MCS-07.10 (BE-7.13)
-- [#329](https://github.com/jherrodthomas/LionDriver/pull/329) Trace Figure 5 fits its last column; state charts get descriptive alt text
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
