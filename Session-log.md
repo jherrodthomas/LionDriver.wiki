@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-24
 
+- [#463](https://github.com/jherrodthomas/LionDriver/pull/463) Cybersecurity concept page: goals, claims and the concept on the item
 - [#461](https://github.com/jherrodthomas/LionDriver/pull/461) Item definition page: the item, its elements and its four views
 - [#460](https://github.com/jherrodthomas/LionDriver/pull/460) Abbreviations: one list, defined on every covered page and figure
 - [#459](https://github.com/jherrodthomas/LionDriver/pull/459) TARA page: the analysis itself, with the item boundary in the cybersecurity view
@@ -141,6 +142,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#346](https://github.com/jherrodthomas/LionDriver/pull/346) Register: DQ-402 and DQ-403 applied (#342 merged)
 - [#342](https://github.com/jherrodthomas/LionDriver/pull/342) DQ-403: hold a setting changed while engaged until disengagement (reference platform); DQ-402 recorded
 - [#337](https://github.com/jherrodthomas/LionDriver/pull/337) Blender gallery: re-render all 90 dashboards with the look fixes
-- [#341](https://github.com/jherrodthomas/LionDriver/pull/341) Decision register: DQ-404 applied (#339, TSR-516(b))
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
