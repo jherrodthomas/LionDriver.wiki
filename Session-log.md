@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-24
 
+- [#452](https://github.com/jherrodthomas/LionDriver/pull/452) WP-O-05 §6: update path, update threats and update states figures
 - [#451](https://github.com/jherrodthomas/LionDriver/pull/451) Concept phase: item and environment models (WP-C-12, CON-15)
 
 ### 2026-10-23
