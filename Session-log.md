@@ -136,6 +136,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#334](https://github.com/jherrodthomas/LionDriver/pull/334) WP-A-02 v0.11: generate Figure 3-1 (FFI interference map) and check it in CI
 - [#333](https://github.com/jherrodthomas/LionDriver/pull/333) WP-A-04 v1.14: close the opendbc ramp-down residual of MCS-07.10 (BE-7.13)
 - [#329](https://github.com/jherrodthomas/LionDriver/pull/329) Trace Figure 5 fits its last column; state charts get descriptive alt text
-- [#328](https://github.com/jherrodthomas/LionDriver/pull/328) Every check was green on 724b6f61b. f32d4f85d only adds liondriver-dev's later commits (#326 and the folder index), none of which touch this PR's files. vehicle_figures.py --check, fig_sim_readme/fig_sim_plots --check, and the link and table checks pass locally on f32d4f85d. Pins are unchanged.
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
