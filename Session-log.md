@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-24
 
+- [#455](https://github.com/jherrodthomas/LionDriver/pull/455) FSC and TSC pages: the concepts themselves, with the item boundary in the safety view
 - [#442](https://github.com/jherrodthomas/LionDriver/pull/442) Blender scenes: emergency vehicles (SH-06 fire engine at a crash scene; proposed: not yielding to an ambulance, move-over)
 - [#452](https://github.com/jherrodthomas/LionDriver/pull/452) WP-O-05 §6: update path, update threats and update states figures
 - [#451](https://github.com/jherrodthomas/LionDriver/pull/451) Concept phase: item and environment models (WP-C-12, CON-15)
@@ -140,6 +141,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#336](https://github.com/jherrodthomas/LionDriver/pull/336) Workbook viewer for every assurance workbook; decision register batch 12 answered, batch 13 opened
 - [#335](https://github.com/jherrodthomas/LionDriver/pull/335) CI: backfill the 24 LFS objects the upstream store lost
 - [#334](https://github.com/jherrodthomas/LionDriver/pull/334) WP-A-02 v0.11: generate Figure 3-1 (FFI interference map) and check it in CI
-- [#333](https://github.com/jherrodthomas/LionDriver/pull/333) WP-A-04 v1.14: close the opendbc ramp-down residual of MCS-07.10 (BE-7.13)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
