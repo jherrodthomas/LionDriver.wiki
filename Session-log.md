@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-23
 
+- [#450](https://github.com/jherrodthomas/LionDriver/pull/450) Link the hazard-scene gallery page from the READMEs
 - [#449](https://github.com/jherrodthomas/LionDriver/pull/449) Apply the lead's answered decisions to their work products
 - [#448](https://github.com/jherrodthomas/LionDriver/pull/448) Wiki: ASIL decomposition, what it is and what it isn't
 - [#447](https://github.com/jherrodthomas/LionDriver/pull/447) Wiki: How LionDriver works, second batch (who is in charge, failures, stock, ODD)
@@ -136,6 +137,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#333](https://github.com/jherrodthomas/LionDriver/pull/333) WP-A-04 v1.14: close the opendbc ramp-down residual of MCS-07.10 (BE-7.13)
 - [#329](https://github.com/jherrodthomas/LionDriver/pull/329) Trace Figure 5 fits its last column; state charts get descriptive alt text
 - [#328](https://github.com/jherrodthomas/LionDriver/pull/328) Every check was green on 724b6f61b. f32d4f85d only adds liondriver-dev's later commits (#326 and the folder index), none of which touch this PR's files. vehicle_figures.py --check, fig_sim_readme/fig_sim_plots --check, and the link and table checks pass locally on f32d4f85d. Pins are unchanged.
-- [#327](https://github.com/jherrodthomas/LionDriver/pull/327) Folder index: wrap a long subtitle so it stays inside the 640 px figure
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
