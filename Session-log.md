@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-24
 
+- [#459](https://github.com/jherrodthomas/LionDriver/pull/459) TARA page: the analysis itself, with the item boundary in the cybersecurity view
 - [#458](https://github.com/jherrodthomas/LionDriver/pull/458) HARA page: the analysis itself, with the item's functions in the hazard view
 - [#457](https://github.com/jherrodthomas/LionDriver/pull/457) 03-system README: systems-engineering alignment (INCOSE, NASA) with N2 and VCRM from the SysML model
 - [#456](https://github.com/jherrodthomas/LionDriver/pull/456) SOTIF page: the analysis itself, with the ODD in the SOTIF view
@@ -140,6 +141,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#337](https://github.com/jherrodthomas/LionDriver/pull/337) Blender gallery: re-render all 90 dashboards with the look fixes
 - [#341](https://github.com/jherrodthomas/LionDriver/pull/341) Decision register: DQ-404 applied (#339, TSR-516(b))
 - [#340](https://github.com/jherrodthomas/LionDriver/pull/340) SOTIF: R3 stop threshold approved (DQ-262 A) in WP-V-04 and WP-V-02
-- [#338](https://github.com/jherrodthomas/LionDriver/pull/338) Decision register: batch 13 answered (all five, recommended options)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
