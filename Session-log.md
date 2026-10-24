@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-24
 
+- [#457](https://github.com/jherrodthomas/LionDriver/pull/457) 03-system README: systems-engineering alignment (INCOSE, NASA) with N2 and VCRM from the SysML model
 - [#456](https://github.com/jherrodthomas/LionDriver/pull/456) SOTIF page: the analysis itself, with the ODD in the SOTIF view
 - [#455](https://github.com/jherrodthomas/LionDriver/pull/455) FSC and TSC pages: the concepts themselves, with the item boundary in the safety view
 - [#442](https://github.com/jherrodthomas/LionDriver/pull/442) Blender scenes: emergency vehicles (SH-06 fire engine at a crash scene; proposed: not yielding to an ambulance, move-over)
@@ -140,6 +141,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#340](https://github.com/jherrodthomas/LionDriver/pull/340) SOTIF: R3 stop threshold approved (DQ-262 A) in WP-V-04 and WP-V-02
 - [#338](https://github.com/jherrodthomas/LionDriver/pull/338) Decision register: batch 13 answered (all five, recommended options)
 - [#336](https://github.com/jherrodthomas/LionDriver/pull/336) Workbook viewer for every assurance workbook; decision register batch 12 answered, batch 13 opened
-- [#335](https://github.com/jherrodthomas/LionDriver/pull/335) CI: backfill the 24 LFS objects the upstream store lost
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
