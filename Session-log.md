@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-25
 
+- [#476](https://github.com/jherrodthomas/LionDriver/pull/476) Decision register: batch 16 answers copied in, batch 17 opened
 - [#475](https://github.com/jherrodthomas/LionDriver/pull/475) Timing page: the FTTIs, the budgets and where each timing requirement stands
 - [#474](https://github.com/jherrodthomas/LionDriver/pull/474) HSI page: the interfaces of the safety MCU and what the SoC can ask of it
 - [#468](https://github.com/jherrodthomas/LionDriver/pull/468) Physics plan phases B and C: gusts, tunnels, headlights, sun on the device, mount modes, cranking dip
@@ -141,6 +142,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#358](https://github.com/jherrodthomas/LionDriver/pull/358) assurance: bring controlsMismatch, cruiseMismatch and SYS-040 texts up to the code
 - [#356](https://github.com/jherrodthomas/LionDriver/pull/356) docs: speed planning and perception models pages with ten generated figures
 - [#357](https://github.com/jherrodthomas/LionDriver/pull/357) assurance: move the selfdrived.py citations of the living documents with the code
-- [#355](https://github.com/jherrodthomas/LionDriver/pull/355) docs: driving and path planning page with three generated figures
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
