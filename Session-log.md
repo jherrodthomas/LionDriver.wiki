@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-24
 
+- [#466](https://github.com/jherrodthomas/LionDriver/pull/466) Comms: vehicle networks and E2E protection, a CAN wiki page and its figures
 - [#467](https://github.com/jherrodthomas/LionDriver/pull/467) AI system page: the models, what bounds them and the AI safety requirements
 - [#462](https://github.com/jherrodthomas/LionDriver/pull/462) SysML model as record of the architecture tables (SY-05): every column in the model, gen_tables.py, T1 check
 - [#465](https://github.com/jherrodthomas/LionDriver/pull/465) ODD page: where the item is meant to work, and what happens at the edge
@@ -141,6 +142,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#348](https://github.com/jherrodthomas/LionDriver/pull/348) HWSR-701 and FM-HAR-02: a flipped reading also swaps logical CAN buses 0 and 2
 - [#345](https://github.com/jherrodthomas/LionDriver/pull/345) DQ-404: siren when the panda revokes because openpilot stopped (pins opendbc 4d1a056, panda 8a69ccf)
 - [#344](https://github.com/jherrodthomas/LionDriver/pull/344) Harness and bench wiring drawings (WireViz) for 04-hardware
-- [#347](https://github.com/jherrodthomas/LionDriver/pull/347) SW FMEA rev 1.7: apply DQ-403 A (#342) to SWF-067.C2, SWF-ACT-079 completed
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).

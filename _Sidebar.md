@@ -22,6 +22,7 @@
 - [Integrated standards: one system, not five](Integrated-standards)
 - [For the assessor](For-the-assessor)
 - [Reference vehicle](Reference-vehicle)
+- [CAN, CAN FD and end-to-end protection](CAN-CAN-FD-and-end-to-end-protection)
 - [Contributor guide](Contributor-guide)
 - [Reporting a safety concern](Reporting-a-safety-concern)
 - [Session log](Session-log)
