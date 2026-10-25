@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-25
 
+- [#475](https://github.com/jherrodthomas/LionDriver/pull/475) Timing page: the FTTIs, the budgets and where each timing requirement stands
 - [#474](https://github.com/jherrodthomas/LionDriver/pull/474) HSI page: the interfaces of the safety MCU and what the SoC can ask of it
 - [#468](https://github.com/jherrodthomas/LionDriver/pull/468) Physics plan phases B and C: gusts, tunnels, headlights, sun on the device, mount modes, cranking dip
 - [#472](https://github.com/jherrodthomas/LionDriver/pull/472) Decision register: DQ-421 (disclosure of unfixed security gaps), DQ-420 queued
@@ -141,6 +142,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#356](https://github.com/jherrodthomas/LionDriver/pull/356) docs: speed planning and perception models pages with ten generated figures
 - [#357](https://github.com/jherrodthomas/LionDriver/pull/357) assurance: move the selfdrived.py citations of the living documents with the code
 - [#355](https://github.com/jherrodthomas/LionDriver/pull/355) docs: driving and path planning page with three generated figures
-- [#354](https://github.com/jherrodthomas/LionDriver/pull/354) Gallery: re-render HE-02.1, HE-07.1 and HE-07.2 for the siren on revocation
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
