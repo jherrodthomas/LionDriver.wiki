@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-25
+
+- [#472](https://github.com/jherrodthomas/LionDriver/pull/472) Decision register: DQ-421 (disclosure of unfixed security gaps), DQ-420 queued
+
 ### 2026-10-24
 
 - [#473](https://github.com/jherrodthomas/LionDriver/pull/473) Apply DQ-419 A: next vehicles stay on unsigned CAN and ISO CAN FD
@@ -138,9 +142,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#354](https://github.com/jherrodthomas/LionDriver/pull/354) Gallery: re-render HE-02.1, HE-07.1 and HE-07.2 for the siren on revocation
 - [#352](https://github.com/jherrodthomas/LionDriver/pull/352) Gallery: heavy-traffic, low-visibility variants of the nine edge-case scenes
 - [#330](https://github.com/jherrodthomas/LionDriver/pull/330) Blender gallery: the remaining new-look clips (follow-up to #279)
-
-### 2026-10-19
-
-- [#351](https://github.com/jherrodthomas/LionDriver/pull/351) Lateral edge-case search: families as data, edge-case catalogue mapped to the HARA, nine scenes
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
