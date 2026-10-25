@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-24
 
+- [#462](https://github.com/jherrodthomas/LionDriver/pull/462) SysML model as record of the architecture tables (SY-05): every column in the model, gen_tables.py, T1 check
 - [#465](https://github.com/jherrodthomas/LionDriver/pull/465) ODD page: where the item is meant to work, and what happens at the edge
 - [#463](https://github.com/jherrodthomas/LionDriver/pull/463) Cybersecurity concept page: goals, claims and the concept on the item
 - [#461](https://github.com/jherrodthomas/LionDriver/pull/461) Item definition page: the item, its elements and its four views
@@ -141,6 +142,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#344](https://github.com/jherrodthomas/LionDriver/pull/344) Harness and bench wiring drawings (WireViz) for 04-hardware
 - [#347](https://github.com/jherrodthomas/LionDriver/pull/347) SW FMEA rev 1.7: apply DQ-403 A (#342) to SWF-067.C2, SWF-ACT-079 completed
 - [#346](https://github.com/jherrodthomas/LionDriver/pull/346) Register: DQ-402 and DQ-403 applied (#342 merged)
-- [#342](https://github.com/jherrodthomas/LionDriver/pull/342) DQ-403: hold a setting changed while engaged until disengagement (reference platform); DQ-402 recorded
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
