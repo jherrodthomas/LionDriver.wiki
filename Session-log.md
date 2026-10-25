@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-24
 
+- [#470](https://github.com/jherrodthomas/LionDriver/pull/470) System views: functional flow and the safety envelope's states
 - [#464](https://github.com/jherrodthomas/LionDriver/pull/464) SysML MBSE extension: functions, security zones, integration build-up and system modes (V-10 to V-13)
 - [#466](https://github.com/jherrodthomas/LionDriver/pull/466) Comms: vehicle networks and E2E protection, a CAN wiki page and its figures
 - [#467](https://github.com/jherrodthomas/LionDriver/pull/467) AI system page: the models, what bounds them and the AI safety requirements
@@ -141,6 +142,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#350](https://github.com/jherrodthomas/LionDriver/pull/350) Wiring follow-ups: Figure 2-1 probes, VS-HW-13 bus check, FMEDA wire-end IDs
 - [#349](https://github.com/jherrodthomas/LionDriver/pull/349) Register: DQ-404 applied record names the code change (#345 merged)
 - [#348](https://github.com/jherrodthomas/LionDriver/pull/348) HWSR-701 and FM-HAR-02: a flipped reading also swaps logical CAN buses 0 and 2
-- [#345](https://github.com/jherrodthomas/LionDriver/pull/345) DQ-404: siren when the panda revokes because openpilot stopped (pins opendbc 4d1a056, panda 8a69ccf)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
