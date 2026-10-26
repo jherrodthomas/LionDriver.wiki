@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-25
 
+- [#487](https://github.com/jherrodthomas/LionDriver/pull/487) SysML behaviour: state-machine records and the start-up sequence in the model
 - [#479](https://github.com/jherrodthomas/LionDriver/pull/479) DFA README: the item boundary in the DFA view, four more figures, review notes
 - [#482](https://github.com/jherrodthomas/LionDriver/pull/482) Apply the lead's batch 16 answers (DQ-127, 129, 131, 132, 134, 137, 138, 140, 421)
 - [#485](https://github.com/jherrodthomas/LionDriver/pull/485) System requirements page, and SysML end to end: stakeholder needs and use cases
