@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-25
 
+- [#481](https://github.com/jherrodthomas/LionDriver/pull/481) Integration page: the steps, the bench and the 27 test cases with their expected results
 - [#477](https://github.com/jherrodthomas/LionDriver/pull/477) Cybersecurity requirements page: zones, boot chain, mode lock and the 64 CSRs
 - [#476](https://github.com/jherrodthomas/LionDriver/pull/476) Decision register: batch 16 answers copied in, batch 17 opened
 - [#475](https://github.com/jherrodthomas/LionDriver/pull/475) Timing page: the FTTIs, the budgets and where each timing requirement stands
@@ -141,6 +142,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#360](https://github.com/jherrodthomas/LionDriver/pull/360) Octave timing-loop model and animated FTTI figure
 - [#359](https://github.com/jherrodthomas/LionDriver/pull/359) WP-S-04 v0.19: FHTI and EOTI, warning paths in Figure 5-1, M-06 at 0.1 s
 - [#358](https://github.com/jherrodthomas/LionDriver/pull/358) assurance: bring controlsMismatch, cruiseMismatch and SYS-040 texts up to the code
-- [#356](https://github.com/jherrodthomas/LionDriver/pull/356) docs: speed planning and perception models pages with ten generated figures
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
