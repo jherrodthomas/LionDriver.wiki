@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#493](https://github.com/jherrodthomas/LionDriver/pull/493) HSI hardware/software responsibilities in the SysML model (WP-S-05 §11.4, view V-20, check H4)
 - [#494](https://github.com/jherrodthomas/LionDriver/pull/494) Technical safety requirements page: where the 128 TSRs sit and what is in the code
 - [#490](https://github.com/jherrodthomas/LionDriver/pull/490) Apply batch 17 (ten answers, all A) and open batch 18
 - [#489](https://github.com/jherrodthomas/LionDriver/pull/489) WP-A-03 0.21: §5.1 shows the DFA figures (5-2 to 5-6)
@@ -148,6 +149,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#374](https://github.com/jherrodthomas/LionDriver/pull/374) selfdrived: announce the no-response stop before it starts (TSR-624)
 - [#370](https://github.com/jherrodthomas/LionDriver/pull/370) Decision register: DQ-191 applied (#364, #367)
 - [#372](https://github.com/jherrodthomas/LionDriver/pull/372) selfdrived: latch the minimum-risk manoeuvre until the driver takes over (TSR-633)
-- [#371](https://github.com/jherrodthomas/LionDriver/pull/371) docs: steering-controller, MPC-algorithm and emergency-reaction figures
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
