@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-26
+
+- [#488](https://github.com/jherrodthomas/LionDriver/pull/488) Dashboard card: keep long hazard entries clear of the rating rows; HE-01.6 at ASIL C
+
 ### 2026-10-25
 
 - [#491](https://github.com/jherrodthomas/LionDriver/pull/491) SysML timing budgets and HSI signals in the model
