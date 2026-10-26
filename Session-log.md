@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#500](https://github.com/jherrodthomas/LionDriver/pull/500) HSI page: SysML internal block diagram (V-24) and the MCU parts behind each HSI
 - [#497](https://github.com/jherrodthomas/LionDriver/pull/497) WP-A-03 v0.22: Figure 4-1, the DFA on the two decomposition channels
 - [#499](https://github.com/jherrodthomas/LionDriver/pull/499) Production page: SysML life-cycle activity (V-23) and 8xx requirement diagram
 - [#495](https://github.com/jherrodthomas/LionDriver/pull/495) FTA viewer and restyled sheets: every fault tree on one interactive page, sheets in the same style
@@ -148,6 +149,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#380](https://github.com/jherrodthomas/LionDriver/pull/380) fmdtools SG-02 step P4: time to the first cue against the 1 s budget
 - [#377](https://github.com/jherrodthomas/LionDriver/pull/377) fmdtools SG-02 step P3: minimal joint-fault sets against the tree
 - [#378](https://github.com/jherrodthomas/LionDriver/pull/378) sim: engaged mismatch (MCS-02.9), the panda's 1 Hz check in the plant
-- [#376](https://github.com/jherrodthomas/LionDriver/pull/376) CI was green on 89f5eabe6. The head then merged liondriver-dev (#375, fmdtools SG-02 P2). That merge shares only the workflow file with this PR, and only in a different job. On the merge head, straight_drift --check, check_links and folder_index pass locally.
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
