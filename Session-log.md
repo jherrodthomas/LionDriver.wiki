@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#503](https://github.com/jherrodthomas/LionDriver/pull/503) Freeze BL-007 and re-rate every FMEA against it
 - [#502](https://github.com/jherrodthomas/LionDriver/pull/502) DFA: one DFI numbering across dfa.yaml and WP-A-03
 - [#486](https://github.com/jherrodthomas/LionDriver/pull/486) Clause-check register (ISO 26262-3 pilot) and trace check K5
 - [#500](https://github.com/jherrodthomas/LionDriver/pull/500) HSI page: SysML internal block diagram (V-24) and the MCU parts behind each HSI
