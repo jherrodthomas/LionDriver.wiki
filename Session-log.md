@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#486](https://github.com/jherrodthomas/LionDriver/pull/486) Clause-check register (ISO 26262-3 pilot) and trace check K5
 - [#500](https://github.com/jherrodthomas/LionDriver/pull/500) HSI page: SysML internal block diagram (V-24) and the MCU parts behind each HSI
 - [#497](https://github.com/jherrodthomas/LionDriver/pull/497) WP-A-03 v0.22: Figure 4-1, the DFA on the two decomposition channels
 - [#499](https://github.com/jherrodthomas/LionDriver/pull/499) Production page: SysML life-cycle activity (V-23) and 8xx requirement diagram
@@ -148,6 +149,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#381](https://github.com/jherrodthomas/LionDriver/pull/381) FMEDA format and UI review: targets per goal, SG-05 estimate, review pages, what-if page
 - [#380](https://github.com/jherrodthomas/LionDriver/pull/380) fmdtools SG-02 step P4: time to the first cue against the 1 s budget
 - [#377](https://github.com/jherrodthomas/LionDriver/pull/377) fmdtools SG-02 step P3: minimal joint-fault sets against the tree
-- [#378](https://github.com/jherrodthomas/LionDriver/pull/378) sim: engaged mismatch (MCS-02.9), the panda's 1 Hz check in the plant
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
