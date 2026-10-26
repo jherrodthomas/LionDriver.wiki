@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#495](https://github.com/jherrodthomas/LionDriver/pull/495) FTA viewer and restyled sheets: every fault tree on one interactive page, sheets in the same style
 - [#498](https://github.com/jherrodthomas/LionDriver/pull/498) TSR page: lead with SysML views, add V-22 TSR requirement diagrams
 - [#496](https://github.com/jherrodthomas/LionDriver/pull/496) System requirements page drawn from the SysML model: use case and requirement diagrams
 - [#493](https://github.com/jherrodthomas/LionDriver/pull/493) HSI hardware/software responsibilities in the SysML model (WP-S-05 §11.4, view V-20, check H4)
@@ -148,6 +149,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#376](https://github.com/jherrodthomas/LionDriver/pull/376) CI was green on 89f5eabe6. The head then merged liondriver-dev (#375, fmdtools SG-02 P2). That merge shares only the workflow file with this PR, and only in a different job. On the merge head, straight_drift --check, check_links and folder_index pass locally.
 - [#375](https://github.com/jherrodthomas/LionDriver/pull/375) fmdtools SG-02 step P2: single faults in three road phases
 - [#373](https://github.com/jherrodthomas/LionDriver/pull/373) fmdtools pilot: TE-02 plan, P0 setup and P1 SG-02 model in CI
-- [#374](https://github.com/jherrodthomas/LionDriver/pull/374) selfdrived: announce the no-response stop before it starts (TSR-624)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
