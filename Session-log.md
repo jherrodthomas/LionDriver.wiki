@@ -15,6 +15,8 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#483](https://github.com/jherrodthomas/LionDriver/pull/483) DQ-421 follow-up: TARA scene cards, Figure 9-1, summary pages and wiki animations; DQ-423 opened
+- [#492](https://github.com/jherrodthomas/LionDriver/pull/492) Production and operation page: the TSR-8nn requirements over the life of the installed item
 - [#488](https://github.com/jherrodthomas/LionDriver/pull/488) Dashboard card: keep long hazard entries clear of the rating rows; HE-01.6 at ASIL C
 
 ### 2026-10-25
@@ -147,7 +149,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#368](https://github.com/jherrodthomas/LionDriver/pull/368) figures: one top-down scene style, drawn from a shared scene kit
 - [#353](https://github.com/jherrodthomas/LionDriver/pull/353) Blender scenes: road look (kerbs, walkway, streaky wet reflections, curved lamp posts, moodier overcast)
 - [#367](https://github.com/jherrodthomas/LionDriver/pull/367) DQ-191 A: SWSR-511, CSR-031 and CSR-121 name ECDSA P-256 with SHA-256
-- [#369](https://github.com/jherrodthomas/LionDriver/pull/369) Review records link the workbook viewer; DQ-360 applied
-- [#365](https://github.com/jherrodthomas/LionDriver/pull/365) trace_map: stop reading IDs inside longer names (WP-H-06, VS-FI-08)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
