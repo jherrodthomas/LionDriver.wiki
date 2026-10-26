@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-25
 
+- [#479](https://github.com/jherrodthomas/LionDriver/pull/479) DFA README: the item boundary in the DFA view, four more figures, review notes
 - [#482](https://github.com/jherrodthomas/LionDriver/pull/482) Apply the lead's batch 16 answers (DQ-127, 129, 131, 132, 134, 137, 138, 140, 421)
 - [#485](https://github.com/jherrodthomas/LionDriver/pull/485) System requirements page, and SysML end to end: stakeholder needs and use cases
 - [#484](https://github.com/jherrodthomas/LionDriver/pull/484) Verification page: the vehicle cases, what each covers and which come first
@@ -142,6 +143,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#367](https://github.com/jherrodthomas/LionDriver/pull/367) DQ-191 A: SWSR-511, CSR-031 and CSR-121 name ECDSA P-256 with SHA-256
 - [#369](https://github.com/jherrodthomas/LionDriver/pull/369) Review records link the workbook viewer; DQ-360 applied
 - [#365](https://github.com/jherrodthomas/LionDriver/pull/365) trace_map: stop reading IDs inside longer names (WP-H-06, VS-FI-08)
-- [#362](https://github.com/jherrodthomas/LionDriver/pull/362) WP-W-02 v0.38: SWSR-635, 635a, 635b refine TSR-635 (first DM alert ≤ 6 s end to end)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
