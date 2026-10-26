@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-25
 
+- [#485](https://github.com/jherrodthomas/LionDriver/pull/485) System requirements page, and SysML end to end: stakeholder needs and use cases
 - [#484](https://github.com/jherrodthomas/LionDriver/pull/484) Verification page: the vehicle cases, what each covers and which come first
 - [#478](https://github.com/jherrodthomas/LionDriver/pull/478) Physics plan round 3: the plan, and phase A (wet curves, crests, a stopped car, fan dust)
 - [#481](https://github.com/jherrodthomas/LionDriver/pull/481) Integration page: the steps, the bench and the 27 test cases with their expected results
