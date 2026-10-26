@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#490](https://github.com/jherrodthomas/LionDriver/pull/490) Apply batch 17 (ten answers, all A) and open batch 18
 - [#489](https://github.com/jherrodthomas/LionDriver/pull/489) WP-A-03 0.21: §5.1 shows the DFA figures (5-2 to 5-6)
 - [#483](https://github.com/jherrodthomas/LionDriver/pull/483) DQ-421 follow-up: TARA scene cards, Figure 9-1, summary pages and wiki animations; DQ-423 opened
 - [#492](https://github.com/jherrodthomas/LionDriver/pull/492) Production and operation page: the TSR-8nn requirements over the life of the installed item
@@ -148,6 +149,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#372](https://github.com/jherrodthomas/LionDriver/pull/372) selfdrived: latch the minimum-risk manoeuvre until the driver takes over (TSR-633)
 - [#371](https://github.com/jherrodthomas/LionDriver/pull/371) docs: steering-controller, MPC-algorithm and emergency-reaction figures
 - [#368](https://github.com/jherrodthomas/LionDriver/pull/368) figures: one top-down scene style, drawn from a shared scene kit
-- [#353](https://github.com/jherrodthomas/LionDriver/pull/353) Blender scenes: road look (kerbs, walkway, streaky wet reflections, curved lamp posts, moodier overcast)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
