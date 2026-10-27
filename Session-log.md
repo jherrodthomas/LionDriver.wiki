@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-27
 
+- [#517](https://github.com/jherrodthomas/LionDriver/pull/517) Decision register: open batch 19
 - [#513](https://github.com/jherrodthomas/LionDriver/pull/513) FMEA cards and review figures: restyle like the fault trees and FMEA trees
 - [#515](https://github.com/jherrodthomas/LionDriver/pull/515) DFMEA rev 0.13: harness box camera-side termination R7/R8 in intercept
 - [#511](https://github.com/jherrodthomas/LionDriver/pull/511) Harness box: SBU1 bench source, termination-loss step, R7/R8 in the SG-009 FMEDA
@@ -149,6 +150,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#400](https://github.com/jherrodthomas/LionDriver/pull/400) WP-A-04 v1.17: BE-2.14 lists the TSR-516(c) siren and the (b) triggers still missing
 - [#397](https://github.com/jherrodthomas/LionDriver/pull/397) TE-03: NASA FRET pilot, panda TSRs in FRETish, formalised by FRET and checked in CI
 - [#392](https://github.com/jherrodthomas/LionDriver/pull/392) WP-W-02 v0.43: SWSR wording aligned with the code and TSR v0.53; envelope SWSR ASILs follow their TSRs
-- [#390](https://github.com/jherrodthomas/LionDriver/pull/390) Dashboards of the longitudinal and hand-over edge-case scenes
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
