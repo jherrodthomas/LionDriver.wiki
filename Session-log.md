@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-27
 
+- [#511](https://github.com/jherrodthomas/LionDriver/pull/511) Harness box: SBU1 bench source, termination-loss step, R7/R8 in the SG-009 FMEDA
 - [#514](https://github.com/jherrodthomas/LionDriver/pull/514) Align the RX timeout bound to ≤ 0.162 s across the work products
 - [#512](https://github.com/jherrodthomas/LionDriver/pull/512) Prove the controlsd and selfdrived call sites of four host measures by mutation
 
@@ -152,6 +153,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 - [#394](https://github.com/jherrodthomas/LionDriver/pull/394) Wiki: deriving and writing safety requirements
 - [#391](https://github.com/jherrodthomas/LionDriver/pull/391) TSR-103, TSR-307(a), TSR-516, FSR-01.02: wording aligned with the code (FRET pilot FF-01…FF-07)
-- [#393](https://github.com/jherrodthomas/LionDriver/pull/393) Process: plan view, the process model as one linked Jantt chart (WP-P-11 §7)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
