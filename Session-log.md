@@ -153,6 +153,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#391](https://github.com/jherrodthomas/LionDriver/pull/391) TSR-103, TSR-307(a), TSR-516, FSR-01.02: wording aligned with the code (FRET pilot FF-01…FF-07)
 - [#393](https://github.com/jherrodthomas/LionDriver/pull/393) Process: plan view, the process model as one linked Jantt chart (WP-P-11 §7)
 - [#389](https://github.com/jherrodthomas/LionDriver/pull/389) FMEDA: phone cards, a spreadsheet view and a live worksheet
-- [#388](https://github.com/jherrodthomas/LionDriver/pull/388) WP-A-04 v1.16: SG-02 siren cue after the TE-02 fmdtools sweep; SG-05 FMEDA estimate
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
