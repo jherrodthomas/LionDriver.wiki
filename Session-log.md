@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-27
+
+- [#512](https://github.com/jherrodthomas/LionDriver/pull/512) Prove the controlsd and selfdrived call sites of four host measures by mutation
+
 ### 2026-10-26
 
 - [#510](https://github.com/jherrodthomas/LionDriver/pull/510) Harness box ngspice pilot: passive-network faults as predictions for VS-HW-22…24
@@ -150,6 +154,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#393](https://github.com/jherrodthomas/LionDriver/pull/393) Process: plan view, the process model as one linked Jantt chart (WP-P-11 §7)
 - [#389](https://github.com/jherrodthomas/LionDriver/pull/389) FMEDA: phone cards, a spreadsheet view and a live worksheet
 - [#388](https://github.com/jherrodthomas/LionDriver/pull/388) WP-A-04 v1.16: SG-02 siren cue after the TE-02 fmdtools sweep; SG-05 FMEDA estimate
-- [#387](https://github.com/jherrodthomas/LionDriver/pull/387) Blender scenes: surroundings (horizon, terrain, 3D verge plants, distant objects, cloud shadows, spray, road wear, camera look)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
