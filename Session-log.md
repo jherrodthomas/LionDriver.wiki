@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-27
 
+- [#513](https://github.com/jherrodthomas/LionDriver/pull/513) FMEA cards and review figures: restyle like the fault trees and FMEA trees
 - [#515](https://github.com/jherrodthomas/LionDriver/pull/515) DFMEA rev 0.13: harness box camera-side termination R7/R8 in intercept
 - [#511](https://github.com/jherrodthomas/LionDriver/pull/511) Harness box: SBU1 bench source, termination-loss step, R7/R8 in the SG-009 FMEDA
 - [#514](https://github.com/jherrodthomas/LionDriver/pull/514) Align the RX timeout bound to ≤ 0.162 s across the work products
@@ -149,9 +150,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#397](https://github.com/jherrodthomas/LionDriver/pull/397) TE-03: NASA FRET pilot, panda TSRs in FRETish, formalised by FRET and checked in CI
 - [#392](https://github.com/jherrodthomas/LionDriver/pull/392) WP-W-02 v0.43: SWSR wording aligned with the code and TSR v0.53; envelope SWSR ASILs follow their TSRs
 - [#390](https://github.com/jherrodthomas/LionDriver/pull/390) Dashboards of the longitudinal and hand-over edge-case scenes
-
-### 2026-10-20
-
-- [#394](https://github.com/jherrodthomas/LionDriver/pull/394) Wiki: deriving and writing safety requirements
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
