@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#508](https://github.com/jherrodthomas/LionDriver/pull/508) Figure 2-1: name the DFI range in the description
 - [#506](https://github.com/jherrodthomas/LionDriver/pull/506) Figure 2-1: wrap measure chips that would run past the figure edge
 - [#505](https://github.com/jherrodthomas/LionDriver/pull/505) manager: test-only environment switches have no effect in the reference build on the device (DQ-425)
 - [#504](https://github.com/jherrodthomas/LionDriver/pull/504) Prove the host safety tests by mutation in CI (SWF-ACT-078)
@@ -149,6 +150,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#387](https://github.com/jherrodthomas/LionDriver/pull/387) Blender scenes: surroundings (horizon, terrain, 3D verge plants, distant objects, cloud shadows, spray, road wear, camera look)
 - [#386](https://github.com/jherrodthomas/LionDriver/pull/386) Failure search: longitudinal and hand-over families (HE-03, HE-04, HE-06, HE-07.3)
 - [#385](https://github.com/jherrodthomas/LionDriver/pull/385) Decision register: DQ-408 engaged-mismatch fix, applied
-- [#383](https://github.com/jherrodthomas/LionDriver/pull/383) fmdtools SG-02: siren on the engaged-mismatch revocation (panda f4803c5)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
