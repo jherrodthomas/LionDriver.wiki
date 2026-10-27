@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#504](https://github.com/jherrodthomas/LionDriver/pull/504) Prove the host safety tests by mutation in CI (SWF-ACT-078)
 - [#503](https://github.com/jherrodthomas/LionDriver/pull/503) Freeze BL-007 and re-rate every FMEA against it
 - [#502](https://github.com/jherrodthomas/LionDriver/pull/502) DFA: one DFI numbering across dfa.yaml and WP-A-03
 - [#486](https://github.com/jherrodthomas/LionDriver/pull/486) Clause-check register (ISO 26262-3 pilot) and trace check K5
@@ -149,6 +150,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#383](https://github.com/jherrodthomas/LionDriver/pull/383) fmdtools SG-02: siren on the engaged-mismatch revocation (panda f4803c5)
 - [#382](https://github.com/jherrodthomas/LionDriver/pull/382) Pin panda f4803c5: heartbeat "not engaged" revokes within 0.3 s, siren if cruise stays on (TSR-307(a), TSR-516(c))
 - [#381](https://github.com/jherrodthomas/LionDriver/pull/381) FMEDA format and UI review: targets per goal, SG-05 estimate, review pages, what-if page
-- [#380](https://github.com/jherrodthomas/LionDriver/pull/380) fmdtools SG-02 step P4: time to the first cue against the 1 s budget
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
