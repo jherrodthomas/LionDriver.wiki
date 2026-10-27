@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#510](https://github.com/jherrodthomas/LionDriver/pull/510) Harness box ngspice pilot: passive-network faults as predictions for VS-HW-22…24
 - [#509](https://github.com/jherrodthomas/LionDriver/pull/509) FMEA figures: restyle the failure-chain and structure trees like the fault trees
 - [#507](https://github.com/jherrodthomas/LionDriver/pull/507) Harness box switch path: ngspice DC points and a Falstad link, checked against each other
 - [#508](https://github.com/jherrodthomas/LionDriver/pull/508) Figure 2-1: name the DFI range in the description
@@ -150,6 +151,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#389](https://github.com/jherrodthomas/LionDriver/pull/389) FMEDA: phone cards, a spreadsheet view and a live worksheet
 - [#388](https://github.com/jherrodthomas/LionDriver/pull/388) WP-A-04 v1.16: SG-02 siren cue after the TE-02 fmdtools sweep; SG-05 FMEDA estimate
 - [#387](https://github.com/jherrodthomas/LionDriver/pull/387) Blender scenes: surroundings (horizon, terrain, 3D verge plants, distant objects, cloud shadows, spray, road wear, camera look)
-- [#386](https://github.com/jherrodthomas/LionDriver/pull/386) Failure search: longitudinal and hand-over families (HE-03, HE-04, HE-06, HE-07.3)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
