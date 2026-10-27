@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#507](https://github.com/jherrodthomas/LionDriver/pull/507) Harness box switch path: ngspice DC points and a Falstad link, checked against each other
 - [#508](https://github.com/jherrodthomas/LionDriver/pull/508) Figure 2-1: name the DFI range in the description
 - [#506](https://github.com/jherrodthomas/LionDriver/pull/506) Figure 2-1: wrap measure chips that would run past the figure edge
 - [#505](https://github.com/jherrodthomas/LionDriver/pull/505) manager: test-only environment switches have no effect in the reference build on the device (DQ-425)
