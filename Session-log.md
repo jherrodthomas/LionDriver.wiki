@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-26
 
+- [#505](https://github.com/jherrodthomas/LionDriver/pull/505) manager: test-only environment switches have no effect in the reference build on the device (DQ-425)
 - [#504](https://github.com/jherrodthomas/LionDriver/pull/504) Prove the host safety tests by mutation in CI (SWF-ACT-078)
 - [#503](https://github.com/jherrodthomas/LionDriver/pull/503) Freeze BL-007 and re-rate every FMEA against it
 - [#502](https://github.com/jherrodthomas/LionDriver/pull/502) DFA: one DFI numbering across dfa.yaml and WP-A-03
@@ -149,6 +150,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#385](https://github.com/jherrodthomas/LionDriver/pull/385) Decision register: DQ-408 engaged-mismatch fix, applied
 - [#383](https://github.com/jherrodthomas/LionDriver/pull/383) fmdtools SG-02: siren on the engaged-mismatch revocation (panda f4803c5)
 - [#382](https://github.com/jherrodthomas/LionDriver/pull/382) Pin panda f4803c5: heartbeat "not engaged" revokes within 0.3 s, siren if cruise stays on (TSR-307(a), TSR-516(c))
-- [#381](https://github.com/jherrodthomas/LionDriver/pull/381) FMEDA format and UI review: targets per goal, SG-05 estimate, review pages, what-if page
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
