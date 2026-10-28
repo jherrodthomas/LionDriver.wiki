@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-28
 
+- [#518](https://github.com/jherrodthomas/LionDriver/pull/518) Timing page: SysML parametric diagram of the fault reaction times (V-25)
 - [#516](https://github.com/jherrodthomas/LionDriver/pull/516) FMEDA SG-009 rev 0.10: link R7/R8 rows to DFMEA DFM-022/023
 
 ### 2026-10-27
@@ -152,6 +153,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#395](https://github.com/jherrodthomas/LionDriver/pull/395) FSC: one requirement, six routes, and the anatomy of a requirement
 - [#396](https://github.com/jherrodthomas/LionDriver/pull/396) Stale records from the requirement-routes walk: fmdtools README counts, WP-V-05 v0.7
 - [#400](https://github.com/jherrodthomas/LionDriver/pull/400) WP-A-04 v1.17: BE-2.14 lists the TSR-516(c) siren and the (b) triggers still missing
-- [#397](https://github.com/jherrodthomas/LionDriver/pull/397) TE-03: NASA FRET pilot, panda TSRs in FRETish, formalised by FRET and checked in CI
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
