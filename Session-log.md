@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-28
 
+- [#527](https://github.com/jherrodthomas/LionDriver/pull/527) TL-60: accept Falstad release circuitjs115 for the harness box check
 - [#520](https://github.com/jherrodthomas/LionDriver/pull/520) Rename assurance/case to assurance/case-records, and link it from 10-safety-case
 - [#519](https://github.com/jherrodthomas/LionDriver/pull/519) Clause-check register: ISO 21448 (SOTIF) obligations
 - [#518](https://github.com/jherrodthomas/LionDriver/pull/518) Timing page: SysML parametric diagram of the fault reaction times (V-25)
@@ -152,6 +153,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#404](https://github.com/jherrodthomas/LionDriver/pull/404) Wiki: embed the generated route, anatomy and TSR-516(c) figures in the requirements page
 - [#401](https://github.com/jherrodthomas/LionDriver/pull/401) WP-A-05 v0.15: siren triggers in LS-05/LS-20; new LS-37, selfdrived stops while the heartbeat goes on
 - [#399](https://github.com/jherrodthomas/LionDriver/pull/399) SW FMEA rev 1.8: engaged-mismatch 0.3 s and siren cases since panda f4803c5 (text only)
-- [#395](https://github.com/jherrodthomas/LionDriver/pull/395) FSC: one requirement, six routes, and the anatomy of a requirement
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
