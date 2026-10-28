@@ -8,13 +8,14 @@ title; the [glossary](Glossary) decodes the codes in them.
 What the log does not show: a change pushed to the branch without a pull request, and the state of a work
 product. For the state, use the [roadmap](Roadmap-and-status) and the
 [work product register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-00-work-product-register.md). For named states of the
-whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case/baselines) and the
+whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case-records/baselines) and the
 [snapshot releases](https://github.com/jherrodthomas/LionDriver/releases/tag/snapshot-latest).
 
 ## Merged pull requests
 
 ### 2026-10-28
 
+- [#520](https://github.com/jherrodthomas/LionDriver/pull/520) Rename assurance/case to assurance/case-records, and link it from 10-safety-case
 - [#519](https://github.com/jherrodthomas/LionDriver/pull/519) Clause-check register: ISO 21448 (SOTIF) obligations
 - [#518](https://github.com/jherrodthomas/LionDriver/pull/518) Timing page: SysML parametric diagram of the fault reaction times (V-25)
 - [#516](https://github.com/jherrodthomas/LionDriver/pull/516) FMEDA SG-009 rev 0.10: link R7/R8 rows to DFMEA DFM-022/023
@@ -152,6 +153,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#401](https://github.com/jherrodthomas/LionDriver/pull/401) WP-A-05 v0.15: siren triggers in LS-05/LS-20; new LS-37, selfdrived stops while the heartbeat goes on
 - [#399](https://github.com/jherrodthomas/LionDriver/pull/399) SW FMEA rev 1.8: engaged-mismatch 0.3 s and siren cases since panda f4803c5 (text only)
 - [#395](https://github.com/jherrodthomas/LionDriver/pull/395) FSC: one requirement, six routes, and the anatomy of a requirement
-- [#396](https://github.com/jherrodthomas/LionDriver/pull/396) Stale records from the requirement-routes walk: fmdtools README counts, WP-V-05 v0.7
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).

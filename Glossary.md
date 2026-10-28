@@ -26,19 +26,19 @@ revision and status.
 | Code | Reads as | Where it lives |
 |---|---|---|
 | `H-`, `HE-` | Hazard, hazardous event | [HARA, WP-C-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md) |
-| `SG-` | Safety goal, with its ASIL | HARA; recorded in [`assurance/case/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case/README.md) |
+| `SG-` | Safety goal, with its ASIL | HARA; recorded in [`assurance/case-records/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/README.md) |
 | `FSR-` | Functional safety requirement | [Functional safety concept, WP-C-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md) |
 | `TSR-` | Technical safety requirement | [WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) |
 | `HWSR-`, `SWSR-` | Hardware and software safety requirement | [WP-H-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-01-hardware-safety-requirements.md), [WP-W-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-02-software-safety-requirements.md); trace data in [`assurance/trace/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/trace/README.md) |
-| `AOU-` | Assumption of use: what the analysis assumes about the car, the driver or the environment | [`assurance/case/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case/README.md) |
+| `AOU-` | Assumption of use: what the analysis assumes about the car, the driver or the environment | [`assurance/case-records/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/README.md) |
 | `SM-` | Safety mechanism | [Technical safety concept, WP-S-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-03-technical-safety-concept-architecture.md) |
 | `SFM-` | System failure mode | [System FTA and FMEA, WP-A-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md) |
 | `SWF-` | Software failure mode | [Software safety analysis, WP-W-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-04-software-safety-analysis.md) |
 | `DFI-` | Dependent failure initiator | [Dependent failure analysis, WP-A-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-03-dependent-failure-analysis.md) |
-| `DF-` | Defeater: known counter-evidence against a claim | [`assurance/case/defeaters/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case/defeaters) |
-| `ACT-` | Action recorded against the safety case | [`assurance/case/actions/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case/actions) |
-| `BL-` | Baseline: a frozen, named state of the record. The dashboard names the baseline and the commit it was taken at | [`assurance/case/baselines/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case/baselines) |
-| `CFG-` | Vehicle configuration | [`assurance/case/configurations/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case/configurations), [vehicle register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/docs/liondriver/vehicles/README.md) |
+| `DF-` | Defeater: known counter-evidence against a claim | [`assurance/case-records/defeaters/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case-records/defeaters) |
+| `ACT-` | Action recorded against the safety case | [`assurance/case-records/actions/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case-records/actions) |
+| `BL-` | Baseline: a frozen, named state of the record. The dashboard names the baseline and the commit it was taken at | [`assurance/case-records/baselines/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case-records/baselines) |
+| `CFG-` | Vehicle configuration | [`assurance/case-records/configurations/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case-records/configurations), [vehicle register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/docs/liondriver/vehicles/README.md) |
 | `DQ-` | Decision question for the project lead | [Decision register](How-decisions-are-made) |
 | `DEC-`, `IR-` | ASIL decomposition record and independence requirement; `B(C)` is an element developed to ASIL B for an ASIL C goal ([explained](ASIL-decomposition)) | [WP-A-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-01-asil-decomposition.md) |
 | `GAP-` | A gap between the inherited baseline and what the safety goals need | [Gap assessment](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/00-assessment/gap-assessment.md) |
