@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-28
 
+- [#529](https://github.com/jherrodthomas/LionDriver/pull/529) FMEA figures: keep the original drawings as the record, add card versions beside them
 - [#528](https://github.com/jherrodthomas/LionDriver/pull/528) FTA: keep the traditional sheets as the record, add the card view beside them
 - [#527](https://github.com/jherrodthomas/LionDriver/pull/527) TL-60: accept Falstad release circuitjs115 for the harness box check
 - [#520](https://github.com/jherrodthomas/LionDriver/pull/520) Rename assurance/case to assurance/case-records, and link it from 10-safety-case
@@ -152,6 +153,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#398](https://github.com/jherrodthomas/LionDriver/pull/398) System FMEA rev 0.33: SFM-005.C2 and SFM-006.C1 record the panda siren on a SoC stall
 - [#403](https://github.com/jherrodthomas/LionDriver/pull/403) FSR-02.05 trigger widened to match TSR-516(b)/(c); six-routes page follow-ups
 - [#404](https://github.com/jherrodthomas/LionDriver/pull/404) Wiki: embed the generated route, anatomy and TSR-516(c) figures in the requirements page
-- [#401](https://github.com/jherrodthomas/LionDriver/pull/401) WP-A-05 v0.15: siren triggers in LS-05/LS-20; new LS-37, selfdrived stops while the heartbeat goes on
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
