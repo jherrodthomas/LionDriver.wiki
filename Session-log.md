@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-29
 
+- [#537](https://github.com/jherrodthomas/LionDriver/pull/537) SysML V-27: safety mechanisms per safety goal
 - [#535](https://github.com/jherrodthomas/LionDriver/pull/535) Figure 2-1: show the whole text of every key entry
 - [#536](https://github.com/jherrodthomas/LionDriver/pull/536) Pin opendbc f23b4fa: Toyota inactive acceleration while not active (SWF-052); mutate the stock-AEB cap (SWF-093.C2)
 - [#534](https://github.com/jherrodthomas/LionDriver/pull/534) WP-A-04 v1.21: BE-8.06 and MCS-08.4 cite the TSR-610 interlock
@@ -155,6 +156,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#413](https://github.com/jherrodthomas/LionDriver/pull/413) wiki: Building a fault tree, a page for first-timers (symbols, item → tree, AND/OR, two traps)
 - [#409](https://github.com/jherrodthomas/LionDriver/pull/409) sim: vehicle specs, the reference Corolla from public data and physics
 - [#410](https://github.com/jherrodthomas/LionDriver/pull/410) wiki: animated requirement explainers (anatomy, vague → verifiable), colour-coded by part
-- [#408](https://github.com/jherrodthomas/LionDriver/pull/408) Workbook viewer rebuilt after #87
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
