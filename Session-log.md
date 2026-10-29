@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-29
 
+- [#532](https://github.com/jherrodthomas/LionDriver/pull/532) selfdrived, dmonitoringd: no engagement while the driver-camera view is open (TSR-610, DQ-427)
 - [#531](https://github.com/jherrodthomas/LionDriver/pull/531) FTA README: lead with the traditional sheets and summarise the ASIL C trees
 
 ### 2026-10-28
@@ -155,6 +156,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#406](https://github.com/jherrodthomas/LionDriver/pull/406) VS-FI-10 (b): test_16 is in the pin since 3a8b7c2
 - [#402](https://github.com/jherrodthomas/LionDriver/pull/402) VS-FI-10 (b): reference the engaged-mismatch HIL test
 - [#405](https://github.com/jherrodthomas/LionDriver/pull/405) Pin panda 3a8b7c2: HIL test for the engaged mismatch (no firmware change)
-- [#398](https://github.com/jherrodthomas/LionDriver/pull/398) System FMEA rev 0.33: SFM-005.C2 and SFM-006.C1 record the panda siren on a SoC stall
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
