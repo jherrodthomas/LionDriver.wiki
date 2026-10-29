@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-29
 
+- [#539](https://github.com/jherrodthomas/LionDriver/pull/539) SysML V-03 at phone width
 - [#538](https://github.com/jherrodthomas/LionDriver/pull/538) WP-S-03 v0.22: SM-44 start-up fault-code entry check, SM-45 stock-AEB stand-down, TSR-635 under SM-26
 - [#537](https://github.com/jherrodthomas/LionDriver/pull/537) SysML V-27: safety mechanisms per safety goal
 - [#535](https://github.com/jherrodthomas/LionDriver/pull/535) Figure 2-1: show the whole text of every key entry
@@ -155,6 +156,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#412](https://github.com/jherrodthomas/LionDriver/pull/412) WP-W-02 v0.44: Δ_down rule in SWSR-104, worded to dist_to_meas_check (FRET FF-08)
 - [#411](https://github.com/jherrodthomas/LionDriver/pull/411) TSR-103, TSR-104: wording aligned with dist_to_meas_check (FRET realizability FF-08)
 - [#413](https://github.com/jherrodthomas/LionDriver/pull/413) wiki: Building a fault tree, a page for first-timers (symbols, item → tree, AND/OR, two traps)
-- [#409](https://github.com/jherrodthomas/LionDriver/pull/409) sim: vehicle specs, the reference Corolla from public data and physics
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
