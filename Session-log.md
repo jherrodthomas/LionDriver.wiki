@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-29
+
+- [#531](https://github.com/jherrodthomas/LionDriver/pull/531) FTA README: lead with the traditional sheets and summarise the ASIL C trees
+
 ### 2026-10-28
 
 - [#530](https://github.com/jherrodthomas/LionDriver/pull/530) controls: clear the lateral integrator when steering assist ends (SWF-042.C1, DQ-426)
@@ -152,6 +156,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#402](https://github.com/jherrodthomas/LionDriver/pull/402) VS-FI-10 (b): reference the engaged-mismatch HIL test
 - [#405](https://github.com/jherrodthomas/LionDriver/pull/405) Pin panda 3a8b7c2: HIL test for the engaged mismatch (no firmware change)
 - [#398](https://github.com/jherrodthomas/LionDriver/pull/398) System FMEA rev 0.33: SFM-005.C2 and SFM-006.C1 record the panda siren on a SoC stall
-- [#403](https://github.com/jherrodthomas/LionDriver/pull/403) FSR-02.05 trigger widened to match TSR-516(b)/(c); six-routes page follow-ups
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
