@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-29
 
+- [#538](https://github.com/jherrodthomas/LionDriver/pull/538) WP-S-03 v0.22: SM-44 start-up fault-code entry check, SM-45 stock-AEB stand-down, TSR-635 under SM-26
 - [#537](https://github.com/jherrodthomas/LionDriver/pull/537) SysML V-27: safety mechanisms per safety goal
 - [#535](https://github.com/jherrodthomas/LionDriver/pull/535) Figure 2-1: show the whole text of every key entry
 - [#536](https://github.com/jherrodthomas/LionDriver/pull/536) Pin opendbc f23b4fa: Toyota inactive acceleration while not active (SWF-052); mutate the stock-AEB cap (SWF-093.C2)
@@ -155,6 +156,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#411](https://github.com/jherrodthomas/LionDriver/pull/411) TSR-103, TSR-104: wording aligned with dist_to_meas_check (FRET realizability FF-08)
 - [#413](https://github.com/jherrodthomas/LionDriver/pull/413) wiki: Building a fault tree, a page for first-timers (symbols, item → tree, AND/OR, two traps)
 - [#409](https://github.com/jherrodthomas/LionDriver/pull/409) sim: vehicle specs, the reference Corolla from public data and physics
-- [#410](https://github.com/jherrodthomas/LionDriver/pull/410) wiki: animated requirement explainers (anatomy, vague → verifiable), colour-coded by part
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
