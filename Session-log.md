@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-29
 
+- [#534](https://github.com/jherrodthomas/LionDriver/pull/534) WP-A-04 v1.21: BE-8.06 and MCS-08.4 cite the TSR-610 interlock
 - [#533](https://github.com/jherrodthomas/LionDriver/pull/533) selfdrived: forward collision warning only from fresh and valid inputs (TSR-625)
 - [#532](https://github.com/jherrodthomas/LionDriver/pull/532) selfdrived, dmonitoringd: no engagement while the driver-camera view is open (TSR-610, DQ-427)
 - [#531](https://github.com/jherrodthomas/LionDriver/pull/531) FTA README: lead with the traditional sheets and summarise the ASIL C trees
@@ -155,6 +156,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#408](https://github.com/jherrodthomas/LionDriver/pull/408) Workbook viewer rebuilt after #87
 - [#407](https://github.com/jherrodthomas/LionDriver/pull/407) sim: Project Chrono pilot, the silent assist loss on a multibody vehicle
 - [#406](https://github.com/jherrodthomas/LionDriver/pull/406) VS-FI-10 (b): test_16 is in the pin since 3a8b7c2
-- [#402](https://github.com/jherrodthomas/LionDriver/pull/402) VS-FI-10 (b): reference the engaged-mismatch HIL test
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
