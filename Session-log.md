@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-30
 
+- [#541](https://github.com/jherrodthomas/LionDriver/pull/541) SH-14: no response to emergency vehicles (WP-C-05 v0.11)
 - [#540](https://github.com/jherrodthomas/LionDriver/pull/540) Concept folder: two figures at the top of the index page (A + D)
 
 ### 2026-10-29
@@ -158,6 +159,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#416](https://github.com/jherrodthomas/LionDriver/pull/416) wiki: What is a safety case?, four animated explainers drawn from the case records
 - [#415](https://github.com/jherrodthomas/LionDriver/pull/415) DFA: check every fault tree AND gate against the WP-A-03 claims and a shared-resource map
 - [#412](https://github.com/jherrodthomas/LionDriver/pull/412) WP-W-02 v0.44: Δ_down rule in SWSR-104, worded to dist_to_meas_check (FRET FF-08)
-- [#411](https://github.com/jherrodthomas/LionDriver/pull/411) TSR-103, TSR-104: wording aligned with dist_to_meas_check (FRET realizability FF-08)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
