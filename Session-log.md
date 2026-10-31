@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-10-31
+
+- [#543](https://github.com/jherrodthomas/LionDriver/pull/543) KS-28 pass criteria (SH-14 emergency vehicles): WP-V-03 v0.12 §3.4.1
+
 ### 2026-10-30
 
 - [#542](https://github.com/jherrodthomas/LionDriver/pull/542) AUTOSAR description of LionDriver (ARXML, R22-11), generated from the model, WP-S-05, trace data and opendbc
@@ -158,6 +162,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#418](https://github.com/jherrodthomas/LionDriver/pull/418) wiki: From hazard to test, one requirement chain (SG-01) in seven animations
 - [#417](https://github.com/jherrodthomas/LionDriver/pull/417) TE-02 P5: SG-02 Fault Lab page, generated from the records
 - [#416](https://github.com/jherrodthomas/LionDriver/pull/416) wiki: What is a safety case?, four animated explainers drawn from the case records
-- [#415](https://github.com/jherrodthomas/LionDriver/pull/415) DFA: check every fault tree AND gate against the WP-A-03 claims and a shared-resource map
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
