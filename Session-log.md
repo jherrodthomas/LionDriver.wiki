@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-31
 
+- [#544](https://github.com/jherrodthomas/LionDriver/pull/544) decisions: DQ-425, DQ-426, DQ-427 applied as assumed (no objection by proceed_after)
 - [#543](https://github.com/jherrodthomas/LionDriver/pull/543) KS-28 pass criteria (SH-14 emergency vehicles): WP-V-03 v0.12 §3.4.1
 
 ### 2026-10-30
@@ -161,6 +162,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#420](https://github.com/jherrodthomas/LionDriver/pull/420) wiki: Hardware safety and interference (FIT, SPFM, LFM, PMHF and FFI explained)
 - [#418](https://github.com/jherrodthomas/LionDriver/pull/418) wiki: From hazard to test, one requirement chain (SG-01) in seven animations
 - [#417](https://github.com/jherrodthomas/LionDriver/pull/417) TE-02 P5: SG-02 Fault Lab page, generated from the records
-- [#416](https://github.com/jherrodthomas/LionDriver/pull/416) wiki: What is a safety case?, four animated explainers drawn from the case records
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
