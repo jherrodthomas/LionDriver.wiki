@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-01
 
+- [#550](https://github.com/jherrodthomas/LionDriver/pull/550) DQ-431 A: measure the 0x262 rate before deciding the TSR-401 overrun
 - [#554](https://github.com/jherrodthomas/LionDriver/pull/554) WP-H-07: LSI range from the STM32H725 datasheet decides TSR-501 (OI-7)
 - [#555](https://github.com/jherrodthomas/LionDriver/pull/555) TSR-501, WP-S-04, VS-FI-17: watchdog reset time per hang type
 - [#552](https://github.com/jherrodthomas/LionDriver/pull/552) TSC follow-ups: CSR-024 wording, WP-W-04 rows for SM-29 and SM-39
@@ -162,9 +163,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#428](https://github.com/jherrodthomas/LionDriver/pull/428) Low-sun scenes under the real I-85 corridor sun; HE-01.6 dashboard
 - [#429](https://github.com/jherrodthomas/LionDriver/pull/429) Apply batch 15 (ten answers, all A) and open batch 16
 - [#426](https://github.com/jherrodthomas/LionDriver/pull/426) Apply four answers (DQ-406, DQ-407, DQ-411, DQ-416) and open batch 15
-
-### 2026-10-21
-
-- [#425](https://github.com/jherrodthomas/LionDriver/pull/425) Open DQ-406 and DQ-407; cite low-sun hours for TC-01
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
