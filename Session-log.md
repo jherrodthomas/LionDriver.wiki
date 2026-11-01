@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-01
 
+- [#553](https://github.com/jherrodthomas/LionDriver/pull/553) TSC group 2: SPI CRC selected, per-mode whitelist, MPU, pins and coverage analyses
 - [#547](https://github.com/jherrodthomas/LionDriver/pull/547) sim: hang types of the safety MCU (SIM-OI-3, VS-FI-17) and the IWDG's LSI spread
 - [#549](https://github.com/jherrodthomas/LionDriver/pull/549) FMEDA mechanisms linked to WP-S-03 §6; TX XOR relabel; IWDG and SM-20 alignment
 - [#548](https://github.com/jherrodthomas/LionDriver/pull/548) TSC: close the open items that need no vehicle test (group 1)
