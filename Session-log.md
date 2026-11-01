@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-11-01
+
+- [#548](https://github.com/jherrodthomas/LionDriver/pull/548) TSC: close the open items that need no vehicle test (group 1)
+
 ### 2026-10-31
 
 - [#546](https://github.com/jherrodthomas/LionDriver/pull/546) ci: check that every host CAN TX path in the panda firmware runs the safety hook (SWF-016.C1)
@@ -161,6 +165,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#422](https://github.com/jherrodthomas/LionDriver/pull/422) Clips of the nine lateral edge-case scenes; render long clips in parts
 - [#421](https://github.com/jherrodthomas/LionDriver/pull/421) wiki: After release (ISO 26262 Part 7), general overview and LionDriver's retrofit lifecycle
 - [#419](https://github.com/jherrodthomas/LionDriver/pull/419) Decision register: DQ-409 applied (Fault Lab page)
-- [#420](https://github.com/jherrodthomas/LionDriver/pull/420) wiki: Hardware safety and interference (FIT, SPFM, LFM, PMHF and FFI explained)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
