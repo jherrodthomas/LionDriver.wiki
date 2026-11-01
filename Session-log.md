@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-01
 
+- [#556](https://github.com/jherrodthomas/LionDriver/pull/556) Prove the host supervision by mutation (SWF-ACT-055); WP-H-05 link reserve; watchdog hang times
 - [#550](https://github.com/jherrodthomas/LionDriver/pull/550) DQ-431 A: measure the 0x262 rate before deciding the TSR-401 overrun
 - [#554](https://github.com/jherrodthomas/LionDriver/pull/554) WP-H-07: LSI range from the STM32H725 datasheet decides TSR-501 (OI-7)
 - [#555](https://github.com/jherrodthomas/LionDriver/pull/555) TSR-501, WP-S-04, VS-FI-17: watchdog reset time per hang type
@@ -162,6 +163,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#427](https://github.com/jherrodthomas/LionDriver/pull/427) fmdtools: SG-01 and SG-03 fault models, sweeps and Fault Lab pages; DQ-417 applied
 - [#428](https://github.com/jherrodthomas/LionDriver/pull/428) Low-sun scenes under the real I-85 corridor sun; HE-01.6 dashboard
 - [#429](https://github.com/jherrodthomas/LionDriver/pull/429) Apply batch 15 (ten answers, all A) and open batch 16
-- [#426](https://github.com/jherrodthomas/LionDriver/pull/426) Apply four answers (DQ-406, DQ-407, DQ-411, DQ-416) and open batch 15
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
