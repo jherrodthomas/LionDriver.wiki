@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-01
 
+- [#549](https://github.com/jherrodthomas/LionDriver/pull/549) FMEDA mechanisms linked to WP-S-03 §6; TX XOR relabel; IWDG and SM-20 alignment
 - [#548](https://github.com/jherrodthomas/LionDriver/pull/548) TSC: close the open items that need no vehicle test (group 1)
 
 ### 2026-10-31
@@ -164,6 +165,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#424](https://github.com/jherrodthomas/LionDriver/pull/424) records: bring four stale statements up to date
 - [#422](https://github.com/jherrodthomas/LionDriver/pull/422) Clips of the nine lateral edge-case scenes; render long clips in parts
 - [#421](https://github.com/jherrodthomas/LionDriver/pull/421) wiki: After release (ISO 26262 Part 7), general overview and LionDriver's retrofit lifecycle
-- [#419](https://github.com/jherrodthomas/LionDriver/pull/419) Decision register: DQ-409 applied (Fault Lab page)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
