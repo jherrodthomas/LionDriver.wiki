@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-01
 
+- [#554](https://github.com/jherrodthomas/LionDriver/pull/554) WP-H-07: LSI range from the STM32H725 datasheet decides TSR-501 (OI-7)
 - [#555](https://github.com/jherrodthomas/LionDriver/pull/555) TSR-501, WP-S-04, VS-FI-17: watchdog reset time per hang type
 - [#552](https://github.com/jherrodthomas/LionDriver/pull/552) TSC follow-ups: CSR-024 wording, WP-W-04 rows for SM-29 and SM-39
 - [#553](https://github.com/jherrodthomas/LionDriver/pull/553) TSC group 2: SPI CRC selected, per-mode whitelist, MPU, pins and coverage analyses
@@ -165,6 +166,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 ### 2026-10-21
 
 - [#425](https://github.com/jherrodthomas/LionDriver/pull/425) Open DQ-406 and DQ-407; cite low-sun hours for TC-01
-- [#423](https://github.com/jherrodthomas/LionDriver/pull/423) DQ-417: fmdtools SG-06 model, sweeps and Fault Lab page
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
