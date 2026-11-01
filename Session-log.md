@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-10-31
 
+- [#546](https://github.com/jherrodthomas/LionDriver/pull/546) ci: check that every host CAN TX path in the panda firmware runs the safety hook (SWF-016.C1)
 - [#545](https://github.com/jherrodthomas/LionDriver/pull/545) Virtual HIL bench: panda HIL tests test_12…test_16 on the host, in CI
 - [#544](https://github.com/jherrodthomas/LionDriver/pull/544) decisions: DQ-425, DQ-426, DQ-427 applied as assumed (no objection by proceed_after)
 - [#543](https://github.com/jherrodthomas/LionDriver/pull/543) KS-28 pass criteria (SH-14 emergency vehicles): WP-V-03 v0.12 §3.4.1
@@ -161,6 +162,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#421](https://github.com/jherrodthomas/LionDriver/pull/421) wiki: After release (ISO 26262 Part 7), general overview and LionDriver's retrofit lifecycle
 - [#419](https://github.com/jherrodthomas/LionDriver/pull/419) Decision register: DQ-409 applied (Fault Lab page)
 - [#420](https://github.com/jherrodthomas/LionDriver/pull/420) wiki: Hardware safety and interference (FIT, SPFM, LFM, PMHF and FFI explained)
-- [#418](https://github.com/jherrodthomas/LionDriver/pull/418) wiki: From hazard to test, one requirement chain (SG-01) in seven animations
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
