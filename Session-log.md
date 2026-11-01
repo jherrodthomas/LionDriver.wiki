@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-01
 
+- [#559](https://github.com/jherrodthomas/LionDriver/pull/559) sim: KS-04 written, an exit with its gore, a widening lane and a lane drop (SIM-OI-5)
 - [#557](https://github.com/jherrodthomas/LionDriver/pull/557) DQ-343 A: DC targets for hardware mechanisms only; software-only checks rated by WP-W-04 class
 - [#551](https://github.com/jherrodthomas/LionDriver/pull/551) DQ-423 A: no second sweep; remaining public files follow the GD rule at their next edit
 - [#556](https://github.com/jherrodthomas/LionDriver/pull/556) Prove the host supervision by mutation (SWF-ACT-055); WP-H-05 link reserve; watchdog hang times
@@ -162,6 +163,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#433](https://github.com/jherrodthomas/LionDriver/pull/433) wiki: Cybersecurity and ISO/SAE 21434, eight animated explainers
 - [#432](https://github.com/jherrodthomas/LionDriver/pull/432) TE-03 P3/P4: realizability with Kind 2 and Copilot monitors over the panda code
 - [#430](https://github.com/jherrodthomas/LionDriver/pull/430) wiki: SOTIF and ISO 26262, seven animated explainers
-- [#427](https://github.com/jherrodthomas/LionDriver/pull/427) fmdtools: SG-01 and SG-03 fault models, sweeps and Fault Lab pages; DQ-417 applied
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
