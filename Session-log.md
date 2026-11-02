@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-02
 
+- [#561](https://github.com/jherrodthomas/LionDriver/pull/561) Skills: decision-inbox, assurance-figure, road-scene; inbox explains unsure answers; new explorer and viewer links
 - [#562](https://github.com/jherrodthomas/LionDriver/pull/562) Apply batches 18 and 19 (17 answers, plus DQ-149 A and DQ-162 A) and open batch 20
 
 ### 2026-11-01
@@ -165,6 +166,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#437](https://github.com/jherrodthomas/LionDriver/pull/437) Clips of the four longitudinal and hand-over edge-case scenes
 - [#436](https://github.com/jherrodthomas/LionDriver/pull/436) wiki: Integrated standards, one system not five; name DS-04/DS-06 in the hazard log
 - [#435](https://github.com/jherrodthomas/LionDriver/pull/435) wiki: ASPICE, is the process capable? Seven animated explainers
-- [#434](https://github.com/jherrodthomas/LionDriver/pull/434) wiki: AI safety and ISO/PAS 8800, eight animated explainers
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
