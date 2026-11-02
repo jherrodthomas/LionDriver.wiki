@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-02
 
+- [#566](https://github.com/jherrodthomas/LionDriver/pull/566) Skills: seven more; fixes for Mock-up 3, tsc_to_xlsx, the DQ-424 chart and drifted counts
 - [#565](https://github.com/jherrodthomas/LionDriver/pull/565) Apply DQ-041 A (contact ITIC first) and DQ-430 A (AUTOSAR schema check in CI)
 - [#564](https://github.com/jherrodthomas/LionDriver/pull/564) Physics plan round 3, phase B: lane markings at night, fog (TL-54)
 - [#561](https://github.com/jherrodthomas/LionDriver/pull/561) Skills: decision-inbox, assurance-figure, road-scene; inbox explains unsure answers; new explorer and viewer links
@@ -165,6 +166,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#431](https://github.com/jherrodthomas/LionDriver/pull/431) Blender scenes: CC-BY building, car and trailer kits (busy city streets, farmsteads, varied traffic)
 - [#439](https://github.com/jherrodthomas/LionDriver/pull/439) Trace: bring the AI lane (AIR, DSR) into the trace data
 - [#438](https://github.com/jherrodthomas/LionDriver/pull/438) Trace: bring the SOTIF chain (SH, FI, TC, FM) into the trace data
-- [#437](https://github.com/jherrodthomas/LionDriver/pull/437) Clips of the four longitudinal and hand-over edge-case scenes
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
