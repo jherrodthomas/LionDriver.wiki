@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-11-02
+
+- [#562](https://github.com/jherrodthomas/LionDriver/pull/562) Apply batches 18 and 19 (17 answers, plus DQ-149 A and DQ-162 A) and open batch 20
+
 ### 2026-11-01
 
 - [#560](https://github.com/jherrodthomas/LionDriver/pull/560) SOTIF: WP-V-02 §5.3.1 counts 11 scenarios written as files (KS-04, #559)
@@ -162,6 +166,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#436](https://github.com/jherrodthomas/LionDriver/pull/436) wiki: Integrated standards, one system not five; name DS-04/DS-06 in the hazard log
 - [#435](https://github.com/jherrodthomas/LionDriver/pull/435) wiki: ASPICE, is the process capable? Seven animated explainers
 - [#434](https://github.com/jherrodthomas/LionDriver/pull/434) wiki: AI safety and ISO/PAS 8800, eight animated explainers
-- [#433](https://github.com/jherrodthomas/LionDriver/pull/433) wiki: Cybersecurity and ISO/SAE 21434, eight animated explainers
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
