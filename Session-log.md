@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-03
 
+- [#579](https://github.com/jherrodthomas/LionDriver/pull/579) controlsd: prove the non-finite input guards by injection and mutation (SWF-ACT-044)
 - [#582](https://github.com/jherrodthomas/LionDriver/pull/582) sim: the DM stop brakes at the minimum-risk stop rate, 2.0 m/s² ramped at 4 m/s³ (DQ-424 A)
 - [#577](https://github.com/jherrodthomas/LionDriver/pull/577) WP-S-02 v0.67: TSR-412 status follows panda 0e8a7b9
 - [#578](https://github.com/jherrodthomas/LionDriver/pull/578) docs workflow: job time guard 120 s → 300 s
