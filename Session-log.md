@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-03
 
+- [#569](https://github.com/jherrodthomas/LionDriver/pull/569) selfdrived: a soft-disable fault in preEnabled ends the engagement attempt (DQ-433 A)
 - [#570](https://github.com/jherrodthomas/LionDriver/pull/570) Hardware and software pages: animated circuits (WP-H-02 Fig. 3-7, 3-8) and UML state machines (WP-W-05 Fig. 5-1 to 5-3)
 
 ### 2026-11-02
@@ -168,6 +169,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#443](https://github.com/jherrodthomas/LionDriver/pull/443) Trace: link the inherited safety tests to their requirements (links/verification.yaml)
 - [#441](https://github.com/jherrodthomas/LionDriver/pull/441) Trace: bring the ASPICE lane (SYS) into the trace data
 - [#440](https://github.com/jherrodthomas/LionDriver/pull/440) Trace: bring the cybersecurity lane (TS, CSG, CSR) into the trace data
-- [#431](https://github.com/jherrodthomas/LionDriver/pull/431) Blender scenes: CC-BY building, car and trailer kits (busy city streets, farmsteads, varied traffic)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
