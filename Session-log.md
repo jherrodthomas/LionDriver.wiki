@@ -161,6 +161,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#456](https://github.com/jherrodthomas/LionDriver/pull/456) SOTIF page: the analysis itself, with the ODD in the SOTIF view
 - [#455](https://github.com/jherrodthomas/LionDriver/pull/455) FSC and TSC pages: the concepts themselves, with the item boundary in the safety view
 - [#442](https://github.com/jherrodthomas/LionDriver/pull/442) Blender scenes: emergency vehicles (SH-06 fire engine at a crash scene; proposed: not yielding to an ambulance, move-over)
-- [#452](https://github.com/jherrodthomas/LionDriver/pull/452) WP-O-05 §6: update path, update threats and update states figures
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
