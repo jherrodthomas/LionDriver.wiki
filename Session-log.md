@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-03
 
+- [#574](https://github.com/jherrodthomas/LionDriver/pull/574) Cybersecurity page: CSR requirement diagrams (SysML V-28) and the trust boundaries one by one
 - [#573](https://github.com/jherrodthomas/LionDriver/pull/573) Software folder page: follow one requirement, and the safety task in time
 - [#572](https://github.com/jherrodthomas/LionDriver/pull/572) Software folder page: the software on one page, where it stands, and a diagram gallery
 - [#569](https://github.com/jherrodthomas/LionDriver/pull/569) selfdrived: a soft-disable fault in preEnabled ends the engagement attempt (DQ-433 A)
@@ -168,6 +169,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 ### 2026-10-22
 
 - [#444](https://github.com/jherrodthomas/LionDriver/pull/444) Trace: link the LionDriver Toyota tests and panda host suites to their requirements
-- [#443](https://github.com/jherrodthomas/LionDriver/pull/443) Trace: link the inherited safety tests to their requirements (links/verification.yaml)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
