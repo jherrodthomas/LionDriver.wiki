@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-03
 
+- [#576](https://github.com/jherrodthomas/LionDriver/pull/576) WP-S-05 §4.2a: 0xe0 debug-log read on the car-mode allow-list
 - [#575](https://github.com/jherrodthomas/LionDriver/pull/575) Pin panda 0e8a7b9: every control-request index is bounded (SWSR-412a)
 - [#574](https://github.com/jherrodthomas/LionDriver/pull/574) Cybersecurity page: CSR requirement diagrams (SysML V-28) and the trust boundaries one by one
 - [#573](https://github.com/jherrodthomas/LionDriver/pull/573) Software folder page: follow one requirement, and the safety task in time
@@ -165,6 +166,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#449](https://github.com/jherrodthomas/LionDriver/pull/449) Apply the lead's answered decisions to their work products
 - [#448](https://github.com/jherrodthomas/LionDriver/pull/448) Wiki: ASIL decomposition, what it is and what it isn't
 - [#447](https://github.com/jherrodthomas/LionDriver/pull/447) Wiki: How LionDriver works, second batch (who is in charge, failures, stock, ODD)
-- [#446](https://github.com/jherrodthomas/LionDriver/pull/446) Wiki: How LionDriver works, three animated explainers of the product
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
