@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-03
 
+- [#575](https://github.com/jherrodthomas/LionDriver/pull/575) Pin panda 0e8a7b9: every control-request index is bounded (SWSR-412a)
 - [#574](https://github.com/jherrodthomas/LionDriver/pull/574) Cybersecurity page: CSR requirement diagrams (SysML V-28) and the trust boundaries one by one
 - [#573](https://github.com/jherrodthomas/LionDriver/pull/573) Software folder page: follow one requirement, and the safety task in time
 - [#572](https://github.com/jherrodthomas/LionDriver/pull/572) Software folder page: the software on one page, where it stands, and a diagram gallery
@@ -165,9 +166,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#448](https://github.com/jherrodthomas/LionDriver/pull/448) Wiki: ASIL decomposition, what it is and what it isn't
 - [#447](https://github.com/jherrodthomas/LionDriver/pull/447) Wiki: How LionDriver works, second batch (who is in charge, failures, stock, ODD)
 - [#446](https://github.com/jherrodthomas/LionDriver/pull/446) Wiki: How LionDriver works, three animated explainers of the product
-
-### 2026-10-22
-
-- [#444](https://github.com/jherrodthomas/LionDriver/pull/444) Trace: link the LionDriver Toyota tests and panda host suites to their requirements
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
