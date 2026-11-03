@@ -163,8 +163,4 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#452](https://github.com/jherrodthomas/LionDriver/pull/452) WP-O-05 §6: update path, update threats and update states figures
 - [#451](https://github.com/jherrodthomas/LionDriver/pull/451) Concept phase: item and environment models (WP-C-12, CON-15)
 
-### 2026-10-23
-
-- [#450](https://github.com/jherrodthomas/LionDriver/pull/450) Link the hazard-scene gallery page from the READMEs
-
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
