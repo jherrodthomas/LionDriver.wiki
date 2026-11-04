@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-03
 
+- [#586](https://github.com/jherrodthomas/LionDriver/pull/586) CI: diff-report comment job waits up to 30 min; confirmation README lists SR-04
 - [#579](https://github.com/jherrodthomas/LionDriver/pull/579) controlsd: prove the non-finite input guards by injection and mutation (SWF-ACT-044)
 - [#582](https://github.com/jherrodthomas/LionDriver/pull/582) sim: the DM stop brakes at the minimum-risk stop rate, 2.0 m/s² ramped at 4 m/s³ (DQ-424 A)
 - [#577](https://github.com/jherrodthomas/LionDriver/pull/577) WP-S-02 v0.67: TSR-412 status follows panda 0e8a7b9
@@ -160,6 +161,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#457](https://github.com/jherrodthomas/LionDriver/pull/457) 03-system README: systems-engineering alignment (INCOSE, NASA) with N2 and VCRM from the SysML model
 - [#456](https://github.com/jherrodthomas/LionDriver/pull/456) SOTIF page: the analysis itself, with the ODD in the SOTIF view
 - [#455](https://github.com/jherrodthomas/LionDriver/pull/455) FSC and TSC pages: the concepts themselves, with the item boundary in the safety view
-- [#442](https://github.com/jherrodthomas/LionDriver/pull/442) Blender scenes: emergency vehicles (SH-06 fire engine at a crash scene; proposed: not yielding to an ambulance, move-over)
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
