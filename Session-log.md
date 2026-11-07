@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-07
 
+- [#591](https://github.com/jherrodthomas/LionDriver/pull/591) card: stale-input injection through the real Toyota CarInterface (SWF-ACT-044 completed)
 - [#589](https://github.com/jherrodthomas/LionDriver/pull/589) controlsd: never forward a non-finite pose to card (SWF-060.C1)
 - [#580](https://github.com/jherrodthomas/LionDriver/pull/580) Pin panda fd0a6a7: car-mode allow-list of host requests (SWSR-513, 513a, 513b); explorer and workbook viewer at new links
 
@@ -163,6 +164,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#460](https://github.com/jherrodthomas/LionDriver/pull/460) Abbreviations: one list, defined on every covered page and figure
 - [#459](https://github.com/jherrodthomas/LionDriver/pull/459) TARA page: the analysis itself, with the item boundary in the cybersecurity view
 - [#458](https://github.com/jherrodthomas/LionDriver/pull/458) HARA page: the analysis itself, with the item's functions in the hazard view
-- [#457](https://github.com/jherrodthomas/LionDriver/pull/457) 03-system README: systems-engineering alignment (INCOSE, NASA) with N2 and VCRM from the SysML model
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
