@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-11-07
+
+- [#580](https://github.com/jherrodthomas/LionDriver/pull/580) Pin panda fd0a6a7: car-mode allow-list of host requests (SWSR-513, 513a, 513b); explorer and workbook viewer at new links
+
 ### 2026-11-03
 
 - [#586](https://github.com/jherrodthomas/LionDriver/pull/586) CI: diff-report comment job waits up to 30 min; confirmation README lists SR-04
@@ -160,6 +164,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#458](https://github.com/jherrodthomas/LionDriver/pull/458) HARA page: the analysis itself, with the item's functions in the hazard view
 - [#457](https://github.com/jherrodthomas/LionDriver/pull/457) 03-system README: systems-engineering alignment (INCOSE, NASA) with N2 and VCRM from the SysML model
 - [#456](https://github.com/jherrodthomas/LionDriver/pull/456) SOTIF page: the analysis itself, with the ODD in the SOTIF view
-- [#455](https://github.com/jherrodthomas/LionDriver/pull/455) FSC and TSC pages: the concepts themselves, with the item boundary in the safety view
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
