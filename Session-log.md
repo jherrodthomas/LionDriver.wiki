@@ -163,6 +163,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#461](https://github.com/jherrodthomas/LionDriver/pull/461) Item definition page: the item, its elements and its four views
 - [#460](https://github.com/jherrodthomas/LionDriver/pull/460) Abbreviations: one list, defined on every covered page and figure
 - [#459](https://github.com/jherrodthomas/LionDriver/pull/459) TARA page: the analysis itself, with the item boundary in the cybersecurity view
-- [#458](https://github.com/jherrodthomas/LionDriver/pull/458) HARA page: the analysis itself, with the item's functions in the hazard view
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
