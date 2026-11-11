@@ -13,6 +13,10 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
+### 2026-11-11
+
+- [#594](https://github.com/jherrodthomas/LionDriver/pull/594) Assurance kit step 1; inbox at a new link; lead's answers of 2026-11-11 applied
+
 ### 2026-11-07
 
 - [#591](https://github.com/jherrodthomas/LionDriver/pull/591) card: stale-input injection through the real Toyota CarInterface (SWF-ACT-044 completed)
@@ -162,6 +166,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#463](https://github.com/jherrodthomas/LionDriver/pull/463) Cybersecurity concept page: goals, claims and the concept on the item
 - [#461](https://github.com/jherrodthomas/LionDriver/pull/461) Item definition page: the item, its elements and its four views
 - [#460](https://github.com/jherrodthomas/LionDriver/pull/460) Abbreviations: one list, defined on every covered page and figure
-- [#459](https://github.com/jherrodthomas/LionDriver/pull/459) TARA page: the analysis itself, with the item boundary in the cybersecurity view
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
