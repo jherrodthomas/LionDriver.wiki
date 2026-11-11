@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-11
 
+- [#595](https://github.com/jherrodthomas/LionDriver/pull/595) controlsd cancels cruise when selfdrived stops (DQ-439 A); DQ-432 C, DQ-438 A applied
 - [#594](https://github.com/jherrodthomas/LionDriver/pull/594) Assurance kit step 1; inbox at a new link; lead's answers of 2026-11-11 applied
 
 ### 2026-11-07
@@ -165,6 +166,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#465](https://github.com/jherrodthomas/LionDriver/pull/465) ODD page: where the item is meant to work, and what happens at the edge
 - [#463](https://github.com/jherrodthomas/LionDriver/pull/463) Cybersecurity concept page: goals, claims and the concept on the item
 - [#461](https://github.com/jherrodthomas/LionDriver/pull/461) Item definition page: the item, its elements and its four views
-- [#460](https://github.com/jherrodthomas/LionDriver/pull/460) Abbreviations: one list, defined on every covered page and figure
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
