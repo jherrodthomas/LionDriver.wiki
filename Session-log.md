@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-12
 
+- [#602](https://github.com/jherrodthomas/LionDriver/pull/602) Change ledger and stamped exports: hash-chained row per merge, X.Y.Z versions computed from it (DQ-441, DQ-442)
 - [#604](https://github.com/jherrodthomas/LionDriver/pull/604) V-cycle gate readiness: what each gate still needs, side by side
 - [#603](https://github.com/jherrodthomas/LionDriver/pull/603) V-cycle change impact: what depends on each recent change, and whether it has moved
 - [#601](https://github.com/jherrodthomas/LionDriver/pull/601) V-cycle crosswalk: every box against every standard in one table
@@ -168,6 +169,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 - [#473](https://github.com/jherrodthomas/LionDriver/pull/473) Apply DQ-419 A: next vehicles stay on unsigned CAN and ISO CAN FD
 - [#469](https://github.com/jherrodthomas/LionDriver/pull/469) Apply DQ-126 B: panda housekeeping code developed to ASIL C
-- [#471](https://github.com/jherrodthomas/LionDriver/pull/471) TSC page: freedom from interference as a generated figure
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
