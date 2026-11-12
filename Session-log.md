@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-12
 
+- [#600](https://github.com/jherrodthomas/LionDriver/pull/600) V-cycle by standard: a toggle row and one overlay per standard
 - [#599](https://github.com/jherrodthomas/LionDriver/pull/599) V-cycle over time: recorded history against the plan, row by row
 - [#598](https://github.com/jherrodthomas/LionDriver/pull/598) Define the change-class labels in a file and sync them by workflow
 - [#597](https://github.com/jherrodthomas/LionDriver/pull/597) Add a generated, clickable V-cycle with exploded views to the READMEs
@@ -168,6 +169,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#470](https://github.com/jherrodthomas/LionDriver/pull/470) System views: functional flow and the safety envelope's states
 - [#464](https://github.com/jherrodthomas/LionDriver/pull/464) SysML MBSE extension: functions, security zones, integration build-up and system modes (V-10 to V-13)
 - [#466](https://github.com/jherrodthomas/LionDriver/pull/466) Comms: vehicle networks and E2E protection, a CAN wiki page and its figures
-- [#467](https://github.com/jherrodthomas/LionDriver/pull/467) AI system page: the models, what bounds them and the AI safety requirements
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
