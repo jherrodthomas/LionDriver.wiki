@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-12
 
+- [#599](https://github.com/jherrodthomas/LionDriver/pull/599) V-cycle over time: recorded history against the plan, row by row
 - [#598](https://github.com/jherrodthomas/LionDriver/pull/598) Define the change-class labels in a file and sync them by workflow
 - [#597](https://github.com/jherrodthomas/LionDriver/pull/597) Add a generated, clickable V-cycle with exploded views to the READMEs
 - [#596](https://github.com/jherrodthomas/LionDriver/pull/596) Tool qualification: one method for any tool, the guard catalogue, and TQR-32 for the trace checker
@@ -168,6 +169,5 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 - [#464](https://github.com/jherrodthomas/LionDriver/pull/464) SysML MBSE extension: functions, security zones, integration build-up and system modes (V-10 to V-13)
 - [#466](https://github.com/jherrodthomas/LionDriver/pull/466) Comms: vehicle networks and E2E protection, a CAN wiki page and its figures
 - [#467](https://github.com/jherrodthomas/LionDriver/pull/467) AI system page: the models, what bounds them and the AI safety requirements
-- [#462](https://github.com/jherrodthomas/LionDriver/pull/462) SysML model as record of the architecture tables (SY-05): every column in the model, gen_tables.py, T1 check
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
