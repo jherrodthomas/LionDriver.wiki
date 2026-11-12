@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 780" width="1280" height="780" role="img" aria-labelledby="t d">
 <title id="t">What a change goes through before it is merged</title>
-<desc id="d">A pull request is classified into SR-A (4 patterns), SR-Q (33 patterns), SR-T (38 patterns) or not safety-relevant; a safety-relevant one carries rationale, impact analysis, verification and record updates; 9 workflows check it; a person reviews and merges.</desc>
+<desc id="d">A pull request is classified into SR-A (4 patterns), SR-Q (33 patterns), SR-T (38 patterns) or not safety-relevant; a safety-relevant one carries rationale, impact analysis, verification and record updates; 10 workflows check it; a person reviews and merges.</desc>
 <rect x="0" y="0" width="1280" height="780" rx="0" fill="#FCFCFB"/>
 <rect x="0" y="0" width="1280" height="100" rx="0" fill="#0F1B33"/>
 <text x="40" y="38" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#C9A227" text-anchor="start" letter-spacing="1" style="text-transform:uppercase">LionDriver · contributing</text>
@@ -10,7 +10,7 @@
 <text x="40" y="138" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4A5160" text-anchor="start" letter-spacing="0.6">1 · A PULL REQUEST</text>
 <text x="238" y="138" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4A5160" text-anchor="start" letter-spacing="0.6">2 · CLASSIFIED BY PATHS</text>
 <text x="516" y="138" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4A5160" text-anchor="start" letter-spacing="0.6">3 · MUST CARRY, IF SAFETY-RELEVANT</text>
-<text x="774" y="138" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4A5160" text-anchor="start" letter-spacing="0.6">4 · 9 WORKFLOWS CHECK IT</text>
+<text x="774" y="138" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4A5160" text-anchor="start" letter-spacing="0.6">4 · 10 WORKFLOWS CHECK IT</text>
 <text x="1052" y="138" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4A5160" text-anchor="start" letter-spacing="0.6">5 · A PERSON REVIEWS</text>
 <line x1="214" y1="440" x2="226" y2="440" stroke="#4A5160" stroke-width="2"/><polygon points="226,435 234,440 226,445" fill="#4A5160"/>
 <line x1="492" y1="440" x2="504" y2="440" stroke="#4A5160" stroke-width="2"/><polygon points="504,435 512,440 504,445" fill="#4A5160"/>
@@ -90,18 +90,21 @@
 <text x="786" y="366" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#1A1F2B" text-anchor="start">docs</text>
 <text x="786" y="383" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">upstream docs build</text>
 <line x1="786" y1="392" x2="1012" y2="392" stroke="#E3E0D8"/>
-<text x="786" y="414" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#1A1F2B" text-anchor="start">safety case snapshot</text>
-<text x="786" y="431" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">builds the PDF</text>
+<text x="786" y="414" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#1A1F2B" text-anchor="start">labels</text>
+<text x="786" y="431" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">checks pull requests</text>
 <line x1="786" y1="440" x2="1012" y2="440" stroke="#E3E0D8"/>
-<text x="786" y="462" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#1A1F2B" text-anchor="start">safety</text>
-<text x="786" y="479" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">envelope tests, coverage, MISRA</text>
+<text x="786" y="462" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#1A1F2B" text-anchor="start">safety case snapshot</text>
+<text x="786" y="479" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">builds the PDF</text>
 <line x1="786" y1="488" x2="1012" y2="488" stroke="#E3E0D8"/>
-<text x="786" y="510" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#1A1F2B" text-anchor="start">tests</text>
-<text x="786" y="527" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">upstream unit tests, replay</text>
+<text x="786" y="510" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#1A1F2B" text-anchor="start">safety</text>
+<text x="786" y="527" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">envelope tests, coverage, MISRA</text>
 <line x1="786" y1="536" x2="1012" y2="536" stroke="#E3E0D8"/>
-<text x="786" y="558" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#1A1F2B" text-anchor="start">wiki</text>
-<text x="786" y="575" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">pages, links, infographics</text>
+<text x="786" y="558" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#1A1F2B" text-anchor="start">tests</text>
+<text x="786" y="575" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">upstream unit tests, replay</text>
 <line x1="786" y1="584" x2="1012" y2="584" stroke="#E3E0D8"/>
+<text x="786" y="606" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#1A1F2B" text-anchor="start">wiki</text>
+<text x="786" y="623" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">pages, links, infographics</text>
+<line x1="786" y1="632" x2="1012" y2="632" stroke="#E3E0D8"/>
 <text x="786" y="680" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">Started by hand, not on pull</text>
 <text x="786" y="696.8" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">requests: fmdtools full sweep, safety</text>
 <text x="786" y="713.6" font-family="'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5160" text-anchor="start">case controlled copy.</text>
