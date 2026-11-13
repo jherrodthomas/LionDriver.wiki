@@ -3,7 +3,7 @@
 How to build a qualitative fault tree (FTA) for a LionDriver safety goal, starting from the item diagram, and how to
 use the tree to check the safety requirements. This page is for someone who has never built one. It explains and
 links. The trees themselves, their cut sets and their findings live in
-[WP-A-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md); nothing here is analysis content.
+[WP-A-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md) <sub>v1.21.0</sub>; nothing here is analysis content.
 
 Every figure on this page is drawn at each wiki sync by
 [`tools/wiki/fta_animations.py`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/tools/wiki/fta_animations.py). Each ID, cut set, order and commit it draws is
@@ -47,7 +47,7 @@ In this repository:
 in WP-A-04 has more of each.*
 
 1. **Start from the item boundary diagram**
-   ([WP-C-01 Figure 3-2](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-01-item-definition.md)). It shows every element inside the
+   ([WP-C-01 Figure 3-2](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-01-item-definition.md) <sub>v0.24.0</sub>). It shows every element inside the
    item, everything outside it, and the interfaces between them. A tree built from it cannot forget a block.
 2. **Pick one safety goal and write its top event.** Make it a state you could observe: "steering lost and the driver
    not warned within 1 s" (TE-02), not "the system is unsafe".
@@ -55,7 +55,7 @@ in WP-A-04 has more of each.*
    the arrows backwards to the sensors. Then do the same for each path that warns the driver.
 4. **For each block on the path, ask how it can fail:** no or wrong input, a fault inside, no or wrong output. Any one
    of them breaks the chain, so they go under an **OR**. This is the method of the FSC completeness check
-   ([WP-C-04 §14](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md)), which does it for every node of the
+   ([WP-C-04 §14](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md) <sub>v0.32.0</sub>), which does it for every node of the
    item.
 5. **Where a second, independent channel covers the same failure, use an AND.** The panda siren warns the driver
    without the SoC, so the warning is lost only if the SoC alert *and* the siren both fail.
@@ -86,7 +86,7 @@ software can fail together, and then the AND is really an OR. That is the first 
 - **A common cause counted twice.** A SoC that stalls also cannot raise its own alert. Drawn as two separate events,
   {SoC stalls, SoC alert fails, siren fails} looks like order 3; it is in fact {SoC stalls, siren fails}, order 2.
   Use the same event ID wherever the same failure appears (the tools treat it as one variable) and tag shared causes
-  for the [dependent failure analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-03-dependent-failure-analysis.md).
+  for the [dependent failure analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-03-dependent-failure-analysis.md) <sub>v0.24.0</sub>.
   [`dfa-gates.md`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/dfa/dfa-gates.md) checks every AND gate of the trees this way: which
   elements its inputs lie in, which independence claim covers it, and which resources those elements share.
 - **A latent failure.** A failure that is already present and that nothing reveals does not count as a second

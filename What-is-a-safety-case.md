@@ -2,7 +2,7 @@
 
 A first look at LionDriver's safety case for someone who has never read one: what it is, how one big claim is
 broken down, what makes evidence count, and why doubts are written down. This page explains and links. The case
-itself is [WP-K-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-01-safety-case.md) and the records in
+itself is [WP-K-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-01-safety-case.md) <sub>v0.9.1</sub> and the records in
 [`assurance/case-records/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/README.md); nothing here is a claim, evidence or a review.
 
 Every figure on this page is drawn at each wiki sync by
@@ -23,7 +23,7 @@ operate in a specific environment. Each part of that sentence is something you c
 | Part | In LionDriver |
 |---|---|
 | The system | openpilot with the panda safety MCU on the reference Toyota Corolla ([`CFG-001`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/configurations/cfg-001-toyota-corolla-e210.yaml)) |
-| The environment | Its operational design domain: limited-access highways only ([WP-C-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-02-odd-and-intended-functionality.md)) |
+| The environment | Its operational design domain: limited-access highways only ([WP-C-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-02-odd-and-intended-functionality.md) <sub>v0.12.0</sub>) |
 | Acceptably safe | The top claim, G0: the reference configuration poses no unreasonable risk |
 | Structured argument | Claims split into smaller claims by arguments (strategies) |
 | Evidence | Tests, analyses and reviews, each recorded with where it is and who reviewed it |

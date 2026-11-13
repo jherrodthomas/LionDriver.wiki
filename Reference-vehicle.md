@@ -35,7 +35,7 @@ for the configuration. That set is still being recorded.
 
 ## What the reference configuration fixes
 
-The [assurance strategy](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-01-assurance-strategy.md#3-what-liondriver-will-claim)
+The [assurance strategy](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-01-assurance-strategy.md#3-what-liondriver-will-claim) <sub>v0.11.0</sub>
 makes the reference configuration the only scope the claims apply to. The Corolla was chosen because it exercises
 the whole function under analysis: on this car openpilot provides both lane centring and longitudinal control by
 default, while the vehicle's own EPS torque limits and pre-collision braking stay active as independent barriers
@@ -48,14 +48,14 @@ The configuration pins more than the car:
 | Device | One identified comma device hardware revision, with the Toyota harness |
 | Software | A tagged LionDriver release that pins openpilot, opendbc, panda, the libraries and the model weights by commit |
 | Function | Supervised SAE Level 2: lane centring plus openpilot longitudinal control with stop-and-go. On this car openpilot longitudinal runs by default |
-| Operating domain | Defined in [WP-C-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-02-odd-and-intended-functionality.md) |
-| User | A licensed, attentive driver briefed according to [WP-O-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/09-production-operation/WP-O-03-user-information-safety-warnings.md). During development, trained safety drivers only |
+| Operating domain | Defined in [WP-C-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-02-odd-and-intended-functionality.md) <sub>v0.12.0</sub> |
+| User | A licensed, attentive driver briefed according to [WP-O-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/09-production-operation/WP-O-03-user-information-safety-warnings.md) <sub>v0.4.0</sub>. During development, trained safety drivers only |
 
 The vehicle's own electronics, the EPS, the engine controller, the brake actuator, the stock radar and camera,
 are outside the item. What the analysis assumes about them, for example that the EPS limits steering torque and
 faults safely and that stock pre-collision braking stays available, is written down as an assumption of use
 (`AOU-`), linked from the configuration record, and has to be verified on the vehicle. The
-[item definition, WP-C-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-01-item-definition.md) draws the boundary.
+[item definition, WP-C-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-01-item-definition.md) <sub>v0.24.0</sub> draws the boundary.
 
 ![Item boundary: the comma device, harness and LionDriver software inside the boundary; the Toyota EPS, engine controller, brake actuator, stock radar and camera outside it as existing elements with assumptions of use.](https://raw.githubusercontent.com/jherrodthomas/LionDriver/liondriver-dev/assurance/02-concept/figures/fig-3-2-item-boundary.svg)
 
@@ -91,10 +91,10 @@ records. See [vehicle compatibility](https://github.com/jherrodthomas/LionDriver
    the pinned upstream code.
 4. Record how the car protects its messages (checksum, counter, CAN or CAN FD) against the table in
    [CAN, CAN FD and end-to-end protection](CAN-CAN-FD-and-end-to-end-protection#8-other-cars-protect-their-messages-better).
-5. Write the [impact analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-12-impact-analysis.md): which assumptions of use
+5. Write the [impact analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-12-impact-analysis.md) <sub>v0.4.0</sub>: which assumptions of use
    hold for this vehicle, which differ, and what evidence each needs.
 6. Run the validator and the dashboard generator, then open a pull request.
 
 Upstream car-port changes arrive through submodule updates under the
-[upstream management process](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-11-upstream-and-supplier-management.md); they
+[upstream management process](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-11-upstream-and-supplier-management.md) <sub>v0.3.10</sub>; they
 are not edited in this repository.

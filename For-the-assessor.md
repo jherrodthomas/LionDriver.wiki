@@ -16,13 +16,13 @@ this page decides nothing and claims nothing.
 
 | Fact | Where it is recorded |
 |---|---|
-| No confirmation review, audit or assessment has taken place | [Confirmation records folder](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/confirmation/README.md), [WP-M-06 §1](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-06-confirmation-measures-plan.md) |
+| No confirmation review, audit or assessment has taken place | [Confirmation records folder](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/confirmation/README.md), [WP-M-06 §1](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-06-confirmation-measures-plan.md) <sub>v0.5.0</sub> |
 | No gate review has been held | [Gate records folder](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/gates/README.md) |
-| The assessor role is open; the lead chose "no assessor for now" | [WP-M-01 §8, decision D-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-01-assurance-strategy.md#8-strategic-decisions-required); decision register entry DQ-009 in [`register.yaml`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/decisions/register.yaml) |
-| Every role in the safety plan resolves to the maintainer; roles needing independence are marked TBD | [WP-M-02 §3.1](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-02-safety-plan.md#3-roles-and-responsibilities) |
+| The assessor role is open; the lead chose "no assessor for now" | [WP-M-01 §8, decision D-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-01-assurance-strategy.md#8-strategic-decisions-required) <sub>v0.11.0</sub>; decision register entry DQ-009 in [`register.yaml`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/decisions/register.yaml) |
+| Every role in the safety plan resolves to the maintainer; roles needing independence are marked TBD | [WP-M-02 §3.1](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-02-safety-plan.md#3-roles-and-responsibilities) <sub>v0.7.0</sub> |
 | Much of the record is AI-assisted drafting, which counts at I0 and gives no review credit | [WP-M-02 §3.3](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-02-safety-plan.md#33-ai-assisted-authoring) |
 | Clause citations are marked "check against the licensed copy"; the standards are to be bought when an assessor is engaged | Decision register entry DQ-014 in [`register.yaml`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/decisions/register.yaml); [WP-M-06 OI-1](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-06-confirmation-measures-plan.md#11-open-items) |
-| No work product is approved or baselined; the status of each is in the register | [WP-M-00 §3](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-00-work-product-register.md#3-register) and its generated status figure |
+| No work product is approved or baselined; the status of each is in the register | [WP-M-00 §3](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-00-work-product-register.md#3-register) <sub>v0.5.0</sub> and its generated status figure |
 
 ![Where the record stands on the system V: the system V of ASPICE 4.0, SYS.1 to SYS.3 down the left, the software, hardware and machine-learning arms at the bottom, and the verification levels up to VAL.1 on the right; each box is coloured by the register status of its work products and each verification box gives how many test cases are specified and how many have run; a band below shows the gate records G0 to G6](https://raw.githubusercontent.com/jherrodthomas/LionDriver/liondriver-dev/assurance/trace/figures/fig-9-system-v-status.svg)
 
@@ -39,8 +39,8 @@ Case](Reading-the-Living-Safety-Case) explains why zero accepted evidence is the
 | 2 | [WP-M-02 functional safety plan](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-02-safety-plan.md) | Roles and who holds them (§3), the lifecycle phases and gates (§4), the early-implementation rule for at-risk work (§4.1), how the plan tailors the standard (§6) |
 | 3 | [WP-M-06 confirmation measures plan](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-06-confirmation-measures-plan.md) | What you would be asked to do (below), the independence scheme (§3), the assessor qualification and independence requirements (§6.1), the records and their location (§10) |
 | 4 | [WP-M-00 work product register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-00-work-product-register.md) | The gates and their exit criteria (§2), every work product with its clause, gate and status (§3) |
-| 5 | [WP-K-01 safety case](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-01-safety-case.md) | The argument structure, the assumptions (§5), the evidence status (§6), the defeaters (§7). The GSN diagrams are under [`gsn/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/10-safety-case/gsn) and the machine-readable records under [`assurance/case-records/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/README.md) |
-| 6 | [WP-K-04 functional safety assessment](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-04-functional-safety-assessment.md) | The assessment plan and the report template you would fill in, including the independence declaration (§2) |
+| 5 | [WP-K-01 safety case](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-01-safety-case.md) <sub>v0.9.1</sub> | The argument structure, the assumptions (§5), the evidence status (§6), the defeaters (§7). The GSN diagrams are under [`gsn/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/10-safety-case/gsn) and the machine-readable records under [`assurance/case-records/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/README.md) |
+| 6 | [WP-K-04 functional safety assessment](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-04-functional-safety-assessment.md) <sub>v0.2.0</sub> | The assessment plan and the report template you would fill in, including the independence declaration (§2) |
 | 7 | [Baseline gap assessment](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/00-assessment/gap-assessment.md) | What the project itself found wanting in the inherited code and process, finding by finding |
 
 [Standards at a glance](Standards-at-a-glance) lists which standard each work product answers to.
@@ -60,14 +60,14 @@ the sections it points to.
   before any release record (§6).
 - **SOTIF and AI reviews** SR-01 to SR-04, planned at an independence equivalent to I3 because the standard sets
   none (§7).
-- **Cybersecurity assessment** per [WP-M-09](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-09-cybersecurity-plan.md), with the
-  report in [WP-K-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-05-cybersecurity-assessment.md) (§8).
+- **Cybersecurity assessment** per [WP-M-09](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-09-cybersecurity-plan.md) <sub>v0.10.0</sub>, with the
+  report in [WP-K-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-05-cybersecurity-assessment.md) <sub>v0.1.0</sub> (§8).
 
 Who may do each is in
 [§6.1](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-06-confirmation-measures-plan.md#61-assessor-qualification-and-independence):
 no authorship of or contribution to the assessed work, no reporting line to the maintainer, no financial interest
 beyond the fee, no involvement in upstream development of the assessed code, competence at the level
-[WP-M-04 §4.2](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-04-organization-competence-safety-culture.md#42-competence-requirements-matrix)
+[WP-M-04 §4.2](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-04-organization-competence-safety-culture.md#42-competence-requirements-matrix) <sub>v0.4.0</sub>
 sets, declared in writing in each report.
 
 ## What to assess against
@@ -76,10 +76,10 @@ A review is against a named state of the record, never against the moving branch
 
 | Thing | Where |
 |---|---|
-| Engineering baselines, and whether each is frozen by a tag or still under development | [`assurance/case-records/baselines/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case-records/baselines), rules in [WP-P-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-01-configuration-management-plan.md) |
+| Engineering baselines, and whether each is frozen by a tag or still under development | [`assurance/case-records/baselines/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case-records/baselines), rules in [WP-P-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-01-configuration-management-plan.md) <sub>v0.6.0</sub> |
 | The reference configuration the claims apply to | [`cfg-001`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/configurations/cfg-001-toyota-corolla-e210.yaml) and the [reference vehicle](Reference-vehicle) page |
 | A snapshot of the safety case as a PDF at a named baseline, with a manifest of hashes and a build attestation | [Snapshot releases](https://github.com/jherrodthomas/LionDriver/releases/tag/snapshot-latest) |
-| A numbered controlled copy issued to you by name | [Controlled copy workflow](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/.github/workflows/safety-case-controlled-copy.yaml), recorded in [`distribution.yaml`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/distribution.yaml) under [WP-P-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-04-documentation-management.md) |
+| A numbered controlled copy issued to you by name | [Controlled copy workflow](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/.github/workflows/safety-case-controlled-copy.yaml), recorded in [`distribution.yaml`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/distribution.yaml) under [WP-P-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-04-documentation-management.md) <sub>v0.8.0</sub> |
 | The digest that identifies the exact state of every record | The dashboard headline in the [README](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/README.md#living-safety-case) |
 | Which files count as safety-relevant, and in which class | [Safety-relevant paths](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/safety-relevant-paths.txt), owned by WP-P-01 |
 
@@ -94,14 +94,14 @@ adds vehicle and installation records and interviews with the role holders.
 - A confirmation record is written by the named reviewer at the required level, states that independence in
   writing, and is stored under
   [`10-safety-case/confirmation/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/confirmation/README.md) using the
-  [WP-P-05 §7.2 template](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-05-verification-review-procedure.md#72-review-record-template-r3-inspections-confirmation-reviews-reviews-outside-github).
+  [WP-P-05 §7.2 template](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-05-verification-review-procedure.md#72-review-record-template-r3-inspections-confirmation-reviews-reviews-outside-github) <sub>v0.1.0</sub>.
 - Only a review record in [`case/reviews/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/reviews/reviews.yaml) can move a claim or evidence
   item to accepted. The validator rejects an accepted object whose review reference does not point to an accepted
   review that lists it.
 - **What does not count.** A passing CI run. An AI-generated pre-review such as the `RR-2026-nnn` records or the
   [ISO 26262 documentary audit package](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/00-assessment/iso26262-2018/README.md): these are I0 inputs to
   a confirmation measure, and say so in their own headers. The
-  [ASPICE capability baseline](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-13-aspice-capability-baseline.md) is a
+  [ASPICE capability baseline](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-13-aspice-capability-baseline.md) <sub>v0.5.0</sub> is a
   self-assessment.
 
 ## Where the known problems are listed
@@ -114,14 +114,14 @@ The project publishes its own counter-evidence. Start with these rather than hun
 | Defeaters attached to claims, DF-nn | [WP-K-01 §7](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-01-safety-case.md#7-defeaters-counter-evidence) and [`case/defeaters/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case-records/defeaters) |
 | Assumptions the argument rests on, AOU-nn | [WP-K-01 §5](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-01-safety-case.md#5-assumptions) |
 | Open items of each work product | The last section of every work product, counted per gate in the [gate skeletons](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/10-safety-case/gates/skeletons) |
-| Project risks, R-nn | [WP-M-07 risk register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-07-risk-management.md) |
+| Project risks, R-nn | [WP-M-07 risk register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-07-risk-management.md) <sub>v0.11.0</sub> |
 | Questions the lead has decided, and the ones still open | [Decision register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/decisions/README.md); see [How decisions are made](How-decisions-are-made) |
 | The lead's recorded deviations where a measure was deferred | Decision register entries DQ-013 (gate G0 with its reviews as open conditions) and DQ-010 (independent reviewer) in [`register.yaml`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/decisions/register.yaml) |
 
 ## How to send findings
 
 - **A finding from a confirmation measure** becomes a GitHub issue labelled `confirmation-finding`, handled under
-  [WP-P-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-03-problem-resolution.md), and is listed with its ID in your record
+  [WP-P-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-03-problem-resolution.md) <sub>v0.3.0</sub>, and is listed with its ID in your record
   ([WP-M-06 §10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-06-confirmation-measures-plan.md#10-records)).
 - **A comment on a work product short of a formal review** goes to the pull request that changes it, or to an
   [issue](https://github.com/jherrodthomas/LionDriver/issues) naming the work product and section.

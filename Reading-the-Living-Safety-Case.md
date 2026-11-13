@@ -22,7 +22,7 @@ The README carries a one-line headline generated from the records. Read left to 
 ## Why zero accepted is honest
 
 Evidence becomes *accepted* only after a confirmation review by someone independent of the author
-([WP-P-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-05-verification-review-procedure.md)). No work product has had one
+([WP-P-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-05-verification-review-procedure.md) <sub>v0.1.0</sub>). No work product has had one
 yet, so the count is zero. A project that showed accepted evidence before any review had happened would be the
 one to distrust.
 
@@ -41,7 +41,7 @@ one to distrust.
 
 *Figure 1 of the [case records README](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/README.md).*
 
-1. **Hazards and safety goals**, from the [HARA](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md). Each goal carries an
+1. **Hazards and safety goals**, from the [HARA](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md) <sub>v0.12.1</sub>. Each goal carries an
    ASIL.
 2. **Claims**: the argument that each goal is met, broken into statements that can be evidenced. The argument
    structure is drawn as GSN diagrams from the records.
@@ -61,7 +61,7 @@ the exact steps to verify a copy against the repository. A numbered controlled c
 issued by the [controlled copy workflow](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/.github/workflows/safety-case-controlled-copy.yaml) and recorded in
 the distribution record.
 
-- [Read the safety case, WP-K-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-01-safety-case.md)
+- [Read the safety case, WP-K-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-01-safety-case.md) <sub>v0.9.1</sub>
 - [Known gaps](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/00-assessment/gap-assessment.md)
 - [Latest snapshot release](https://github.com/jherrodthomas/LionDriver/releases/tag/snapshot-latest)
 

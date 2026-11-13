@@ -4,9 +4,9 @@ Everything LionDriver knows about the car, and every command it sends, travels a
 This page explains that bus: classical CAN, CAN FD, and two networks that come up as soon as anyone asks about other
 vehicles (J1939 and LIN). It then explains end-to-end protection, the checks that let a receiver trust a message,
 and shows hop by hop how much of it the reference car has. The engineering record is
-[WP-S-05 §12](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-05-hsi-specification.md#12-vehicle-networks-and-end-to-end-protection); the
+[WP-S-05 §12](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-05-hsi-specification.md#12-vehicle-networks-and-end-to-end-protection) <sub>v0.24.0</sub>; the
 signals are listed in its §11 and the requirements are the TSR-4xx group of
-[WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md).
+[WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.68.0</sub>.
 
 > [!IMPORTANT]
 > Nothing on this page is verified on the car. The figures show how the checks are designed and which of them are
@@ -55,7 +55,7 @@ Two more networks matter only because they set a limit. FlexRay and automotive E
 braking commands of some newer platforms, and some Toyota platforms sign their commands with a key (SecOC). The
 harness can split a CAN cable, not an Ethernet switch, and the panda cannot sign what it has no key for. LionDriver
 works only where the commands travel unsigned on CAN or CAN FD. That is now an assumption of use (AOU-18 in
-[WP-C-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-01-item-definition.md) §7) and a condition for admitting any new vehicle.
+[WP-C-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-01-item-definition.md) <sub>v0.24.0</sub> §7) and a condition for admitting any new vehicle.
 
 ## 4. End-to-end protection
 
@@ -130,7 +130,7 @@ see which protection travels with the data and which is rebuilt on the way:
 
 A check only helps if it acts in time. Each safety goal has a **fault-tolerant time interval** (FTTI): how long a
 fault may last before it can cause harm. Detection and reaction together must fit inside it, with at least 20 % to
-spare ([WP-S-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-04-timing-ftti-budget.md) §2). The times are worked out from the code of
+spare ([WP-S-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-04-timing-ftti-budget.md) <sub>v0.31.0</sub> §2). The times are worked out from the code of
 the reference build. None has been measured yet.
 
 - **A message stops, or openpilot stops sending:** caught in time, with margin.

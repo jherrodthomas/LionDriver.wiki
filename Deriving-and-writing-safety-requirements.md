@@ -22,10 +22,10 @@ flowchart LR
 
 | Level | What it says | Owned by |
 |---|---|---|
-| Safety goal | What must not happen, with its ASIL, FTTI and safe state | [WP-C-03 HARA](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md) |
-| FSR | What the item must do to meet the goal, without saying how | [WP-C-04 FSC](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md) |
-| TSR | How the system does it: which element, which signal, which number | [WP-S-02 TSC](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) |
-| SWSR / HWSR | What one software unit or hardware part must do | [WP-W-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-02-software-safety-requirements.md), [WP-H-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-01-hardware-safety-requirements.md) |
+| Safety goal | What must not happen, with its ASIL, FTTI and safe state | [WP-C-03 HARA](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md) <sub>v0.12.1</sub> |
+| FSR | What the item must do to meet the goal, without saying how | [WP-C-04 FSC](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md) <sub>v0.32.0</sub> |
+| TSR | How the system does it: which element, which signal, which number | [WP-S-02 TSC](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.68.0</sub> |
+| SWSR / HWSR | What one software unit or hardware part must do | [WP-W-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-02-software-safety-requirements.md) <sub>v0.55.0</sub>, [WP-H-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-01-hardware-safety-requirements.md) <sub>v0.11.0</sub> |
 | Verification | The test that shows it, and its result | [Trace map](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/trace/README.md) |
 
 ## 2. Deriving requirements: six routes, one requirement
@@ -43,11 +43,11 @@ traps to avoid.
 
 | # | Route | Shape | Strongest at | Watch out for | In this repository |
 |---|---|---|---|---|---|
-| 1 | Fault tree (FTA) | Top-down from the violated goal | Finding combinations of faults; quantifying | Gives logic, not behaviour | [WP-A-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md), [cut sets](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/fta/cut-sets.md) |
+| 1 | Fault tree (FTA) | Top-down from the violated goal | Finding combinations of faults; quantifying | Gives logic, not behaviour | [WP-A-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md) <sub>v1.21.0</sub>, [cut sets](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/fta/cut-sets.md) |
 | 2 | FMEA | Bottom-up from each part's failure modes | Single-point failures and the controls they need | Weak on interactions | [System, SW and HW FMEAs](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/fmea/fmea-plan.md) |
-| 3 | STPA | The control loop | Software, timing and feedback hazards | Needs a control model | [WP-A-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-05-stpa.md) |
+| 3 | STPA | The control loop | Software, timing and feedback hazards | Needs a control model | [WP-A-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-05-stpa.md) <sub>v0.15.0</sub> |
 | 4 | Guidewords | A fixed word set (NO, MORE, LESS, LATE…) on every function | Systematic completeness | Laborious | [HARA guideword scenes](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/hara/README.md) |
-| 5 | Scenarios | The operating envelope and the timing budget | Making a time limit measurable | Finds no new failure modes | [FSC FTTI scenes](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/fsc/README.md), [WP-S-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-04-timing-ftti-budget.md), [simulation](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/sim/README.md) |
+| 5 | Scenarios | The operating envelope and the timing budget | Making a time limit measurable | Finds no new failure modes | [FSC FTTI scenes](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/fsc/README.md), [WP-S-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-04-timing-ftti-budget.md) <sub>v0.31.0</sub>, [simulation](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/sim/README.md) |
 | 6 | Traceability | Synthesis | Completeness, allocation, change impact | Derives nothing itself | [Trace map](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/trace/README.md) |
 
 Two checks run on top, and neither earns evidence credit:

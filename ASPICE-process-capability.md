@@ -3,7 +3,7 @@
 The safety and security standards ask whether the product is safe. Automotive SPICE (ASPICE) asks a different
 question: is the way the product is built good enough to trust what comes out of it? This page explains ASPICE from
 the start for someone who has never used it, with LionDriver's own self-assessment. It explains and links. The
-ratings are in [WP-M-13](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-13-aspice-capability-baseline.md), the traceability in
+ratings are in [WP-M-13](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-13-aspice-capability-baseline.md) <sub>v0.5.0</sub>, the traceability in
 [WP-T-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/trace/maps/aspice-trace-map.md) and the process model in
 [WP-P-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/process/README.md); nothing here is a rating.
 

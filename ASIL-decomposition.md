@@ -2,9 +2,9 @@
 
 ASIL decomposition is one of the most misread ideas in ISO 26262. This page explains, from the start, what it is,
 what it is not, how it is used, and what LionDriver decided. It explains and links. The record is the
-[ASIL decomposition rationale, WP-A-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-01-asil-decomposition.md); the independence it
-depends on is shown in the [dependent failure analysis, WP-A-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-03-dependent-failure-analysis.md),
-and the hardware metrics that may trigger it are in [WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md).
+[ASIL decomposition rationale, WP-A-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-01-asil-decomposition.md) <sub>v0.7.0</sub>; the independence it
+depends on is shown in the [dependent failure analysis, WP-A-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-03-dependent-failure-analysis.md) <sub>v0.24.0</sub>,
+and the hardware metrics that may trigger it are in [WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md) <sub>v0.13.0</sub>.
 
 **In short: LionDriver uses no decomposition today.** The panda envelope is built to ASIL C as one element. One
 fallback is prepared in case it cannot meet the ASIL C hardware metrics on its own.
@@ -28,7 +28,7 @@ lower ASIL. The notation keeps both: **B(C)** is an element developed to ASIL B 
 
 Most mistakes come from reading decomposition as a discount. It is a trade: less rigour per element in exchange for
 redundancy you have to prove is real. The project's own notations **B‡** and **QM (C-sup)**
-([WP-S-02 §2.1](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md)) are not decompositions; they record
+([WP-S-02 §2.1](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.68.0</sub>) are not decompositions; they record
 a target that may still change and a QM function backed by a panda requirement.
 
 On hardware metrics, WP-A-01 §4.4 records that they stay at the original ASIL and marks this to be checked against the

@@ -3,10 +3,10 @@
 Two questions an assessor asks of every safety-related element, explained for someone who has not met them before:
 how often can the hardware fail in a way that breaks a safety goal, and can the parts that are not safety-rated
 disturb the parts that are? This page explains and links. The analyses are
-[WP-H-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-03-hardware-safety-analysis-fmeda.md) (FMEDA),
-[WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md) (SPFM and LFM),
-[WP-H-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-05-random-hardware-failures-pmhf.md) (PMHF) and
-[WP-A-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-02-coexistence-freedom-from-interference.md) (freedom from interference);
+[WP-H-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-03-hardware-safety-analysis-fmeda.md) <sub>v0.11.0</sub> (FMEDA),
+[WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md) <sub>v0.13.0</sub> (SPFM and LFM),
+[WP-H-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-05-random-hardware-failures-pmhf.md) <sub>v0.8.0</sub> (PMHF) and
+[WP-A-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-02-coexistence-freedom-from-interference.md) <sub>v0.14.0</sub> (freedom from interference);
 nothing here is an analysis result.
 
 Both figures are drawn at each wiki sync by [`tools/wiki/hw_animations.py`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/tools/wiki/hw_animations.py). The
@@ -47,7 +47,7 @@ lower-rated ones: through **memory** (spatial), **time** (temporal) and **messag
 fault in QM code could break the ASIL C envelope that the safety concept relies on.
 
 Two related ideas belong with it, and are analysed in the
-[dependent failure analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-03-dependent-failure-analysis.md):
+[dependent failure analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-03-dependent-failure-analysis.md) <sub>v0.24.0</sub>:
 
 - **Cascading failure:** one failure causing another, for example a QM process flooding the link and starving the
   envelope of commands.

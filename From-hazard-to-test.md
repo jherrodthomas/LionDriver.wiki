@@ -26,7 +26,7 @@ flowchart LR
 ![Animated: the item boundary with the cameras, the SoC running openpilot, the panda safety envelope, the display and speaker and the harness inside; the driver, EPS, PCM and cluster outside; the item's functions; its ODD; and the assumptions of use about the outside](h2t-item.svg)
 
 Everything starts with a boundary. Inside it are the parts LionDriver is responsible for
-([WP-C-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-01-item-definition.md)). Outside are the car, the driver and the road, which
+([WP-C-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-01-item-definition.md) <sub>v0.24.0</sub>). Outside are the car, the driver and the road, which
 the item relies on but does not control. What it relies on is written down as **assumptions of use** (AOU), and
 each one has to be verified, for example that the EPS lets a normal driver overpower the steering torque.
 
@@ -34,7 +34,7 @@ each one has to be verified, for example that the EPS lets a normal driver overp
 
 ![Animated: the hazardous event HE-01.4, unexpected steering torque while driving manually, rated S3, E4 and C2, giving ASIL C and the safety goal SG-01](h2t-hara.svg)
 
-The hazard analysis ([WP-C-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md)) takes each driving situation and asks
+The hazard analysis ([WP-C-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md) <sub>v0.12.1</sub>) takes each driving situation and asks
 what the item could do wrong in it. Each answer is rated for **severity** (how badly people could be hurt),
 **exposure** (how often the situation occurs) and **controllability** (how many drivers could still avoid harm).
 The three together give the **ASIL**, from A (lowest) to D (highest), or QM when no safety requirement is needed.
@@ -44,9 +44,9 @@ The worst hazardous events become **safety goals**: what must never happen.
 
 ![Animated: the safety goal SG-01, the functional safety requirement FSR-01.04 (what), and the technical safety requirement TSR-105 (how), with its element, mechanism, timing and verification](h2t-what-how.svg)
 
-A **functional safety requirement** (FSR, [WP-C-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md))
+A **functional safety requirement** (FSR, [WP-C-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md) <sub>v0.32.0</sub>)
 says *what* the item must do to keep the goal true, without design. A **technical safety requirement** (TSR,
-[WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md)) says *how* this system does it: which
+[WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.68.0</sub>) says *how* this system does it: which
 element, which signal, how fast. Change the design and the TSRs change; the FSR stays. How to write either one is in
 [Deriving and writing safety requirements](Deriving-and-writing-safety-requirements).
 
@@ -55,8 +55,8 @@ element, which signal, how fast. Change the design and the TSRs change; the FSR 
 ![Animated: TSR-105 allocated to the panda firmware as SWSR-105, and the watchdog that keeps the check running allocated to the chip as HWSR-501](h2t-allocation.svg)
 
 Each TSR is allocated to an element of the architecture and broken down into **software** requirements
-([WP-W-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-02-software-safety-requirements.md)) and **hardware** requirements
-([WP-H-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-01-hardware-safety-requirements.md)). Here the software owns the check, and
+([WP-W-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-02-software-safety-requirements.md) <sub>v0.55.0</sub>) and **hardware** requirements
+([WP-H-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-01-hardware-safety-requirements.md) <sub>v0.11.0</sub>). Here the software owns the check, and
 the hardware owns the guarantee that the check keeps running. How hardware failures are counted, and how the QM parts are kept from disturbing the
 safety parts, is in [Hardware safety and interference](Hardware-safety-and-interference).
 
@@ -73,7 +73,7 @@ recorded, not hidden: TSR-105 is marked partial because a steer-request bit with
 ![Animated illustration: a SoC bug sends a steering frame while not engaged; with the gate it is rejected and the wheel stays still, without it the wheel turns; then the chip running the gate hangs and the watchdog resets it](h2t-mechanism.svg)
 
 A **safety mechanism** keeps a safety goal true when something else fails. The gate (SM-04,
-[WP-S-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-03-technical-safety-concept-architecture.md)) catches a bad command from the
+[WP-S-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-03-technical-safety-concept-architecture.md) <sub>v0.25.0</sub>) catches a bad command from the
 openpilot computer; the watchdog catches the gate itself stopping. This figure is an illustration, not a test result.
 
 ## 5. Testing it: more than one way
@@ -82,8 +82,8 @@ openpilot computer; the watchdog catches the gate itself stopping. This figure i
 
 Testing that the code does what the requirement says is only the start. LionDriver also tests on the real chip,
 injects faults to check that the mechanisms react in time
-([WP-V-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-05-fault-injection.md)), and tests in the car with real drivers whether
-the controllability ratings hold ([WP-C-08](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-08-driver-hmi-misuse-analysis.md)). The fault
+([WP-V-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-05-fault-injection.md) <sub>v0.14.0</sub>), and tests in the car with real drivers whether
+the controllability ratings hold ([WP-C-08](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-08-driver-hmi-misuse-analysis.md) <sub>v0.8.0</sub>). The fault
 tree ([Building a fault tree](Building-a-fault-tree)) says which faults are worth injecting. The results become
 evidence for the safety case, and count only once they are reviewed:
 [What is a safety case?](What-is-a-safety-case).

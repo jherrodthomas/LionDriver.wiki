@@ -4,20 +4,20 @@ The other pages explain how LionDriver is assured. This one explains the product
 connects to the car, how one steering command travels from the camera to the steering motor, what the safety
 envelope on the panda checks on the way, who is in charge, what happens when something fails, what stays stock, and
 where the system is meant to be used. It explains and links. The engineering record is the
-[architecture, WP-S-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-03-technical-safety-concept-architecture.md), the
-[technical safety requirements, WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) and the
-[timing analysis, WP-S-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-04-timing-ftti-budget.md); the car is the
+[architecture, WP-S-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-03-technical-safety-concept-architecture.md) <sub>v0.25.0</sub>, the
+[technical safety requirements, WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.68.0</sub> and the
+[timing analysis, WP-S-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-04-timing-ftti-budget.md) <sub>v0.31.0</sub>; the car is the
 [reference vehicle](Reference-vehicle), and the operating domain is in
-[WP-C-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-02-odd-and-intended-functionality.md).
+[WP-C-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-02-odd-and-intended-functionality.md) <sub>v0.12.0</sub>.
 
 > [!IMPORTANT]
 > LionDriver is a supervised driver-assistance system. The driver must stay attentive and in control at all
 > times. The figures show how the system is designed to behave; nothing here is verified on the car yet.
 
 Every figure is drawn at each wiki sync by [`tools/wiki/how_animations.py`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/tools/wiki/how_animations.py). The
-envelope limits are read from the calibration record ([WP-W-09](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-09-configuration-calibration-data.md)
+envelope limits are read from the calibration record ([WP-W-09](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-09-configuration-calibration-data.md) <sub>v0.7.0</sub>
 CD-02), the stall times, the forwarding rule and the driver-monitoring times from WP-S-02, the FTTI and the fault budgets
-from WP-S-04 §3.7, the assumptions of use from [WP-C-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-01-item-definition.md) §7, the
+from WP-S-04 §3.7, the assumptions of use from [WP-C-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-01-item-definition.md) <sub>v0.24.0</sub> §7, the
 operating domain and its exits from WP-C-02, and the status of each requirement from the
 [TSR list](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/requirements/tsr-list.md). Every other phrase is checked
 against its record, and the limits against the panda code when it is checked out. When a record changes, the build

@@ -4,10 +4,10 @@ ISO 26262 asks what happens when something breaks, and SOTIF what happens when n
 gets it wrong. ISO/SAE 21434 asks the third question: what if someone attacks it? This page explains the standard
 from the start for someone who has never used it, follows one real LionDriver threat through it, and shows where it
 meets safety. It explains and links. The analysis is the TARA
-([WP-C-09](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-09-tara.md)), the goals and concept
-([WP-C-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-10-cybersecurity-goals-and-concept.md)), the safety–security interactions
+([WP-C-09](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-09-tara.md) <sub>v0.10.0</sub>), the goals and concept
+([WP-C-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-10-cybersecurity-goals-and-concept.md) <sub>v0.8.0</sub>), the safety–security interactions
 ([`hatara/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/hatara/README.md)) and the cybersecurity case
-([WP-K-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-03-cybersecurity-case.md)); nothing here is analysis content. No figure
+([WP-K-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-03-cybersecurity-case.md) <sub>v0.3.0</sub>); nothing here is analysis content. No figure
 shows how to carry out an attack.
 
 Every figure is drawn at each wiki sync by [`tools/wiki/cyber_animations.py`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/tools/wiki/cyber_animations.py). The
@@ -36,7 +36,7 @@ it. The answer to the last question is a **cybersecurity goal**, and its **CAL**
 ![Animated: two damage scenarios rated for safety, financial, operational and privacy impact; unintended steering is Severe for safety, leaked cabin video is Severe for privacy; both are impact level 4](cyber-more-than-safety.svg)
 
 Each damage scenario is rated in four categories, and its impact level is the worst of the four. Safety damage is
-taken from the hazard analysis ([WP-C-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md)), so the TARA and the HARA share
+taken from the hazard analysis ([WP-C-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md) <sub>v0.12.1</sub>), so the TARA and the HARA share
 one hazard log. Privacy damage has no hazard at all, and ISO 26262 never sees it.
 
 ## 3. How hard is the attack?
@@ -77,7 +77,7 @@ the TARA.
 ![Animated: what is watched, an example vulnerability report through acknowledgement, evaluation, a stop-use decision, a fix, a staged rollout and an advisory, what makes an update secure, and LionDriver today](cyber-after-release.svg)
 
 New attacks appear after release, so the project watches for them, handles reports and ships fixes as updates
-([WP-O-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/09-production-operation/WP-O-05-cybersecurity-incident-response-updates.md)). The report in
+([WP-O-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/09-production-operation/WP-O-05-cybersecurity-incident-response-updates.md) <sub>v0.7.0</sub>). The report in
 the figure is an example. How to report a vulnerability is in [SECURITY.md](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/SECURITY.md); what keeps the item safe
 after release in general is on [After release](After-release).
 

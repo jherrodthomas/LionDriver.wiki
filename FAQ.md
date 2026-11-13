@@ -30,8 +30,8 @@ assurance-supported yet. See [vehicle compatibility](https://github.com/jherrodt
 The assurance work needs a record that moves at its own pace, with its own baselines, review gates and decision
 authority. The code is kept close to upstream: upstream is merged in through a documented impact analysis and
 every car port is kept. How upstream is managed is in
-[WP-M-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-11-upstream-and-supplier-management.md); the strategy behind the fork
-is in [WP-M-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-01-assurance-strategy.md).
+[WP-M-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-11-upstream-and-supplier-management.md) <sub>v0.3.10</sub>; the strategy behind the fork
+is in [WP-M-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-01-assurance-strategy.md) <sub>v0.11.0</sub>.
 
 ## What does "0 accepted" on the dashboard mean?
 
@@ -59,7 +59,7 @@ Drafting is done in Claude Code sessions under the project lead's direction; the
 [CLAUDE.md](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/CLAUDE.md). Every change goes through pull request review and the workflows described in
 [how the repository is organized](How-the-repository-is-organized). The lead holds every safety decision, and
 no work product leaves draft without an independent confirmation review. The tools used, including this one,
-are classified in [WP-P-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-07-tool-classification-qualification.md).
+are classified in [WP-P-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-07-tool-classification-qualification.md) <sub>v0.9.36</sub>.
 
 ## Something is missing here
 

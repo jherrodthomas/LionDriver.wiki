@@ -67,7 +67,7 @@ stateDiagram-v2
 A `hard` question is never assumed and never applied without an answer from the lead. A `revisit` question
 waits for an answer too, but can be reopened at the gate it names. Once applied, the decision is recorded
 where the project keeps that kind of decision:
-[WP-M-07 §5](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-07-risk-management.md) for strategic decisions, otherwise the work
+[WP-M-07 §5](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-07-risk-management.md) <sub>v0.11.0</sub> for strategic decisions, otherwise the work
 product that owns the item. The register entry points there.
 
 ## The rhythm

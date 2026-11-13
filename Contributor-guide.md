@@ -55,15 +55,15 @@ product. The list has three classes:
 | `SR-T` | Build, test, CI, toolchain or dependency configuration that changes evidence or binaries | Workflows, coverage tooling, pinned toolchains |
 
 Anything not matched is not safety-relevant and takes the standard route. The list is owned by
-[WP-P-01 configuration management](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-01-configuration-management-plan.md) and
+[WP-P-01 configuration management](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-01-configuration-management-plan.md) <sub>v0.6.0</sub> and
 changes only through a change request.
 
 ## What a safety-relevant pull request must include
 
 1. **Rationale.** What the change does and why.
 2. **Impact analysis.** Which hazards, safety goals, requirements, assumptions and evidence items it affects,
-   following [WP-M-12](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-12-impact-analysis.md) and
-   [WP-P-02 change management](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-02-change-management.md). "No assurance object
+   following [WP-M-12](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-12-impact-analysis.md) <sub>v0.4.0</sub> and
+   [WP-P-02 change management](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-02-change-management.md) <sub>v0.5.0</sub>. "No assurance object
    affected" is a valid result, with a reason.
 3. **Verification.** The tests or analyses that show the change is correct, and their results.
 4. **Record updates.** The affected records in [`assurance/case-records/`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/README.md) or
@@ -73,7 +73,7 @@ changes only through a change request.
 
 - Only a review record in [`assurance/case-records/reviews/`](https://github.com/jherrodthomas/LionDriver/tree/liondriver-dev/assurance/case-records/reviews), written by the named reviewer
   at the independence level the
-  [confirmation measures plan](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-06-confirmation-measures-plan.md) requires, can
+  [confirmation measures plan](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-06-confirmation-measures-plan.md) <sub>v0.5.0</sub> requires, can
   mark a claim or evidence item as accepted.
 - A passing CI run, a passing test or an existing file does not accept anything. It can be evidence that a
   reviewer accepts.
@@ -85,7 +85,7 @@ changes only through a change request.
 
 Keep changes to inherited openpilot, opendbc and panda code minimal and local, so upstream updates stay
 mergeable. Upstream licences, copyright notices and attribution stay in place. Submodule pins change through the
-[upstream management process](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-11-upstream-and-supplier-management.md), with an
+[upstream management process](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-11-upstream-and-supplier-management.md) <sub>v0.3.10</sub>, with an
 impact analysis.
 
 ## Working with Claude sessions

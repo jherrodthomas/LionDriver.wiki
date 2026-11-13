@@ -19,7 +19,7 @@ LionDriver adds around it.
 
 Changed only by merging upstream or through a documented impact analysis. The pinned versions, and which
 submodules point at LionDriver forks, are recorded in
-[WP-M-11, upstream and supplier management](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-11-upstream-and-supplier-management.md).
+[WP-M-11, upstream and supplier management](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-11-upstream-and-supplier-management.md) <sub>v0.3.10</sub>.
 
 ## Added by LionDriver
 

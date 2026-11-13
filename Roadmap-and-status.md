@@ -18,15 +18,15 @@ its document-control header.
 
 | Phase | Work | Status |
 |---|---|---|
-| **1 · Foundation** | Project governance and [safety plan](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-02-safety-plan.md) | Draft |
+| **1 · Foundation** | Project governance and [safety plan](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-02-safety-plan.md) <sub>v0.7.0</sub> | Draft |
 | | [Upstream baseline gap assessment](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/00-assessment/gap-assessment.md) | Draft |
 | | [Assurance data model](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/case-records/README.md) and [traceability data](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/trace/README.md) | Draft; hazards, goals, assumptions and safety case recorded, requirements not yet |
-| **2 · Safety engineering** | [Hazard analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md) and [functional safety concept](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md) | Draft |
-| | [SOTIF analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-06-sotif-insufficiencies-triggering-conditions.md), [cybersecurity analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-09-tara.md), [AI safety requirements](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-11-ai-system-definition-and-safety-requirements.md) | Draft |
-| | Architecture analysis: [technical safety concept](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-03-technical-safety-concept-architecture.md), [FTA and FMEA](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md), [dependent failure analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-03-dependent-failure-analysis.md), [STPA](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-05-stpa.md) | Draft |
+| **2 · Safety engineering** | [Hazard analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md) <sub>v0.12.1</sub> and [functional safety concept](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md) <sub>v0.32.0</sub> | Draft |
+| | [SOTIF analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-06-sotif-insufficiencies-triggering-conditions.md) <sub>v0.7.0</sub>, [cybersecurity analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-09-tara.md) <sub>v0.10.0</sub>, [AI safety requirements](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-11-ai-system-definition-and-safety-requirements.md) <sub>v0.9.0</sub> | Draft |
+| | Architecture analysis: [technical safety concept](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-03-technical-safety-concept-architecture.md) <sub>v0.25.0</sub>, [FTA and FMEA](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md) <sub>v1.21.0</sub>, [dependent failure analysis](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-03-dependent-failure-analysis.md) <sub>v0.24.0</sub>, [STPA](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-05-stpa.md) <sub>v0.15.0</sub> | Draft |
 | | [Field monitoring, safety anomaly and root cause process](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/docs/safety/field-monitoring/README.md); first case FI-2026-001 (NHTSA PE26007) | Draft |
-| **3 · Implementation and verification** | Safety mechanisms from the [technical safety requirements](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) | Planned |
-| | [ISO 26262-6 software lifecycle](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-14-iso26262-6-implementation-specification.md) (Clauses 5 to 11) | Specified; starts after the Part 2 to 4 work products and supporting processes are approved |
+| **3 · Implementation and verification** | Safety mechanisms from the [technical safety requirements](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.68.0</sub> | Planned |
+| | [ISO 26262-6 software lifecycle](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-14-iso26262-6-implementation-specification.md) <sub>v0.6.0</sub> (Clauses 5 to 11) | Specified; starts after the Part 2 to 4 work products and supporting processes are approved |
 | | Automated verification of the inherited safety code: unit tests, coverage gate, MISRA, mutation | Running in [CI](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/.github/workflows/safety.yaml); not yet reviewed as evidence |
 | | Regression testing, simulation, fault injection, evidence generation | Specified, not executed |
 | **4 · Expanded assurance** | More evaluated configurations, independent review, living safety-case maturity, continuous assurance, community contributions | Planned |
@@ -35,10 +35,10 @@ its document-control header.
 
 ![Gate roadmap from the project plan: gates G0 to G6 and the work products each one needs.](https://raw.githubusercontent.com/jherrodthomas/LionDriver/liondriver-dev/assurance/01-management/figures/fig-m03-5-1-gate-roadmap.svg)
 
-*Figure 5-1 of [WP-M-03 project plan](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-03-project-plan.md), generated by `fig_m_management.py` and checked by CI.*
+*Figure 5-1 of [WP-M-03 project plan](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-03-project-plan.md) <sub>v0.11.0</sub>, generated by `fig_m_management.py` and checked by CI.*
 
 Phase 3 starts when the Part 2 to 4 work products and the supporting processes have passed confirmation review
-([WP-P-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-05-verification-review-procedure.md)). Until then every claim in the
+([WP-P-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-05-verification-review-procedure.md) <sub>v0.1.0</sub>). Until then every claim in the
 safety case stays at zero accepted evidence by design: evidence is recorded first and accepted only after
 independent review. The gates themselves are defined in the
 [project plan](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-03-project-plan.md), and the questions that still wait on the
@@ -47,5 +47,5 @@ project lead are in the [decision register](How-decisions-are-made).
 ## Sources
 
 - [README, Roadmap](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/README.md#roadmap)
-- [WP-M-00 work product register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-00-work-product-register.md): every work product, its revision and status
+- [WP-M-00 work product register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-00-work-product-register.md) <sub>v0.5.0</sub>: every work product, its revision and status
 - [WP-M-03 project plan](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-03-project-plan.md): phases and gates

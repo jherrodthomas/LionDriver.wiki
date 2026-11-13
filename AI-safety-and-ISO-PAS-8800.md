@@ -4,9 +4,9 @@ LionDriver steers with a neural network that it did not train. ISO 26262 covers 
 that falls short, and ISO/PAS 8800 what is particular to AI: the data, the training, how a model is tested, the
 monitors around it and how it may change. This page explains the standard from the start for someone who has never
 used it, with LionDriver's real models. It explains and links. The AI system and its requirements are in
-[WP-C-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-11-ai-system-definition-and-safety-requirements.md), the plan in
-[WP-M-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-10-ai-safety-plan.md) and the ML engineering in
-[WP-W-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-10-ml-engineering.md); nothing here is analysis content.
+[WP-C-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-11-ai-system-definition-and-safety-requirements.md) <sub>v0.9.0</sub>, the plan in
+[WP-M-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-10-ai-safety-plan.md) <sub>v0.4.0</sub> and the ML engineering in
+[WP-W-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-10-ml-engineering.md) <sub>v0.5.0</sub>; nothing here is analysis content.
 
 Every figure is drawn at each wiki sync by [`tools/wiki/ai_animations.py`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/tools/wiki/ai_animations.py). The
 requirement statuses, the input-space dimensions and the counts are read from the records, and every other ID and
@@ -62,7 +62,7 @@ with its conditions so results can be split by them, and frozen once it is used 
 
 A new model is a safety change. Nothing from upstream is adopted automatically, and every model change goes through
 acceptance tests and a new exploration block of the SOTIF validation
-([WP-V-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-04-sotif-unknown-scenarios.md)).
+([WP-V-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-04-sotif-unknown-scenarios.md) <sub>v0.10.0</sub>).
 
 ## 7. No single model is trusted alone
 

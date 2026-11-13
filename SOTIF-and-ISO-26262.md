@@ -4,12 +4,12 @@ ISO 26262 asks what happens when something in the system breaks. ISO 21448, SOTI
 functionality), asks what happens when nothing breaks but the system still gets it wrong. LionDriver needs both:
 openpilot's parts rarely fail, but its driving model often misjudges. This page explains SOTIF from the start for
 someone who has never used it, and shows how it shares work with ISO 26262. It explains and links. The analysis is in
-[WP-C-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-05-sotif-hazard-identification.md),
-[WP-C-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-06-sotif-insufficiencies-triggering-conditions.md) and
-[WP-C-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-07-sotif-functional-modifications.md), and the validation in
-[WP-V-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-02-sotif-vv-strategy.md),
-[WP-V-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-03-sotif-known-scenarios.md) and
-[WP-V-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-04-sotif-unknown-scenarios.md); nothing here is analysis content.
+[WP-C-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-05-sotif-hazard-identification.md) <sub>v0.11.1</sub>,
+[WP-C-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-06-sotif-insufficiencies-triggering-conditions.md) <sub>v0.7.0</sub> and
+[WP-C-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-07-sotif-functional-modifications.md) <sub>v0.6.0</sub>, and the validation in
+[WP-V-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-02-sotif-vv-strategy.md) <sub>v0.16.2</sub>,
+[WP-V-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-03-sotif-known-scenarios.md) <sub>v0.13.0</sub> and
+[WP-V-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-04-sotif-unknown-scenarios.md) <sub>v0.10.0</sub>; nothing here is analysis content.
 
 Every figure is drawn at each wiki sync by [`tools/wiki/sotif_animations.py`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/tools/wiki/sotif_animations.py).
 Each ID, rating, status and number it draws is checked against the record it comes from, and the counts are computed
@@ -28,12 +28,12 @@ where it may be used, or show by validation that the risk is acceptable.
 
 ![Animated: two questions, did a part fail and does the intended function fall short or is it misused, sort four causes into ISO 26262, SOTIF or both](sotif-who-owns.svg)
 
-LionDriver keeps **one hazard log** ([WP-C-03 §7](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md#7-hazard-log-cross-references)).
+LionDriver keeps **one hazard log** ([WP-C-03 §7](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md#7-hazard-log-cross-references) <sub>v0.12.1</sub>).
 A SOTIF hazard SH-0x has the same number as the HARA hazard H-0x with the same effect on the vehicle, and reuses its
 severity and controllability ratings. Only ISO 26262 turns them into an ASIL; SOTIF records exposure only to set
 validation targets. Some causes belong to both: a performance limit that a safety goal's fault tree also carries,
 and the driver who stops watching, which is foreseeable misuse in SOTIF and a rated entry in the HARA. Attacks belong
-to ISO/SAE 21434 and its TARA ([WP-C-09](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-09-tara.md)), in the same log; see
+to ISO/SAE 21434 and its TARA ([WP-C-09](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-09-tara.md) <sub>v0.10.0</sub>), in the same log; see
 [Cybersecurity and ISO/SAE 21434](Cybersecurity-and-ISO-21434).
 
 ## 2. How a working system still gets it wrong
@@ -64,7 +64,7 @@ The acceptance criterion is "no worse than a human driving the stock car". Turne
 and a demonstration with no failure at 95 % confidence, it needs far more driving than one test car can do. So
 [WP-V-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-02-sotif-vv-strategy.md) splits it into scenarios, each tested many times
 in simulation, on a closed course and in replay, and states in the release argument
-([WP-K-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-02-sotif-release-argument.md)) what this does not show.
+([WP-K-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-02-sotif-release-argument.md) <sub>v0.3.1</sub>) what this does not show.
 
 ## 5. Hunting for what we do not know yet
 
