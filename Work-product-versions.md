@@ -1,7 +1,7 @@
 # Work product versions
 
 Every work product of the [assurance record](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/README.md) with its current version, status and the date
-it last changed. Versions here: the change ledger, row 18288 (6a70da42, 2026-11-13).
+it last changed. Versions here: the change ledger, row 18289 (3e05964b, 2026-11-13).
 
 Nobody types these numbers. Each version is computed by the [change ledger](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/ledger/README.md)
 from the merged changes, in the form **X.Y.Z**:
@@ -41,7 +41,7 @@ in the work product's own header.
 | [WP-C-12](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-12-item-and-environment-models.md) Item and Environment Models | 0.1.0 | Draft. AI-drafted | 2026-10-24 |
 | [WP-H-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-01-hardware-safety-requirements.md) Hardware safety requirements specification | 0.11.0 | Draft | 2026-11-02 |
 | [WP-H-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-02-hardware-design.md) Hardware architectural and detailed design | 0.14.0 | Draft | 2026-11-03 |
-| [WP-H-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-03-hardware-safety-analysis-fmeda.md) Hardware safety analysis (FMEA / FMEDA) | 0.11.0 | Draft | 2026-11-01 |
+| [WP-H-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-03-hardware-safety-analysis-fmeda.md) Hardware safety analysis (FMEA / FMEDA) | 0.12.0 | Draft | 2026-11-13 |
 | [WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md) Hardware architectural metrics (SPFM, LFM) | 0.13.0 | Draft | 2026-11-02 |
 | [WP-H-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-05-random-hardware-failures-pmhf.md) Evaluation of safety goal violations due to random hardware failures (PMHF) | 0.8.0 | Draft | 2026-11-01 |
 | [WP-H-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-06-hardware-integration-verification.md) Hardware integration and verification specification and report | 0.13.0 | Draft | 2026-10-27 |
@@ -110,4 +110,4 @@ in the work product's own header.
 | [WP-W-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-10-ml-engineering.md) ML Engineering | 0.5.0 | Draft | 2026-11-11 |
 | [WP-W-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-11-cybersecurity-implementation-verification.md) Cybersecurity Implementation and Verification | 0.8.0 | Draft — rules and plan proposed; no verification activity of this plan | 2026-11-11 |
 
-Built at `6a70da4`, 2026-11-13.
+Built at `3e05964`, 2026-11-13.
