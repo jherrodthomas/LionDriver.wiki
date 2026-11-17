@@ -1,7 +1,7 @@
 # Work product versions
 
 Every work product of the [assurance record](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/README.md) with its current version, status and the date
-it last changed. Versions here: the change ledger, row 18290 (dc3ee77c, 2026-11-13).
+it last changed. Versions here: the change ledger, row 18291 (c4e00163, 2026-11-16).
 
 Nobody types these numbers. Each version is computed by the [change ledger](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/ledger/README.md)
 from the merged changes, in the form **X.Y.Z**:
@@ -83,10 +83,10 @@ in the work product's own header.
 | [WP-P-09](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-09-proven-in-use.md) Proven-in-Use Argument Evaluation | 0.1.0 | Draft | 2026-10-09 |
 | [WP-P-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-10-release-management.md) Release Management and Baseline Procedure | 0.7.0 | Draft | 2026-11-11 |
 | [WP-S-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-01-system-requirements.md) System Requirements Specification (Functional, Non-Safety) | 0.8.0 | Draft | 2026-10-26 |
-| [WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) Technical Safety Requirements Specification | 0.68.0 | Draft | 2026-11-07 |
+| [WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) Technical Safety Requirements Specification | 0.69.0 | Draft | 2026-11-16 |
 | [WP-S-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-03-technical-safety-concept-architecture.md) Technical Safety Concept and System Architectural Design | 0.25.0 | Draft | 2026-11-01 |
 | [WP-S-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-04-timing-ftti-budget.md) Timing Analysis: FTTI, Fault Detection and Reaction Budget | 0.31.0 | Draft — kinematic estimates and code-derived times, cross-checked in simulation | 2026-11-02 |
-| [WP-S-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-05-hsi-specification.md) Hardware-Software Interface (HSI) Specification | 0.24.0 | Draft | 2026-11-03 |
+| [WP-S-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-05-hsi-specification.md) Hardware-Software Interface (HSI) Specification | 0.25.0 | Draft | 2026-11-16 |
 | [WP-S-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-06-requirements-production-operation.md) Requirements for Production, Operation, Service and Decommissioning | 0.5.0 | Draft | 2026-11-02 |
 | [WP-S-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-07-cybersecurity-requirements-architecture.md) Cybersecurity Requirements and Architectural Design | 0.12.0 | Draft — requirements are proposals derived from code review and the concept; not verified, not approved | 2026-11-03 |
 | [WP-S-08](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-08-system-integration-test.md) System Integration and Test | 0.9.0 | Draft | 2026-11-02 |
@@ -110,4 +110,4 @@ in the work product's own header.
 | [WP-W-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-10-ml-engineering.md) ML Engineering | 0.5.0 | Draft | 2026-11-11 |
 | [WP-W-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-11-cybersecurity-implementation-verification.md) Cybersecurity Implementation and Verification | 0.8.0 | Draft — rules and plan proposed; no verification activity of this plan | 2026-11-11 |
 
-Built at `dc3ee77`, 2026-11-14.
+Built at `c4e0016`, 2026-11-17.
