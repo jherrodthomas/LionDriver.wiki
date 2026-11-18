@@ -42,7 +42,7 @@ revision and status.
 | `DQ-` | Decision question for the project lead | [Decision register](How-decisions-are-made) |
 | `DEC-`, `IR-` | ASIL decomposition record and independence requirement; `B(C)` is an element developed to ASIL B for an ASIL C goal ([explained](ASIL-decomposition)) | [WP-A-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-01-asil-decomposition.md) <sub>v0.7.0</sub> |
 | `GAP-` | A gap between the inherited baseline and what the safety goals need | [Gap assessment](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/00-assessment/gap-assessment.md) |
-| `TL-` | A tool, with its classification | [WP-P-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-07-tool-classification-qualification.md) <sub>v0.9.36</sub> |
+| `TL-` | A tool, with its classification | [WP-P-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-07-tool-classification-qualification.md) <sub>v0.10.0</sub> |
 | `FI-` | Field incident case, for example `FI-2026-001` | [Field monitoring register](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/docs/safety/field-monitoring/REGISTER.md) |
 | `G0` to `G6` | Lifecycle gates | [Project plan, WP-M-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-03-project-plan.md) <sub>v0.11.0</sub> |
 
