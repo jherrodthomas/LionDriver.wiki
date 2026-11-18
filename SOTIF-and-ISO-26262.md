@@ -4,7 +4,7 @@ ISO 26262 asks what happens when something in the system breaks. ISO 21448, SOTI
 functionality), asks what happens when nothing breaks but the system still gets it wrong. LionDriver needs both:
 openpilot's parts rarely fail, but its driving model often misjudges. This page explains SOTIF from the start for
 someone who has never used it, and shows how it shares work with ISO 26262. It explains and links. The analysis is in
-[WP-C-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-05-sotif-hazard-identification.md) <sub>v0.11.1</sub>,
+[WP-C-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-05-sotif-hazard-identification.md) <sub>v0.12.0</sub>,
 [WP-C-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-06-sotif-insufficiencies-triggering-conditions.md) <sub>v0.7.0</sub> and
 [WP-C-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-07-sotif-functional-modifications.md) <sub>v0.6.0</sub>, and the validation in
 [WP-V-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-02-sotif-vv-strategy.md) <sub>v0.16.2</sub>,

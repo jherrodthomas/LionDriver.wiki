@@ -1,7 +1,7 @@
 # Work product versions
 
 Every work product of the [assurance record](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/README.md) with its current version, status and the date
-it last changed. Versions here: the change ledger, row 18292 (57bd16b0, 2026-11-18).
+it last changed. Versions here: the change ledger, row 18293 (4d6b7483, 2026-11-18).
 
 Nobody types these numbers. Each version is computed by the [change ledger](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/ledger/README.md)
 from the merged changes, in the form **X.Y.Z**:
@@ -31,7 +31,7 @@ in the work product's own header.
 | [WP-C-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-02-odd-and-intended-functionality.md) ODD and Intended Functionality Specification | 0.12.0 | Draft | 2026-10-25 |
 | [WP-C-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md) Hazard Analysis and Risk Assessment (HARA) | 0.12.1 | Draft — ratings are proposals for review. They are not approved and must not be used to argue safety until the confirmation review | 2026-10-30 |
 | [WP-C-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md) Functional Safety Concept | 0.32.0 | Draft | 2026-11-01 |
-| [WP-C-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-05-sotif-hazard-identification.md) SOTIF Hazard Identification and Risk Evaluation | 0.11.1 | Draft | 2026-10-30 |
+| [WP-C-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-05-sotif-hazard-identification.md) SOTIF Hazard Identification and Risk Evaluation | 0.12.0 | Draft | 2026-11-18 |
 | [WP-C-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-06-sotif-insufficiencies-triggering-conditions.md) Functional Insufficiencies and Triggering Conditions | 0.7.0 | Draft | 2026-10-30 |
 | [WP-C-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-07-sotif-functional-modifications.md) Functional Modifications Addressing SOTIF Risk | 0.6.0 | Draft | 2026-10-30 |
 | [WP-C-08](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-08-driver-hmi-misuse-analysis.md) Driver Interaction, HMI and Foreseeable Misuse Analysis | 0.8.0 | Draft | 2026-10-23 |
@@ -110,4 +110,4 @@ in the work product's own header.
 | [WP-W-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-10-ml-engineering.md) ML Engineering | 0.5.0 | Draft | 2026-11-11 |
 | [WP-W-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-11-cybersecurity-implementation-verification.md) Cybersecurity Implementation and Verification | 0.8.0 | Draft — rules and plan proposed; no verification activity of this plan | 2026-11-11 |
 
-Built at `57bd16b`, 2026-11-18.
+Built at `4d6b748`, 2026-11-18.
