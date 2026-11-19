@@ -13,6 +13,8 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
-_No merge history is available in this checkout._
+### 2026-11-18
+
+- [#613](https://github.com/jherrodthomas/LionDriver/pull/613) "Why LionDriver exists": answer the question, show the NHTSA report as issued
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
