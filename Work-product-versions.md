@@ -1,7 +1,7 @@
 # Work product versions
 
 Every work product of the [assurance record](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/README.md) with its current version, status and the date
-it last changed. Versions here: the change ledger, row 604 (986d7ca3, 2026-11-19).
+it last changed. Versions here: the change ledger, row 605 (7e5c9805, 2026-11-19).
 
 Nobody types these numbers. Each version is computed by the [change ledger](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/ledger/README.md)
 from the merged changes, in the form **X.Y.Z**:
@@ -110,4 +110,4 @@ in the work product's own header.
 | [WP-W-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-10-ml-engineering.md) ML Engineering | 0.5.0 | Draft | 2026-11-11 |
 | [WP-W-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-11-cybersecurity-implementation-verification.md) Cybersecurity Implementation and Verification | 0.8.0 | Draft — rules and plan proposed; no verification activity of this plan | 2026-11-11 |
 
-Built at `986d7ca`, 2026-11-19.
+Built at `7e5c980`, 2026-11-19.
