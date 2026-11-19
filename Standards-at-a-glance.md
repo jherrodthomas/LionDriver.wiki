@@ -27,7 +27,7 @@ standard is tailored to an open-source, supervised Level 2 system.
 | Simulation, SIL and HIL | [Embedded software testing, WP-W-08](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-08-embedded-software-testing.md) <sub>v0.4.3</sub> · [SOTIF verification and validation, WP-V-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-02-sotif-vv-strategy.md) |
 | Fault injection | [WP-V-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/06-validation/WP-V-05-fault-injection.md) <sub>v0.14.0</sub> |
 | Independent review | [Confirmation measures plan, WP-M-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/01-management/WP-M-06-confirmation-measures-plan.md) <sub>v0.5.0</sub> · [verification review procedure, WP-P-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-05-verification-review-procedure.md) <sub>v0.1.0</sub> |
-| IEC 61508 | Referenced for the supplier safety documentation of the safety microcontroller ([component qualification, WP-H-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-07-hardware-component-qualification.md) <sub>v0.5.0</sub>) |
+| IEC 61508 | Referenced for the supplier safety documentation of the safety microcontroller ([component qualification, WP-H-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-07-hardware-component-qualification.md) <sub>v0.6.0</sub>) |
 
 ## How they fit together
 

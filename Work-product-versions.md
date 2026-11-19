@@ -1,7 +1,7 @@
 # Work product versions
 
 Every work product of the [assurance record](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/README.md) with its current version, status and the date
-it last changed. Versions here: the change ledger, row 606 (b650d47e, 2026-11-19).
+it last changed. Versions here: the change ledger, row 607 (fa8d8f09, 2026-11-19).
 
 Nobody types these numbers. Each version is computed by the [change ledger](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/ledger/README.md)
 from the merged changes, in the form **X.Y.Z**:
@@ -45,7 +45,7 @@ in the work product's own header.
 | [WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md) Hardware architectural metrics (SPFM, LFM) | 0.13.0 | Draft | 2026-11-02 |
 | [WP-H-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-05-random-hardware-failures-pmhf.md) Evaluation of safety goal violations due to random hardware failures (PMHF) | 0.8.0 | Draft | 2026-11-01 |
 | [WP-H-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-06-hardware-integration-verification.md) Hardware integration and verification specification and report | 0.13.0 | Draft | 2026-10-27 |
-| [WP-H-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-07-hardware-component-qualification.md) Qualification of hardware components | 0.5.0 | Draft | 2026-11-01 |
+| [WP-H-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-07-hardware-component-qualification.md) Qualification of hardware components | 0.6.0 | Draft | 2026-11-19 |
 | [WP-K-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-01-safety-case.md) Safety Case | 0.9.1 | Draft — living document. At this baseline the argument structure is defined; almost all evidence is missing or partial. This safety case does not support any release or public-road claim | 2026-10-30 |
 | [WP-K-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-02-sotif-release-argument.md) SOTIF Achievement Evaluation and Release Argument | 0.3.1 | Skeleton — structure, criteria and evidence checklist only. The evaluation has not been performed. Results sections are templates marked "Not yet executed" | 2026-10-30 |
 | [WP-K-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/10-safety-case/WP-K-03-cybersecurity-case.md) Cybersecurity Case | 0.3.0 | Draft — argument structure written; almost all evidence is Missing or Partial. This case does not support a release at this version | 2026-10-28 |
@@ -110,4 +110,4 @@ in the work product's own header.
 | [WP-W-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-10-ml-engineering.md) ML Engineering | 0.5.0 | Draft | 2026-11-11 |
 | [WP-W-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-11-cybersecurity-implementation-verification.md) Cybersecurity Implementation and Verification | 0.8.0 | Draft — rules and plan proposed; no verification activity of this plan | 2026-11-11 |
 
-Built at `b650d47`, 2026-11-19.
+Built at `fa8d8f0`, 2026-11-19.
