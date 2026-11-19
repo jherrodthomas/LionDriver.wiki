@@ -15,6 +15,7 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ### 2026-11-18
 
+- [#615](https://github.com/jherrodthomas/LionDriver/pull/615) LaTeX reports job: cache the TeX Live packages and allow 30 minutes
 - [#614](https://github.com/jherrodthomas/LionDriver/pull/614) LaTeX report kit, with the Functional Safety Concept as the first generated report
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).
