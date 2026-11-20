@@ -1,7 +1,7 @@
 # Work product versions
 
 Every work product of the [assurance record](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/README.md) with its current version, status and the date
-it last changed. Versions here: the change ledger, row 609 (32408e7c, 2026-11-19).
+it last changed. Versions here: the change ledger, row 610 (1d457753, 2026-11-19).
 
 Nobody types these numbers. Each version is computed by the [change ledger](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/ledger/README.md)
 from the merged changes, in the form **X.Y.Z**:
@@ -78,7 +78,7 @@ in the work product's own header.
 | [WP-P-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-04-documentation-management.md) Documentation Management | 0.8.0 | Draft | 2026-11-12 |
 | [WP-P-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-05-verification-review-procedure.md) Verification and Review Procedure | 0.1.0 | Draft | 2026-10-11 |
 | [WP-P-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-06-requirements-management-traceability.md) Requirements Management and Traceability Procedure | 0.3.0 | Draft | 2026-10-22 |
-| [WP-P-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-07-tool-classification-qualification.md) Software Tool Classification and Qualification | 0.9.37 | Draft | 2026-11-19 |
+| [WP-P-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-07-tool-classification-qualification.md) Software Tool Classification and Qualification | 0.10.0 | Draft | 2026-11-19 |
 | [WP-P-08](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-08-software-component-qualification.md) Qualification of Software Components | 0.4.0 | Draft | 2026-10-23 |
 | [WP-P-09](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-09-proven-in-use.md) Proven-in-Use Argument Evaluation | 0.1.0 | Draft | 2026-10-09 |
 | [WP-P-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-10-release-management.md) Release Management and Baseline Procedure | 0.7.0 | Draft | 2026-11-11 |
@@ -110,4 +110,4 @@ in the work product's own header.
 | [WP-W-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-10-ml-engineering.md) ML Engineering | 0.5.0 | Draft | 2026-11-11 |
 | [WP-W-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-11-cybersecurity-implementation-verification.md) Cybersecurity Implementation and Verification | 0.8.0 | Draft — rules and plan proposed; no verification activity of this plan | 2026-11-11 |
 
-Built at `32408e7`, 2026-11-20.
+Built at `1d45775`, 2026-11-20.
