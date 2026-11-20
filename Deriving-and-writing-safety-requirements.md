@@ -43,7 +43,7 @@ traps to avoid.
 
 | # | Route | Shape | Strongest at | Watch out for | In this repository |
 |---|---|---|---|---|---|
-| 1 | Fault tree (FTA) | Top-down from the violated goal | Finding combinations of faults; quantifying | Gives logic, not behaviour | [WP-A-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md) <sub>v1.21.0</sub>, [cut sets](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/fta/cut-sets.md) |
+| 1 | Fault tree (FTA) | Top-down from the violated goal | Finding combinations of faults; quantifying | Gives logic, not behaviour | [WP-A-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md) <sub>v1.22.0</sub>, [cut sets](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/fta/cut-sets.md) |
 | 2 | FMEA | Bottom-up from each part's failure modes | Single-point failures and the controls they need | Weak on interactions | [System, SW and HW FMEAs](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/fmea/fmea-plan.md) |
 | 3 | STPA | The control loop | Software, timing and feedback hazards | Needs a control model | [WP-A-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-05-stpa.md) <sub>v0.15.0</sub> |
 | 4 | Guidewords | A fixed word set (NO, MORE, LESS, LATE…) on every function | Systematic completeness | Laborious | [HARA guideword scenes](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/hara/README.md) |

@@ -3,7 +3,7 @@
 How to build a qualitative fault tree (FTA) for a LionDriver safety goal, starting from the item diagram, and how to
 use the tree to check the safety requirements. This page is for someone who has never built one. It explains and
 links. The trees themselves, their cut sets and their findings live in
-[WP-A-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md) <sub>v1.21.0</sub>; nothing here is analysis content.
+[WP-A-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md) <sub>v1.22.0</sub>; nothing here is analysis content.
 
 Every figure on this page is drawn at each wiki sync by
 [`tools/wiki/fta_animations.py`](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/tools/wiki/fta_animations.py). Each ID, cut set, order and commit it draws is

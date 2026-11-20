@@ -4,7 +4,7 @@ ASIL decomposition is one of the most misread ideas in ISO 26262. This page expl
 what it is not, how it is used, and what LionDriver decided. It explains and links. The record is the
 [ASIL decomposition rationale, WP-A-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-01-asil-decomposition.md) <sub>v0.7.0</sub>; the independence it
 depends on is shown in the [dependent failure analysis, WP-A-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-03-dependent-failure-analysis.md) <sub>v0.24.0</sub>,
-and the hardware metrics that may trigger it are in [WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md) <sub>v0.13.0</sub>.
+and the hardware metrics that may trigger it are in [WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md) <sub>v0.14.0</sub>.
 
 **In short: LionDriver uses no decomposition today.** The panda envelope is built to ASIL C as one element. One
 fallback is prepared in case it cannot meet the ASIL C hardware metrics on its own.

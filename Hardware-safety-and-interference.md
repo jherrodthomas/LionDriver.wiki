@@ -3,8 +3,8 @@
 Two questions an assessor asks of every safety-related element, explained for someone who has not met them before:
 how often can the hardware fail in a way that breaks a safety goal, and can the parts that are not safety-rated
 disturb the parts that are? This page explains and links. The analyses are
-[WP-H-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-03-hardware-safety-analysis-fmeda.md) <sub>v0.12.0</sub> (FMEDA),
-[WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md) <sub>v0.13.0</sub> (SPFM and LFM),
+[WP-H-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-03-hardware-safety-analysis-fmeda.md) <sub>v0.13.0</sub> (FMEDA),
+[WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md) <sub>v0.14.0</sub> (SPFM and LFM),
 [WP-H-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-05-random-hardware-failures-pmhf.md) <sub>v0.8.0</sub> (PMHF) and
 [WP-A-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-02-coexistence-freedom-from-interference.md) <sub>v0.14.0</sub> (freedom from interference);
 nothing here is an analysis result.

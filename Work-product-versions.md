@@ -1,7 +1,7 @@
 # Work product versions
 
 Every work product of the [assurance record](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/README.md) with its current version, status and the date
-it last changed. Versions here: the change ledger, row 607 (fa8d8f09, 2026-11-19).
+it last changed. Versions here: the change ledger, row 608 (f287873b, 2026-11-19).
 
 Nobody types these numbers. Each version is computed by the [change ledger](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/ledger/README.md)
 from the merged changes, in the form **X.Y.Z**:
@@ -25,7 +25,7 @@ in the work product's own header.
 | [WP-A-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-01-asil-decomposition.md) ASIL Decomposition Rationale | 0.7.0 | Draft | 2026-10-19 |
 | [WP-A-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-02-coexistence-freedom-from-interference.md) Coexistence of Elements and Freedom from Interference | 0.14.0 | Draft | 2026-10-27 |
 | [WP-A-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-03-dependent-failure-analysis.md) Dependent Failure Analysis | 0.24.0 | Draft | 2026-10-27 |
-| [WP-A-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md) System-Level Safety Analyses (FTA, FMEA) | 1.21.0 | Draft | 2026-10-29 |
+| [WP-A-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-04-system-fta-fmea.md) System-Level Safety Analyses (FTA, FMEA) | 1.22.0 | Draft | 2026-11-19 |
 | [WP-A-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/08-analyses/WP-A-05-stpa.md) System-Theoretic Process Analysis (STPA) | 0.15.0 | Draft | 2026-10-26 |
 | [WP-C-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-01-item-definition.md) Item Definition | 0.24.0 | Draft | 2026-10-26 |
 | [WP-C-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-02-odd-and-intended-functionality.md) ODD and Intended Functionality Specification | 0.12.0 | Draft | 2026-10-25 |
@@ -41,8 +41,8 @@ in the work product's own header.
 | [WP-C-12](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-12-item-and-environment-models.md) Item and Environment Models | 0.1.0 | Draft. AI-drafted | 2026-10-24 |
 | [WP-H-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-01-hardware-safety-requirements.md) Hardware safety requirements specification | 0.11.0 | Draft | 2026-11-02 |
 | [WP-H-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-02-hardware-design.md) Hardware architectural and detailed design | 0.15.0 | Draft | 2026-11-13 |
-| [WP-H-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-03-hardware-safety-analysis-fmeda.md) Hardware safety analysis (FMEA / FMEDA) | 0.12.0 | Draft | 2026-11-13 |
-| [WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md) Hardware architectural metrics (SPFM, LFM) | 0.13.0 | Draft | 2026-11-02 |
+| [WP-H-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-03-hardware-safety-analysis-fmeda.md) Hardware safety analysis (FMEA / FMEDA) | 0.13.0 | Draft | 2026-11-19 |
+| [WP-H-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-04-hardware-metrics.md) Hardware architectural metrics (SPFM, LFM) | 0.14.0 | Draft | 2026-11-19 |
 | [WP-H-05](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-05-random-hardware-failures-pmhf.md) Evaluation of safety goal violations due to random hardware failures (PMHF) | 0.8.0 | Draft | 2026-11-01 |
 | [WP-H-06](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-06-hardware-integration-verification.md) Hardware integration and verification specification and report | 0.13.0 | Draft | 2026-10-27 |
 | [WP-H-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-07-hardware-component-qualification.md) Qualification of hardware components | 0.6.0 | Draft | 2026-11-19 |
@@ -110,4 +110,4 @@ in the work product's own header.
 | [WP-W-10](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-10-ml-engineering.md) ML Engineering | 0.5.0 | Draft | 2026-11-11 |
 | [WP-W-11](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-11-cybersecurity-implementation-verification.md) Cybersecurity Implementation and Verification | 0.8.0 | Draft — rules and plan proposed; no verification activity of this plan | 2026-11-11 |
 
-Built at `fa8d8f0`, 2026-11-19.
+Built at `f287873`, 2026-11-20.
