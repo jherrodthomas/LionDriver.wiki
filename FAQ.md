@@ -59,7 +59,7 @@ Drafting is done in Claude Code sessions under the project lead's direction; the
 [CLAUDE.md](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/CLAUDE.md). Every change goes through pull request review and the workflows described in
 [how the repository is organized](How-the-repository-is-organized). The lead holds every safety decision, and
 no work product leaves draft without an independent confirmation review. The tools used, including this one,
-are classified in [WP-P-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-07-tool-classification-qualification.md) <sub>v0.11.0</sub>.
+are classified in [WP-P-07](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/07-supporting/WP-P-07-tool-classification-qualification.md) <sub>v0.12.0</sub>.
 
 ## Something is missing here
 

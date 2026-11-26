@@ -13,8 +13,6 @@ whole record, see the [baselines](https://github.com/jherrodthomas/LionDriver/tr
 
 ## Merged pull requests
 
-### 2026-11-19
-
-- [#623](https://github.com/jherrodthomas/LionDriver/pull/623) Physics plan round 4, phase B: steering authority, a wheel weight, the radar cover (TL-54, DQ-444)
+_No merge history is available in this checkout._
 
 Older history: [all closed pull requests](https://github.com/jherrodthomas/LionDriver/pulls?q=is%3Apr+is%3Amerged+base%3Aliondriver-dev).

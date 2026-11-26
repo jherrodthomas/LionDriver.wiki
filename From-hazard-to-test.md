@@ -55,7 +55,7 @@ element, which signal, how fast. Change the design and the TSRs change; the FSR 
 ![Animated: TSR-105 allocated to the panda firmware as SWSR-105, and the watchdog that keeps the check running allocated to the chip as HWSR-501](h2t-allocation.svg)
 
 Each TSR is allocated to an element of the architecture and broken down into **software** requirements
-([WP-W-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-02-software-safety-requirements.md) <sub>v0.55.0</sub>) and **hardware** requirements
+([WP-W-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-02-software-safety-requirements.md) <sub>v0.56.0</sub>) and **hardware** requirements
 ([WP-H-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-01-hardware-safety-requirements.md) <sub>v0.11.0</sub>). Here the software owns the check, and
 the hardware owns the guarantee that the check keeps running. How hardware failures are counted, and how the QM parts are kept from disturbing the
 safety parts, is in [Hardware safety and interference](Hardware-safety-and-interference).
