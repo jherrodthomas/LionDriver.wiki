@@ -4,7 +4,7 @@ Everything LionDriver knows about the car, and every command it sends, travels a
 This page explains that bus: classical CAN, CAN FD, and two networks that come up as soon as anyone asks about other
 vehicles (J1939 and LIN). It then explains end-to-end protection, the checks that let a receiver trust a message,
 and shows hop by hop how much of it the reference car has. The engineering record is
-[WP-S-05 §12](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-05-hsi-specification.md#12-vehicle-networks-and-end-to-end-protection) <sub>v0.25.0</sub>; the
+[WP-S-05 §12](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-05-hsi-specification.md#12-vehicle-networks-and-end-to-end-protection) <sub>v0.26.0</sub>; the
 signals are listed in its §11 and the requirements are the TSR-4xx group of
 [WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.69.0</sub>.
 
