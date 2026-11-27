@@ -24,7 +24,7 @@ flowchart LR
 |---|---|---|
 | Safety goal | What must not happen, with its ASIL, FTTI and safe state | [WP-C-03 HARA](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-03-hara.md) <sub>v0.12.1</sub> |
 | FSR | What the item must do to meet the goal, without saying how | [WP-C-04 FSC](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md) <sub>v0.32.0</sub> |
-| TSR | How the system does it: which element, which signal, which number | [WP-S-02 TSC](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.69.0</sub> |
+| TSR | How the system does it: which element, which signal, which number | [WP-S-02 TSC](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.70.0</sub> |
 | SWSR / HWSR | What one software unit or hardware part must do | [WP-W-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/05-software/WP-W-02-software-safety-requirements.md) <sub>v0.56.0</sub>, [WP-H-01](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/04-hardware/WP-H-01-hardware-safety-requirements.md) <sub>v0.11.0</sub> |
 | Verification | The test that shows it, and its result | [Trace map](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/trace/README.md) |
 

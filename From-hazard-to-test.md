@@ -46,7 +46,7 @@ The worst hazardous events become **safety goals**: what must never happen.
 
 A **functional safety requirement** (FSR, [WP-C-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-04-functional-safety-concept.md) <sub>v0.32.0</sub>)
 says *what* the item must do to keep the goal true, without design. A **technical safety requirement** (TSR,
-[WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.69.0</sub>) says *how* this system does it: which
+[WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.70.0</sub>) says *how* this system does it: which
 element, which signal, how fast. Change the design and the TSRs change; the FSR stays. How to write either one is in
 [Deriving and writing safety requirements](Deriving-and-writing-safety-requirements).
 

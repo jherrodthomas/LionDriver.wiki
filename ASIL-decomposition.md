@@ -28,7 +28,7 @@ lower ASIL. The notation keeps both: **B(C)** is an element developed to ASIL B 
 
 Most mistakes come from reading decomposition as a discount. It is a trade: less rigour per element in exchange for
 redundancy you have to prove is real. The project's own notations **B‡** and **QM (C-sup)**
-([WP-S-02 §2.1](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.69.0</sub>) are not decompositions; they record
+([WP-S-02 §2.1](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.70.0</sub>) are not decompositions; they record
 a target that may still change and a QM function backed by a panda requirement.
 
 On hardware metrics, WP-A-01 §4.4 records that they stay at the original ASIL and marks this to be checked against the

@@ -5,7 +5,7 @@ connects to the car, how one steering command travels from the camera to the ste
 envelope on the panda checks on the way, who is in charge, what happens when something fails, what stays stock, and
 where the system is meant to be used. It explains and links. The engineering record is the
 [architecture, WP-S-03](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-03-technical-safety-concept-architecture.md) <sub>v0.25.0</sub>, the
-[technical safety requirements, WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.69.0</sub> and the
+[technical safety requirements, WP-S-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-02-technical-safety-requirements.md) <sub>v0.70.0</sub> and the
 [timing analysis, WP-S-04](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/03-system/WP-S-04-timing-ftti-budget.md) <sub>v0.31.0</sub>; the car is the
 [reference vehicle](Reference-vehicle), and the operating domain is in
 [WP-C-02](https://github.com/jherrodthomas/LionDriver/blob/liondriver-dev/assurance/02-concept/WP-C-02-odd-and-intended-functionality.md) <sub>v0.12.0</sub>.
